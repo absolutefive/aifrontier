@@ -1,17 +1,17 @@
 {
   "schema_version": "1.0",
-  "anchor_date": "2026-11-08",
+  "anchor_date": "2026-11-29",
   "language": "ko",
   "counts": {
-    "episodes_discovered": 49,
-    "episodes_fetched": 49,
-    "episodes_extracted": 49,
-    "episodes_rendered": 49,
+    "episodes_discovered": 52,
+    "episodes_fetched": 50,
+    "episodes_extracted": 50,
+    "episodes_rendered": 50,
     "keywords": 625
   },
   "report_paths": {
     "wiki_index": "2.wiki/index.html",
     "keyword_index": "2.wiki/keywords/index.html"
   },
-  "last_run_id": "20261108T190912Z"
+  "last_run_id": "20261129T193304Z"
 }

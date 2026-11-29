@@ -1,26 +1,21 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-11-08",
+  "generated_at": "2026-11-15",
   "keywords": [
     {
       "id": "claude-code",
       "label": "Claude Code",
       "type": "model",
-      "total": 58,
+      "total": 54,
       "eps": [
         {
           "ep_id": 77,
-          "count": 3,
-          "first_anchor": "claude-code-1"
-        },
-        {
-          "ep_id": 78,
           "count": 2,
           "first_anchor": "claude-code-1"
         },
         {
           "ep_id": 80,
-          "count": 1,
+          "count": 2,
           "first_anchor": "claude-code-1"
         },
         {
@@ -29,13 +24,8 @@
           "first_anchor": "claude-code-1"
         },
         {
-          "ep_id": 83,
-          "count": 1,
-          "first_anchor": "claude-code-1"
-        },
-        {
           "ep_id": 85,
-          "count": 1,
+          "count": 3,
           "first_anchor": "claude-code-1"
         },
         {
@@ -49,18 +39,8 @@
           "first_anchor": "claude-code-1"
         },
         {
-          "ep_id": 88,
-          "count": 1,
-          "first_anchor": "claude-code-1"
-        },
-        {
           "ep_id": 89,
           "count": 2,
-          "first_anchor": "claude-code-1"
-        },
-        {
-          "ep_id": 90,
-          "count": 1,
           "first_anchor": "claude-code-1"
         },
         {
@@ -112,11 +92,72 @@
           "ep_id": 119,
           "count": 2,
           "first_anchor": "claude-code-1"
+        }
+      ]
+    },
+    {
+      "id": "kv-cache",
+      "label": "KV 캐시",
+      "type": "concept",
+      "total": 33,
+      "eps": [
+        {
+          "ep_id": 82,
+          "count": 2,
+          "first_anchor": "kv-cache-1"
         },
         {
-          "ep_id": 120,
-          "count": 1,
-          "first_anchor": "claude-code-1"
+          "ep_id": 83,
+          "count": 5,
+          "first_anchor": "kv-cache-1"
+        },
+        {
+          "ep_id": 107,
+          "count": 2,
+          "first_anchor": "kv-cache-1"
+        },
+        {
+          "ep_id": 109,
+          "count": 4,
+          "first_anchor": "kv-cache-1"
+        },
+        {
+          "ep_id": 112,
+          "count": 18,
+          "first_anchor": "kv-cache-1"
+        },
+        {
+          "ep_id": 113,
+          "count": 2,
+          "first_anchor": "kv-cache-1"
+        }
+      ]
+    },
+    {
+      "id": "anthropic",
+      "label": "Anthropic",
+      "type": "model",
+      "total": 26,
+      "eps": [
+        {
+          "ep_id": 107,
+          "count": 8,
+          "first_anchor": "anthropic-1"
+        },
+        {
+          "ep_id": 115,
+          "count": 4,
+          "first_anchor": "anthropic-1"
+        },
+        {
+          "ep_id": 121,
+          "count": 9,
+          "first_anchor": "anthropic-1"
+        },
+        {
+          "ep_id": 123,
+          "count": 5,
+          "first_anchor": "anthropic-1"
         }
       ]
     },
@@ -124,35 +165,10 @@
       "id": "codex",
       "label": "Codex",
       "type": "concept",
-      "total": 31,
+      "total": 26,
       "eps": [
         {
-          "ep_id": 77,
-          "count": 1,
-          "first_anchor": "codex-1"
-        },
-        {
-          "ep_id": 80,
-          "count": 1,
-          "first_anchor": "codex-1"
-        },
-        {
-          "ep_id": 82,
-          "count": 1,
-          "first_anchor": "codex-1"
-        },
-        {
-          "ep_id": 83,
-          "count": 1,
-          "first_anchor": "codex-1"
-        },
-        {
           "ep_id": 87,
-          "count": 1,
-          "first_anchor": "codex-1"
-        },
-        {
-          "ep_id": 88,
           "count": 1,
           "first_anchor": "codex-1"
         },
@@ -204,67 +220,19 @@
       ]
     },
     {
-      "id": "kv-cache",
-      "label": "KV 캐시",
-      "type": "concept",
-      "total": 26,
-      "eps": [
-        {
-          "ep_id": 107,
-          "count": 2,
-          "first_anchor": "kv-cache-1"
-        },
-        {
-          "ep_id": 109,
-          "count": 4,
-          "first_anchor": "kv-cache-1"
-        },
-        {
-          "ep_id": 112,
-          "count": 18,
-          "first_anchor": "kv-cache-1"
-        },
-        {
-          "ep_id": 113,
-          "count": 2,
-          "first_anchor": "kv-cache-1"
-        }
-      ]
-    },
-    {
       "id": "rlvr",
       "label": "RLVR",
       "type": "concept",
-      "total": 25,
+      "total": 21,
       "eps": [
-        {
-          "ep_id": 80,
-          "count": 1,
-          "first_anchor": "rlvr-1"
-        },
         {
           "ep_id": 81,
           "count": 5,
           "first_anchor": "rlvr-1"
         },
         {
-          "ep_id": 83,
-          "count": 1,
-          "first_anchor": "rlvr-1"
-        },
-        {
-          "ep_id": 85,
-          "count": 1,
-          "first_anchor": "rlvr-1"
-        },
-        {
           "ep_id": 88,
           "count": 3,
-          "first_anchor": "rlvr-1"
-        },
-        {
-          "ep_id": 90,
-          "count": 1,
           "first_anchor": "rlvr-1"
         },
         {
@@ -295,63 +263,63 @@
       ]
     },
     {
-      "id": "rl",
-      "label": "reinforcement learning",
+      "id": "openclaw",
+      "label": "OpenClaw",
       "type": "concept",
-      "total": 20,
+      "total": 19,
       "eps": [
         {
-          "ep_id": 45,
-          "count": 1,
-          "first_anchor": "rl-1"
+          "ep_id": 85,
+          "count": 12,
+          "first_anchor": "openclaw-1"
         },
         {
-          "ep_id": 75,
-          "count": 13,
-          "first_anchor": "rl-1"
+          "ep_id": 90,
+          "count": 2,
+          "first_anchor": "openclaw-1"
         },
         {
-          "ep_id": 78,
-          "count": 3,
-          "first_anchor": "rl-1"
-        },
-        {
-          "ep_id": 82,
-          "count": 3,
-          "first_anchor": "rl-1"
+          "ep_id": 91,
+          "count": 5,
+          "first_anchor": "openclaw-1"
         }
       ]
     },
     {
-      "id": "kimi-k3",
-      "label": "Kimi K3",
-      "type": "model",
+      "id": "rsi",
+      "label": "RSI",
+      "type": "concept",
       "total": 19,
       "eps": [
         {
-          "ep_id": 105,
-          "count": 1,
-          "first_anchor": "kimi-k3-1"
+          "ep_id": 100,
+          "count": 3,
+          "first_anchor": "rsi-1"
         },
         {
-          "ep_id": 106,
-          "count": 3,
-          "first_anchor": "kimi-k3-1"
+          "ep_id": 104,
+          "count": 2,
+          "first_anchor": "rsi-1"
         },
         {
           "ep_id": 107,
-          "count": 5,
-          "first_anchor": "kimi-k3-1"
-        },
-        {
-          "ep_id": 109,
-          "count": 7,
-          "first_anchor": "kimi-k3-1"
+          "count": 2,
+          "first_anchor": "rsi-1"
         },
         {
           "ep_id": 110,
-          "count": 3,
-          "first_anchor": "kimi-k3-1"
+          "count": 2,
+          "first_anchor": "rsi-1"
+        },
+        {
+          "ep_id": 115,
+          "count": 6,
+          "first_anchor": "rsi-1"
+        },
+        {
+          "ep_id": 120,
+          "count": 4,
+          "first_anchor": "rsi-1"
         }
       ]
     },
@@ -374,10 +342,120 @@
       ]
     },
     {
+      "id": "seungjun",
+      "label": "최승준",
+      "type": "person",
+      "total": 19,
+      "eps": [
+        {
+          "ep_id": 76,
+          "count": 19,
+          "first_anchor": "seungjun-1"
+        }
+      ]
+    },
+    {
+      "id": "kimi-k3",
+      "label": "Kimi K3",
+      "type": "model",
+      "total": 18,
+      "eps": [
+        {
+          "ep_id": 105,
+          "count": 1,
+          "first_anchor": "kimi-k3-1"
+        },
+        {
+          "ep_id": 106,
+          "count": 3,
+          "first_anchor": "kimi-k3-1"
+        },
+        {
+          "ep_id": 107,
+          "count": 4,
+          "first_anchor": "kimi-k3-1"
+        },
+        {
+          "ep_id": 109,
+          "count": 7,
+          "first_anchor": "kimi-k3-1"
+        },
+        {
+          "ep_id": 110,
+          "count": 3,
+          "first_anchor": "kimi-k3-1"
+        }
+      ]
+    },
+    {
+      "id": "rl",
+      "label": "reinforcement learning",
+      "type": "concept",
+      "total": 17,
+      "eps": [
+        {
+          "ep_id": 45,
+          "count": 1,
+          "first_anchor": "rl-1"
+        },
+        {
+          "ep_id": 75,
+          "count": 13,
+          "first_anchor": "rl-1"
+        },
+        {
+          "ep_id": 82,
+          "count": 3,
+          "first_anchor": "rl-1"
+        }
+      ]
+    },
+    {
+      "id": "skill",
+      "label": "스킬",
+      "type": "concept",
+      "total": 17,
+      "eps": [
+        {
+          "ep_id": 82,
+          "count": 17,
+          "first_anchor": "skill-1"
+        }
+      ]
+    },
+    {
+      "id": "astra",
+      "label": "Astra",
+      "type": "model",
+      "total": 16,
+      "eps": [
+        {
+          "ep_id": 114,
+          "count": 6,
+          "first_anchor": "astra-1"
+        },
+        {
+          "ep_id": 115,
+          "count": 4,
+          "first_anchor": "astra-1"
+        },
+        {
+          "ep_id": 116,
+          "count": 2,
+          "first_anchor": "astra-1"
+        },
+        {
+          "ep_id": 123,
+          "count": 4,
+          "first_anchor": "astra-1"
+        }
+      ]
+    },
+    {
       "id": "moe",
       "label": "MoE",
       "type": "concept",
-      "total": 18,
+      "total": 16,
       "eps": [
         {
           "ep_id": 75,
@@ -387,11 +465,6 @@
         {
           "ep_id": 81,
           "count": 5,
-          "first_anchor": "moe-1"
-        },
-        {
-          "ep_id": 82,
-          "count": 2,
           "first_anchor": "moe-1"
         },
         {
@@ -412,10 +485,110 @@
       ]
     },
     {
+      "id": "openai",
+      "label": "OpenAI",
+      "type": "model",
+      "total": 16,
+      "eps": [
+        {
+          "ep_id": 107,
+          "count": 5,
+          "first_anchor": "openai-1"
+        },
+        {
+          "ep_id": 115,
+          "count": 5,
+          "first_anchor": "openai-1"
+        },
+        {
+          "ep_id": 121,
+          "count": 6,
+          "first_anchor": "openai-1"
+        }
+      ]
+    },
+    {
+      "id": "prefill",
+      "label": "prefill",
+      "type": "concept",
+      "total": 16,
+      "eps": [
+        {
+          "ep_id": 83,
+          "count": 1,
+          "first_anchor": "prefill-1"
+        },
+        {
+          "ep_id": 109,
+          "count": 6,
+          "first_anchor": "prefill-1"
+        },
+        {
+          "ep_id": 112,
+          "count": 9,
+          "first_anchor": "prefill-1"
+        }
+      ]
+    },
+    {
+      "id": "dsv4",
+      "label": "DeepSeek-V4",
+      "type": "model",
+      "total": 15,
+      "eps": [
+        {
+          "ep_id": 95,
+          "count": 14,
+          "first_anchor": "dsv4-1"
+        },
+        {
+          "ep_id": 96,
+          "count": 1,
+          "first_anchor": "dsv4-1"
+        }
+      ]
+    },
+    {
+      "id": "gpt-6-astra",
+      "label": "GPT-6 Astra",
+      "type": "model",
+      "total": 15,
+      "eps": [
+        {
+          "ep_id": 113,
+          "count": 15,
+          "first_anchor": "gpt-6-astra-1"
+        }
+      ]
+    },
+    {
+      "id": "harness",
+      "label": "harness",
+      "type": "concept",
+      "total": 15,
+      "eps": [
+        {
+          "ep_id": 77,
+          "count": 4,
+          "first_anchor": "harness-1"
+        },
+        {
+          "ep_id": 78,
+          "count": 2,
+          "first_anchor": "harness-1"
+        },
+        {
+          "ep_id": 113,
+          "count": 9,
+          "first_anchor": "harness-1"
+        }
+      ]
+    },
+    {
       "id": "karpathy",
       "label": "Andrej Karpathy",
       "type": "person",
-      "total": 17,
+      "total": 14,
       "eps": [
         {
           "ep_id": 75,
@@ -423,22 +596,7 @@
           "first_anchor": "karpathy-1"
         },
         {
-          "ep_id": 77,
-          "count": 1,
-          "first_anchor": "karpathy-1"
-        },
-        {
           "ep_id": 80,
-          "count": 1,
-          "first_anchor": "karpathy-1"
-        },
-        {
-          "ep_id": 82,
-          "count": 1,
-          "first_anchor": "karpathy-1"
-        },
-        {
-          "ep_id": 83,
           "count": 1,
           "first_anchor": "karpathy-1"
         },
@@ -470,372 +628,15 @@
       ]
     },
     {
-      "id": "rsi",
-      "label": "RSI",
-      "type": "concept",
-      "total": 17,
+      "id": "ilya-sutskever",
+      "label": "Ilya Sutskever",
+      "type": "person",
+      "total": 14,
       "eps": [
         {
-          "ep_id": 100,
-          "count": 3,
-          "first_anchor": "rsi-1"
-        },
-        {
-          "ep_id": 104,
-          "count": 2,
-          "first_anchor": "rsi-1"
-        },
-        {
-          "ep_id": 110,
-          "count": 3,
-          "first_anchor": "rsi-1"
-        },
-        {
-          "ep_id": 115,
-          "count": 6,
-          "first_anchor": "rsi-1"
-        },
-        {
-          "ep_id": 120,
-          "count": 2,
-          "first_anchor": "rsi-1"
-        },
-        {
-          "ep_id": 122,
-          "count": 1,
-          "first_anchor": "rsi-1"
-        }
-      ]
-    },
-    {
-      "id": "dsv4",
-      "label": "DeepSeek-V4",
-      "type": "model",
-      "total": 16,
-      "eps": [
-        {
-          "ep_id": 88,
-          "count": 1,
-          "first_anchor": "dsv4-1"
-        },
-        {
-          "ep_id": 95,
+          "ep_id": 78,
           "count": 14,
-          "first_anchor": "dsv4-1"
-        },
-        {
-          "ep_id": 96,
-          "count": 1,
-          "first_anchor": "dsv4-1"
-        }
-      ]
-    },
-    {
-      "id": "gpt-6-astra",
-      "label": "GPT-6 Astra",
-      "type": "model",
-      "total": 15,
-      "eps": [
-        {
-          "ep_id": 113,
-          "count": 15,
-          "first_anchor": "gpt-6-astra-1"
-        }
-      ]
-    },
-    {
-      "id": "prefill",
-      "label": "prefill",
-      "type": "concept",
-      "total": 15,
-      "eps": [
-        {
-          "ep_id": 109,
-          "count": 6,
-          "first_anchor": "prefill-1"
-        },
-        {
-          "ep_id": 112,
-          "count": 9,
-          "first_anchor": "prefill-1"
-        }
-      ]
-    },
-    {
-      "id": "gemini-3",
-      "label": "Gemini 3",
-      "type": "model",
-      "total": 14,
-      "eps": [
-        {
-          "ep_id": 77,
-          "count": 9,
-          "first_anchor": "gemini-3-1"
-        },
-        {
-          "ep_id": 78,
-          "count": 1,
-          "first_anchor": "gemini-3-1"
-        },
-        {
-          "ep_id": 79,
-          "count": 2,
-          "first_anchor": "gemini-3-1"
-        },
-        {
-          "ep_id": 80,
-          "count": 2,
-          "first_anchor": "gemini-3-1"
-        }
-      ]
-    },
-    {
-      "id": "openai",
-      "label": "OpenAI",
-      "type": "model",
-      "total": 14,
-      "eps": [
-        {
-          "ep_id": 77,
-          "count": 3,
-          "first_anchor": "openai-1"
-        },
-        {
-          "ep_id": 78,
-          "count": 1,
-          "first_anchor": "openai-1"
-        },
-        {
-          "ep_id": 79,
-          "count": 2,
-          "first_anchor": "openai-1"
-        },
-        {
-          "ep_id": 80,
-          "count": 4,
-          "first_anchor": "openai-1"
-        },
-        {
-          "ep_id": 122,
-          "count": 4,
-          "first_anchor": "openai-1"
-        }
-      ]
-    },
-    {
-      "id": "openclaw",
-      "label": "OpenClaw",
-      "type": "concept",
-      "total": 14,
-      "eps": [
-        {
-          "ep_id": 85,
-          "count": 9,
-          "first_anchor": "openclaw-1"
-        },
-        {
-          "ep_id": 91,
-          "count": 5,
-          "first_anchor": "openclaw-1"
-        }
-      ]
-    },
-    {
-      "id": "harness",
-      "label": "harness",
-      "type": "concept",
-      "total": 13,
-      "eps": [
-        {
-          "ep_id": 77,
-          "count": 4,
-          "first_anchor": "harness-1"
-        },
-        {
-          "ep_id": 113,
-          "count": 9,
-          "first_anchor": "harness-1"
-        }
-      ]
-    },
-    {
-      "id": "jordan-taylor",
-      "label": "Jordan Taylor",
-      "type": "person",
-      "total": 12,
-      "eps": [
-        {
-          "ep_id": 101,
-          "count": 12,
-          "first_anchor": "jordan-taylor-1"
-        }
-      ]
-    },
-    {
-      "id": "kv",
-      "label": "KV 캐시",
-      "type": "concept",
-      "total": 12,
-      "eps": [
-        {
-          "ep_id": 82,
-          "count": 1,
-          "first_anchor": "kv-1"
-        },
-        {
-          "ep_id": 83,
-          "count": 3,
-          "first_anchor": "kv-1"
-        },
-        {
-          "ep_id": 86,
-          "count": 1,
-          "first_anchor": "kv-1"
-        },
-        {
-          "ep_id": 95,
-          "count": 1,
-          "first_anchor": "kv-1"
-        },
-        {
-          "ep_id": 96,
-          "count": 6,
-          "first_anchor": "kv-1"
-        }
-      ]
-    },
-    {
-      "id": "skills",
-      "label": "Skills",
-      "type": "concept",
-      "total": 12,
-      "eps": [
-        {
-          "ep_id": 77,
-          "count": 1,
-          "first_anchor": "skills-1"
-        },
-        {
-          "ep_id": 82,
-          "count": 11,
-          "first_anchor": "skills-1"
-        }
-      ]
-    },
-    {
-      "id": "ko-jong-ok",
-      "label": "고종옥",
-      "type": "person",
-      "total": 12,
-      "eps": [
-        {
-          "ep_id": 117,
-          "count": 12,
-          "first_anchor": "ko-jong-ok-1"
-        }
-      ]
-    },
-    {
-      "id": "continual-learning",
-      "label": "지속 학습",
-      "type": "concept",
-      "total": 12,
-      "eps": [
-        {
-          "ep_id": 78,
-          "count": 3,
-          "first_anchor": "continual-learning-1"
-        },
-        {
-          "ep_id": 79,
-          "count": 2,
-          "first_anchor": "continual-learning-1"
-        },
-        {
-          "ep_id": 80,
-          "count": 1,
-          "first_anchor": "continual-learning-1"
-        },
-        {
-          "ep_id": 81,
-          "count": 2,
-          "first_anchor": "continual-learning-1"
-        },
-        {
-          "ep_id": 88,
-          "count": 1,
-          "first_anchor": "continual-learning-1"
-        },
-        {
-          "ep_id": 111,
-          "count": 3,
-          "first_anchor": "continual-learning-1"
-        }
-      ]
-    },
-    {
-      "id": "posttrain",
-      "label": "포스트 트레이닝",
-      "type": "concept",
-      "total": 12,
-      "eps": [
-        {
-          "ep_id": 75,
-          "count": 2,
-          "first_anchor": "posttrain-1"
-        },
-        {
-          "ep_id": 77,
-          "count": 2,
-          "first_anchor": "posttrain-1"
-        },
-        {
-          "ep_id": 79,
-          "count": 1,
-          "first_anchor": "posttrain-1"
-        },
-        {
-          "ep_id": 81,
-          "count": 3,
-          "first_anchor": "posttrain-1"
-        },
-        {
-          "ep_id": 88,
-          "count": 2,
-          "first_anchor": "posttrain-1"
-        },
-        {
-          "ep_id": 100,
-          "count": 2,
-          "first_anchor": "posttrain-1"
-        }
-      ]
-    },
-    {
-      "id": "anthropic",
-      "label": "Anthropic",
-      "type": "model",
-      "total": 11,
-      "eps": [
-        {
-          "ep_id": 79,
-          "count": 1,
-          "first_anchor": "anthropic-1"
-        },
-        {
-          "ep_id": 80,
-          "count": 2,
-          "first_anchor": "anthropic-1"
-        },
-        {
-          "ep_id": 120,
-          "count": 5,
-          "first_anchor": "anthropic-1"
-        },
-        {
-          "ep_id": 122,
-          "count": 3,
-          "first_anchor": "anthropic-1"
+          "first_anchor": "ilya-sutskever-1"
         }
       ]
     },
@@ -843,11 +644,11 @@
       "id": "motif",
       "label": "Motif",
       "type": "model",
-      "total": 11,
+      "total": 14,
       "eps": [
         {
           "ep_id": 111,
-          "count": 11,
+          "count": 14,
           "first_anchor": "motif-1"
         }
       ]
@@ -856,16 +657,11 @@
       "id": "ralph-loop",
       "label": "Ralph loop",
       "type": "concept",
-      "total": 11,
+      "total": 14,
       "eps": [
         {
-          "ep_id": 83,
-          "count": 1,
-          "first_anchor": "ralph-loop-1"
-        },
-        {
           "ep_id": 85,
-          "count": 1,
+          "count": 4,
           "first_anchor": "ralph-loop-1"
         },
         {
@@ -880,7 +676,7 @@
         },
         {
           "ep_id": 90,
-          "count": 1,
+          "count": 2,
           "first_anchor": "ralph-loop-1"
         },
         {
@@ -904,11 +700,11 @@
       "id": "terence-tao",
       "label": "Terence Tao",
       "type": "person",
-      "total": 11,
+      "total": 13,
       "eps": [
         {
           "ep_id": 80,
-          "count": 1,
+          "count": 2,
           "first_anchor": "terence-tao-1"
         },
         {
@@ -923,6 +719,11 @@
         },
         {
           "ep_id": 114,
+          "count": 1,
+          "first_anchor": "terence-tao-1"
+        },
+        {
+          "ep_id": 115,
           "count": 1,
           "first_anchor": "terence-tao-1"
         },
@@ -944,10 +745,51 @@
       ]
     },
     {
+      "id": "continual-learning",
+      "label": "지속 학습",
+      "type": "concept",
+      "total": 13,
+      "eps": [
+        {
+          "ep_id": 78,
+          "count": 6,
+          "first_anchor": "continual-learning-1"
+        },
+        {
+          "ep_id": 79,
+          "count": 2,
+          "first_anchor": "continual-learning-1"
+        },
+        {
+          "ep_id": 81,
+          "count": 2,
+          "first_anchor": "continual-learning-1"
+        },
+        {
+          "ep_id": 111,
+          "count": 3,
+          "first_anchor": "continual-learning-1"
+        }
+      ]
+    },
+    {
+      "id": "jordan-taylor",
+      "label": "Jordan Taylor",
+      "type": "person",
+      "total": 12,
+      "eps": [
+        {
+          "ep_id": 101,
+          "count": 12,
+          "first_anchor": "jordan-taylor-1"
+        }
+      ]
+    },
+    {
       "id": "mythos",
       "label": "Mythos",
       "type": "model",
-      "total": 10,
+      "total": 12,
       "eps": [
         {
           "ep_id": 94,
@@ -965,9 +807,63 @@
           "first_anchor": "mythos-1"
         },
         {
-          "ep_id": 110,
-          "count": 1,
+          "ep_id": 123,
+          "count": 3,
           "first_anchor": "mythos-1"
+        }
+      ]
+    },
+    {
+      "id": "nvidia",
+      "label": "NVIDIA",
+      "type": "concept",
+      "total": 12,
+      "eps": [
+        {
+          "ep_id": 45,
+          "count": 2,
+          "first_anchor": "nvidia-1"
+        },
+        {
+          "ep_id": 113,
+          "count": 4,
+          "first_anchor": "nvidia-1"
+        },
+        {
+          "ep_id": 123,
+          "count": 6,
+          "first_anchor": "nvidia-1"
+        }
+      ]
+    },
+    {
+      "id": "ko-jong-ok",
+      "label": "고종옥",
+      "type": "person",
+      "total": 12,
+      "eps": [
+        {
+          "ep_id": 117,
+          "count": 12,
+          "first_anchor": "ko-jong-ok-1"
+        }
+      ]
+    },
+    {
+      "id": "fable",
+      "label": "Fable",
+      "type": "model",
+      "total": 11,
+      "eps": [
+        {
+          "ep_id": 103,
+          "count": 9,
+          "first_anchor": "fable-1"
+        },
+        {
+          "ep_id": 107,
+          "count": 2,
+          "first_anchor": "fable-1"
         }
       ]
     },
@@ -975,27 +871,86 @@
       "id": "transformer",
       "label": "Transformer",
       "type": "concept",
-      "total": 10,
+      "total": 11,
       "eps": [
         {
           "ep_id": 80,
-          "count": 2,
+          "count": 4,
           "first_anchor": "transformer-1"
         },
         {
           "ep_id": 82,
-          "count": 3,
-          "first_anchor": "transformer-1"
-        },
-        {
-          "ep_id": 83,
-          "count": 3,
+          "count": 4,
           "first_anchor": "transformer-1"
         },
         {
           "ep_id": 90,
-          "count": 2,
+          "count": 3,
           "first_anchor": "transformer-1"
+        }
+      ]
+    },
+    {
+      "id": "claude",
+      "label": "Claude",
+      "type": "model",
+      "total": 10,
+      "eps": [
+        {
+          "ep_id": 88,
+          "count": 3,
+          "first_anchor": "claude-1"
+        },
+        {
+          "ep_id": 110,
+          "count": 5,
+          "first_anchor": "claude-1"
+        },
+        {
+          "ep_id": 121,
+          "count": 2,
+          "first_anchor": "claude-1"
+        }
+      ]
+    },
+    {
+      "id": "jensen-huang",
+      "label": "Jensen Huang",
+      "type": "person",
+      "total": 10,
+      "eps": [
+        {
+          "ep_id": 107,
+          "count": 1,
+          "first_anchor": "jensen-huang-1"
+        },
+        {
+          "ep_id": 108,
+          "count": 1,
+          "first_anchor": "jensen-huang-1"
+        },
+        {
+          "ep_id": 115,
+          "count": 3,
+          "first_anchor": "jensen-huang-1"
+        },
+        {
+          "ep_id": 123,
+          "count": 5,
+          "first_anchor": "jensen-huang-1"
+        }
+      ]
+    },
+    {
+      "id": "jinwon-lee",
+      "label": "이진원",
+      "type": "person",
+      "total": 10,
+      "eps": [
+        {
+          "ep_id": 90,
+          "count": 10,
+          "first_anchor": "jinwon-lee-1"
         }
       ]
     },
@@ -1006,13 +961,8 @@
       "total": 9,
       "eps": [
         {
-          "ep_id": 76,
-          "count": 1,
-          "first_anchor": "ax-1"
-        },
-        {
           "ep_id": 77,
-          "count": 1,
+          "count": 2,
           "first_anchor": "ax-1"
         },
         {
@@ -1028,48 +978,53 @@
       ]
     },
     {
-      "id": "fable",
-      "label": "Fable",
-      "type": "model",
+      "id": "demis-hassabis",
+      "label": "Demis Hassabis",
+      "type": "person",
       "total": 9,
       "eps": [
         {
-          "ep_id": 103,
-          "count": 9,
-          "first_anchor": "fable-1"
-        }
-      ]
-    },
-    {
-      "id": "hbm",
-      "label": "HBM",
-      "type": "concept",
-      "total": 9,
-      "eps": [
-        {
-          "ep_id": 90,
-          "count": 1,
-          "first_anchor": "hbm-1"
-        },
-        {
-          "ep_id": 96,
-          "count": 2,
-          "first_anchor": "hbm-1"
+          "ep_id": 80,
+          "count": 7,
+          "first_anchor": "demis-hassabis-1"
         },
         {
           "ep_id": 106,
           "count": 1,
-          "first_anchor": "hbm-1"
+          "first_anchor": "demis-hassabis-1"
         },
         {
           "ep_id": 109,
-          "count": 2,
-          "first_anchor": "hbm-1"
+          "count": 1,
+          "first_anchor": "demis-hassabis-1"
+        }
+      ]
+    },
+    {
+      "id": "kv",
+      "label": "KV 캐시",
+      "type": "concept",
+      "total": 9,
+      "eps": [
+        {
+          "ep_id": 86,
+          "count": 1,
+          "first_anchor": "kv-1"
         },
         {
-          "ep_id": 112,
-          "count": 3,
-          "first_anchor": "hbm-1"
+          "ep_id": 95,
+          "count": 1,
+          "first_anchor": "kv-1"
+        },
+        {
+          "ep_id": 96,
+          "count": 6,
+          "first_anchor": "kv-1"
+        },
+        {
+          "ep_id": 120,
+          "count": 1,
+          "first_anchor": "kv-1"
         }
       ]
     },
@@ -1113,81 +1068,112 @@
       ]
     },
     {
-      "id": "ai-for-science",
-      "label": "AI for Science",
+      "id": "pretraining",
+      "label": "프리트레이닝",
+      "type": "concept",
+      "total": 9,
+      "eps": [
+        {
+          "ep_id": 75,
+          "count": 4,
+          "first_anchor": "pretraining-1"
+        },
+        {
+          "ep_id": 77,
+          "count": 5,
+          "first_anchor": "pretraining-1"
+        }
+      ]
+    },
+    {
+      "id": "alphago",
+      "label": "AlphaGo",
+      "type": "model",
+      "total": 8,
+      "eps": [
+        {
+          "ep_id": 75,
+          "count": 1,
+          "first_anchor": "alphago-1"
+        },
+        {
+          "ep_id": 90,
+          "count": 7,
+          "first_anchor": "alphago-1"
+        }
+      ]
+    },
+    {
+      "id": "andrej-karpathy",
+      "label": "Andrej Karpathy",
+      "type": "person",
+      "total": 8,
+      "eps": [
+        {
+          "ep_id": 77,
+          "count": 1,
+          "first_anchor": "andrej-karpathy-1"
+        },
+        {
+          "ep_id": 82,
+          "count": 4,
+          "first_anchor": "andrej-karpathy-1"
+        },
+        {
+          "ep_id": 83,
+          "count": 2,
+          "first_anchor": "andrej-karpathy-1"
+        },
+        {
+          "ep_id": 115,
+          "count": 1,
+          "first_anchor": "andrej-karpathy-1"
+        }
+      ]
+    },
+    {
+      "id": "coreweave",
+      "label": "CoreWeave",
       "type": "concept",
       "total": 8,
       "eps": [
         {
-          "ep_id": 85,
-          "count": 1,
-          "first_anchor": "ai-for-science-1"
-        },
-        {
-          "ep_id": 89,
-          "count": 1,
-          "first_anchor": "ai-for-science-1"
-        },
-        {
-          "ep_id": 92,
-          "count": 3,
-          "first_anchor": "ai-for-science-1"
-        },
-        {
-          "ep_id": 94,
-          "count": 1,
-          "first_anchor": "ai-for-science-1"
-        },
-        {
-          "ep_id": 104,
-          "count": 2,
-          "first_anchor": "ai-for-science-1"
+          "ep_id": 120,
+          "count": 8,
+          "first_anchor": "coreweave-1"
         }
       ]
     },
     {
-      "id": "astra",
-      "label": "Astra",
-      "type": "model",
+      "id": "dario-amodei",
+      "label": "Dario Amodei",
+      "type": "person",
       "total": 8,
       "eps": [
         {
-          "ep_id": 114,
-          "count": 6,
-          "first_anchor": "astra-1"
+          "ep_id": 45,
+          "count": 1,
+          "first_anchor": "dario-amodei-1"
         },
-        {
-          "ep_id": 116,
-          "count": 2,
-          "first_anchor": "astra-1"
-        }
-      ]
-    },
-    {
-      "id": "claude",
-      "label": "Claude",
-      "type": "model",
-      "total": 8,
-      "eps": [
         {
           "ep_id": 76,
           "count": 1,
-          "first_anchor": "claude-1"
+          "first_anchor": "dario-amodei-1"
         },
         {
-          "ep_id": 79,
+          "ep_id": 88,
+          "count": 1,
+          "first_anchor": "dario-amodei-1"
+        },
+        {
+          "ep_id": 107,
           "count": 2,
-          "first_anchor": "claude-1"
+          "first_anchor": "dario-amodei-1"
         },
         {
-          "ep_id": 110,
-          "count": 2,
-          "first_anchor": "claude-1"
-        },
-        {
-          "ep_id": 121,
+          "ep_id": 115,
           "count": 3,
-          "first_anchor": "claude-1"
+          "first_anchor": "dario-amodei-1"
         }
       ]
     },
@@ -1220,181 +1206,145 @@
       ]
     },
     {
-      "id": "ilya-sutskever",
-      "label": "Ilya Sutskever",
-      "type": "person",
-      "total": 8,
-      "eps": [
-        {
-          "ep_id": 78,
-          "count": 8,
-          "first_anchor": "ilya-sutskever-1"
-        }
-      ]
-    },
-    {
-      "id": "pre-training",
-      "label": "pre-training",
+      "id": "hbm",
+      "label": "HBM",
       "type": "concept",
       "total": 8,
       "eps": [
         {
-          "ep_id": 77,
-          "count": 3,
-          "first_anchor": "pre-training-1"
-        },
-        {
-          "ep_id": 78,
-          "count": 3,
-          "first_anchor": "pre-training-1"
-        },
-        {
-          "ep_id": 81,
+          "ep_id": 96,
           "count": 2,
-          "first_anchor": "pre-training-1"
-        }
-      ]
-    },
-    {
-      "id": "alphago",
-      "label": "AlphaGo",
-      "type": "model",
-      "total": 7,
-      "eps": [
-        {
-          "ep_id": 75,
-          "count": 1,
-          "first_anchor": "alphago-1"
-        },
-        {
-          "ep_id": 90,
-          "count": 6,
-          "first_anchor": "alphago-1"
-        }
-      ]
-    },
-    {
-      "id": "gemini",
-      "label": "Gemini",
-      "type": "model",
-      "total": 7,
-      "eps": [
-        {
-          "ep_id": 45,
-          "count": 2,
-          "first_anchor": "gemini-1"
-        },
-        {
-          "ep_id": 76,
-          "count": 1,
-          "first_anchor": "gemini-1"
-        },
-        {
-          "ep_id": 79,
-          "count": 1,
-          "first_anchor": "gemini-1"
+          "first_anchor": "hbm-1"
         },
         {
           "ep_id": 106,
+          "count": 1,
+          "first_anchor": "hbm-1"
+        },
+        {
+          "ep_id": 109,
+          "count": 2,
+          "first_anchor": "hbm-1"
+        },
+        {
+          "ep_id": 112,
           "count": 3,
-          "first_anchor": "gemini-1"
+          "first_anchor": "hbm-1"
         }
       ]
     },
     {
-      "id": "antigravity",
-      "label": "Google Antigravity",
+      "id": "sparse-attention",
+      "label": "Sparse Attention",
       "type": "concept",
+      "total": 8,
+      "eps": [
+        {
+          "ep_id": 88,
+          "count": 2,
+          "first_anchor": "sparse-attention-1"
+        },
+        {
+          "ep_id": 95,
+          "count": 6,
+          "first_anchor": "sparse-attention-1"
+        }
+      ]
+    },
+    {
+      "id": "taste",
+      "label": "취향",
+      "type": "concept",
+      "total": 8,
+      "eps": [
+        {
+          "ep_id": 78,
+          "count": 5,
+          "first_anchor": "taste-1"
+        },
+        {
+          "ep_id": 92,
+          "count": 1,
+          "first_anchor": "taste-1"
+        },
+        {
+          "ep_id": 101,
+          "count": 2,
+          "first_anchor": "taste-1"
+        }
+      ]
+    },
+    {
+      "id": "ai-for-science",
+      "label": "AI for Science",
+      "type": "concept",
+      "total": 7,
+      "eps": [
+        {
+          "ep_id": 89,
+          "count": 1,
+          "first_anchor": "ai-for-science-1"
+        },
+        {
+          "ep_id": 92,
+          "count": 3,
+          "first_anchor": "ai-for-science-1"
+        },
+        {
+          "ep_id": 94,
+          "count": 1,
+          "first_anchor": "ai-for-science-1"
+        },
+        {
+          "ep_id": 104,
+          "count": 2,
+          "first_anchor": "ai-for-science-1"
+        }
+      ]
+    },
+    {
+      "id": "gemini3",
+      "label": "Gemini 3",
+      "type": "model",
       "total": 7,
       "eps": [
         {
           "ep_id": 77,
-          "count": 6,
-          "first_anchor": "antigravity-1"
-        },
-        {
-          "ep_id": 78,
-          "count": 1,
-          "first_anchor": "antigravity-1"
+          "count": 7,
+          "first_anchor": "gemini3-1"
         }
       ]
     },
     {
-      "id": "jensen-huang",
-      "label": "Jensen Huang",
+      "id": "noam-brown",
+      "label": "Noam Brown",
       "type": "person",
       "total": 7,
       "eps": [
         {
-          "ep_id": 107,
-          "count": 1,
-          "first_anchor": "jensen-huang-1"
-        },
-        {
-          "ep_id": 108,
-          "count": 1,
-          "first_anchor": "jensen-huang-1"
-        },
-        {
-          "ep_id": 115,
-          "count": 5,
-          "first_anchor": "jensen-huang-1"
-        }
-      ]
-    },
-    {
-      "id": "metr",
-      "label": "METR",
-      "type": "concept",
-      "total": 7,
-      "eps": [
-        {
-          "ep_id": 79,
-          "count": 1,
-          "first_anchor": "metr-1"
+          "ep_id": 78,
+          "count": 2,
+          "first_anchor": "noam-brown-1"
         },
         {
           "ep_id": 82,
           "count": 1,
-          "first_anchor": "metr-1"
+          "first_anchor": "noam-brown-1"
         },
         {
-          "ep_id": 87,
+          "ep_id": 90,
           "count": 1,
-          "first_anchor": "metr-1"
+          "first_anchor": "noam-brown-1"
+        },
+        {
+          "ep_id": 102,
+          "count": 1,
+          "first_anchor": "noam-brown-1"
         },
         {
           "ep_id": 115,
           "count": 2,
-          "first_anchor": "metr-1"
-        },
-        {
-          "ep_id": 122,
-          "count": 2,
-          "first_anchor": "metr-1"
-        }
-      ]
-    },
-    {
-      "id": "nvidia",
-      "label": "NVIDIA",
-      "type": "concept",
-      "total": 7,
-      "eps": [
-        {
-          "ep_id": 45,
-          "count": 2,
-          "first_anchor": "nvidia-1"
-        },
-        {
-          "ep_id": 78,
-          "count": 1,
-          "first_anchor": "nvidia-1"
-        },
-        {
-          "ep_id": 113,
-          "count": 4,
-          "first_anchor": "nvidia-1"
+          "first_anchor": "noam-brown-1"
         }
       ]
     },
@@ -1412,33 +1362,15 @@
       ]
     },
     {
-      "id": "sparse-attention",
-      "label": "Sparse Attention",
+      "id": "symbiosis",
+      "label": "공생",
       "type": "concept",
       "total": 7,
       "eps": [
         {
-          "ep_id": 88,
-          "count": 1,
-          "first_anchor": "sparse-attention-1"
-        },
-        {
-          "ep_id": 95,
-          "count": 6,
-          "first_anchor": "sparse-attention-1"
-        }
-      ]
-    },
-    {
-      "id": "sovereign-foundation-model",
-      "label": "독자 파운데이션 모델",
-      "type": "concept",
-      "total": 7,
-      "eps": [
-        {
-          "ep_id": 111,
+          "ep_id": 79,
           "count": 7,
-          "first_anchor": "sovereign-foundation-model-1"
+          "first_anchor": "symbiosis-1"
         }
       ]
     },
@@ -1456,6 +1388,52 @@
       ]
     },
     {
+      "id": "elon-musk",
+      "label": "일론 머스크",
+      "type": "person",
+      "total": 7,
+      "eps": [
+        {
+          "ep_id": 85,
+          "count": 1,
+          "first_anchor": "elon-musk-1"
+        },
+        {
+          "ep_id": 106,
+          "count": 2,
+          "first_anchor": "elon-musk-1"
+        },
+        {
+          "ep_id": 115,
+          "count": 4,
+          "first_anchor": "elon-musk-1"
+        }
+      ]
+    },
+    {
+      "id": "posttrain",
+      "label": "포스트 트레이닝",
+      "type": "concept",
+      "total": 7,
+      "eps": [
+        {
+          "ep_id": 75,
+          "count": 2,
+          "first_anchor": "posttrain-1"
+        },
+        {
+          "ep_id": 81,
+          "count": 3,
+          "first_anchor": "posttrain-1"
+        },
+        {
+          "ep_id": 100,
+          "count": 2,
+          "first_anchor": "posttrain-1"
+        }
+      ]
+    },
+    {
       "id": "frontier-model",
       "label": "프런티어 모델",
       "type": "concept",
@@ -1469,6 +1447,19 @@
       ]
     },
     {
+      "id": "hanmi-kindergarten",
+      "label": "한미유치원",
+      "type": "concept",
+      "total": 7,
+      "eps": [
+        {
+          "ep_id": 76,
+          "count": 7,
+          "first_anchor": "hanmi-kindergarten-1"
+        }
+      ]
+    },
+    {
       "id": "cot",
       "label": "CoT",
       "type": "concept",
@@ -1478,19 +1469,6 @@
           "ep_id": 75,
           "count": 6,
           "first_anchor": "cot-1"
-        }
-      ]
-    },
-    {
-      "id": "coreweave",
-      "label": "CoreWeave",
-      "type": "concept",
-      "total": 6,
-      "eps": [
-        {
-          "ep_id": 120,
-          "count": 6,
-          "first_anchor": "coreweave-1"
         }
       ]
     },
@@ -1518,79 +1496,58 @@
       ]
     },
     {
-      "id": "demis-hassabis",
-      "label": "Demis Hassabis",
+      "id": "dwarkesh",
+      "label": "Dwarkesh",
       "type": "person",
       "total": 6,
       "eps": [
         {
-          "ep_id": 80,
-          "count": 4,
-          "first_anchor": "demis-hassabis-1"
-        },
-        {
-          "ep_id": 106,
-          "count": 1,
-          "first_anchor": "demis-hassabis-1"
-        },
-        {
-          "ep_id": 109,
-          "count": 1,
-          "first_anchor": "demis-hassabis-1"
-        }
-      ]
-    },
-    {
-      "id": "gpt-52",
-      "label": "GPT-5.2",
-      "type": "model",
-      "total": 6,
-      "eps": [
-        {
-          "ep_id": 79,
+          "ep_id": 92,
           "count": 2,
-          "first_anchor": "gpt-52-1"
+          "first_anchor": "dwarkesh-1"
         },
         {
-          "ep_id": 80,
-          "count": 4,
-          "first_anchor": "gpt-52-1"
-        }
-      ]
-    },
-    {
-      "id": "kimi-k2",
-      "label": "Kimi K2 Thinking",
-      "type": "model",
-      "total": 6,
-      "eps": [
-        {
-          "ep_id": 75,
-          "count": 5,
-          "first_anchor": "kimi-k2-1"
-        },
-        {
-          "ep_id": 83,
+          "ep_id": 96,
           "count": 1,
-          "first_anchor": "kimi-k2-1"
+          "first_anchor": "dwarkesh-1"
+        },
+        {
+          "ep_id": 97,
+          "count": 2,
+          "first_anchor": "dwarkesh-1"
+        },
+        {
+          "ep_id": 123,
+          "count": 1,
+          "first_anchor": "dwarkesh-1"
         }
       ]
     },
     {
-      "id": "mvk",
-      "label": "MVK",
+      "id": "metr",
+      "label": "METR",
       "type": "concept",
       "total": 6,
       "eps": [
         {
-          "ep_id": 83,
-          "count": 3,
-          "first_anchor": "mvk-1"
+          "ep_id": 87,
+          "count": 1,
+          "first_anchor": "metr-1"
         },
         {
-          "ep_id": 87,
-          "count": 3,
-          "first_anchor": "mvk-1"
+          "ep_id": 115,
+          "count": 2,
+          "first_anchor": "metr-1"
+        },
+        {
+          "ep_id": 122,
+          "count": 2,
+          "first_anchor": "metr-1"
+        },
+        {
+          "ep_id": 123,
+          "count": 1,
+          "first_anchor": "metr-1"
         }
       ]
     },
@@ -1608,39 +1565,6 @@
       ]
     },
     {
-      "id": "noam-brown",
-      "label": "Noam Brown",
-      "type": "person",
-      "total": 6,
-      "eps": [
-        {
-          "ep_id": 78,
-          "count": 1,
-          "first_anchor": "noam-brown-1"
-        },
-        {
-          "ep_id": 82,
-          "count": 1,
-          "first_anchor": "noam-brown-1"
-        },
-        {
-          "ep_id": 90,
-          "count": 1,
-          "first_anchor": "noam-brown-1"
-        },
-        {
-          "ep_id": 102,
-          "count": 1,
-          "first_anchor": "noam-brown-1"
-        },
-        {
-          "ep_id": 115,
-          "count": 2,
-          "first_anchor": "noam-brown-1"
-        }
-      ]
-    },
-    {
       "id": "non-verifiable-data",
       "label": "Non-Verifiable Data Domain",
       "type": "concept",
@@ -1654,20 +1578,33 @@
       ]
     },
     {
-      "id": "opus-5",
-      "label": "Opus 5",
+      "id": "peter-steinberger",
+      "label": "Peter Steinberger",
+      "type": "person",
+      "total": 6,
+      "eps": [
+        {
+          "ep_id": 85,
+          "count": 6,
+          "first_anchor": "peter-steinberger-1"
+        }
+      ]
+    },
+    {
+      "id": "solar",
+      "label": "SOLAR",
       "type": "model",
       "total": 6,
       "eps": [
         {
-          "ep_id": 106,
-          "count": 3,
-          "first_anchor": "opus-5-1"
+          "ep_id": 109,
+          "count": 1,
+          "first_anchor": "solar-1"
         },
         {
-          "ep_id": 110,
-          "count": 3,
-          "first_anchor": "opus-5-1"
+          "ep_id": 111,
+          "count": 5,
+          "first_anchor": "solar-1"
         }
       ]
     },
@@ -1716,52 +1653,6 @@
       ]
     },
     {
-      "id": "distillation",
-      "label": "distillation",
-      "type": "concept",
-      "total": 6,
-      "eps": [
-        {
-          "ep_id": 45,
-          "count": 1,
-          "first_anchor": "distillation-1"
-        },
-        {
-          "ep_id": 110,
-          "count": 5,
-          "first_anchor": "distillation-1"
-        }
-      ]
-    },
-    {
-      "id": "test-time-compute",
-      "label": "test-time compute",
-      "type": "concept",
-      "total": 6,
-      "eps": [
-        {
-          "ep_id": 45,
-          "count": 1,
-          "first_anchor": "test-time-compute-1"
-        },
-        {
-          "ep_id": 82,
-          "count": 1,
-          "first_anchor": "test-time-compute-1"
-        },
-        {
-          "ep_id": 102,
-          "count": 3,
-          "first_anchor": "test-time-compute-1"
-        },
-        {
-          "ep_id": 114,
-          "count": 1,
-          "first_anchor": "test-time-compute-1"
-        }
-      ]
-    },
-    {
       "id": "vllm",
       "label": "vLLM·SGLang",
       "type": "concept",
@@ -1798,6 +1689,19 @@
       ]
     },
     {
+      "id": "dokpamo",
+      "label": "독파모",
+      "type": "concept",
+      "total": 6,
+      "eps": [
+        {
+          "ep_id": 111,
+          "count": 6,
+          "first_anchor": "dokpamo-1"
+        }
+      ]
+    },
+    {
       "id": "industrial-design",
       "label": "산업디자인",
       "type": "concept",
@@ -1807,19 +1711,6 @@
           "ep_id": 101,
           "count": 6,
           "first_anchor": "industrial-design-1"
-        }
-      ]
-    },
-    {
-      "id": "open-weights",
-      "label": "오픈웨이트",
-      "type": "concept",
-      "total": 6,
-      "eps": [
-        {
-          "ep_id": 107,
-          "count": 6,
-          "first_anchor": "open-weights-1"
         }
       ]
     },
@@ -1838,6 +1729,19 @@
           "ep_id": 112,
           "count": 1,
           "first_anchor": "speculative-decoding-1"
+        }
+      ]
+    },
+    {
+      "id": "frontier-lab",
+      "label": "프론티어 랩",
+      "type": "concept",
+      "total": 6,
+      "eps": [
+        {
+          "ep_id": 120,
+          "count": 6,
+          "first_anchor": "frontier-lab-1"
         }
       ]
     },
@@ -1870,25 +1774,15 @@
       ]
     },
     {
-      "id": "agi",
-      "label": "AGI",
+      "id": "aaii",
+      "label": "AAII",
       "type": "concept",
       "total": 5,
       "eps": [
         {
-          "ep_id": 76,
-          "count": 1,
-          "first_anchor": "agi-1"
-        },
-        {
-          "ep_id": 78,
-          "count": 1,
-          "first_anchor": "agi-1"
-        },
-        {
-          "ep_id": 79,
-          "count": 3,
-          "first_anchor": "agi-1"
+          "ep_id": 111,
+          "count": 5,
+          "first_anchor": "aaii-1"
         }
       ]
     },
@@ -1947,47 +1841,6 @@
       ]
     },
     {
-      "id": "opus55",
-      "label": "Claude Opus 5.5",
-      "type": "model",
-      "total": 5,
-      "eps": [
-        {
-          "ep_id": 116,
-          "count": 4,
-          "first_anchor": "opus55-1"
-        },
-        {
-          "ep_id": 121,
-          "count": 1,
-          "first_anchor": "opus55-1"
-        }
-      ]
-    },
-    {
-      "id": "dwarkesh",
-      "label": "Dwarkesh",
-      "type": "person",
-      "total": 5,
-      "eps": [
-        {
-          "ep_id": 92,
-          "count": 2,
-          "first_anchor": "dwarkesh-1"
-        },
-        {
-          "ep_id": 96,
-          "count": 1,
-          "first_anchor": "dwarkesh-1"
-        },
-        {
-          "ep_id": 97,
-          "count": 2,
-          "first_anchor": "dwarkesh-1"
-        }
-      ]
-    },
-    {
       "id": "fable5",
       "label": "Fable 5",
       "type": "model",
@@ -2032,29 +1885,6 @@
       ]
     },
     {
-      "id": "gpt-5",
-      "label": "GPT-5",
-      "type": "model",
-      "total": 5,
-      "eps": [
-        {
-          "ep_id": 75,
-          "count": 1,
-          "first_anchor": "gpt-5-1"
-        },
-        {
-          "ep_id": 78,
-          "count": 2,
-          "first_anchor": "gpt-5-1"
-        },
-        {
-          "ep_id": 80,
-          "count": 2,
-          "first_anchor": "gpt-5-1"
-        }
-      ]
-    },
-    {
       "id": "gpt-5-6-sol",
       "label": "GPT-5.6 Sol",
       "type": "model",
@@ -2068,20 +1898,33 @@
       ]
     },
     {
-      "id": "google-deepmind",
-      "label": "Google DeepMind",
+      "id": "gemini",
+      "label": "Gemini",
       "type": "model",
       "total": 5,
       "eps": [
         {
-          "ep_id": 77,
-          "count": 1,
-          "first_anchor": "google-deepmind-1"
+          "ep_id": 45,
+          "count": 2,
+          "first_anchor": "gemini-1"
         },
         {
-          "ep_id": 80,
-          "count": 4,
-          "first_anchor": "google-deepmind-1"
+          "ep_id": 106,
+          "count": 3,
+          "first_anchor": "gemini-1"
+        }
+      ]
+    },
+    {
+      "id": "antigravity",
+      "label": "Google Antigravity",
+      "type": "concept",
+      "total": 5,
+      "eps": [
+        {
+          "ep_id": 77,
+          "count": 5,
+          "first_anchor": "antigravity-1"
         }
       ]
     },
@@ -2099,20 +1942,33 @@
       ]
     },
     {
-      "id": "kimi",
-      "label": "Kimi",
+      "id": "gqa",
+      "label": "Grouped-Query Attention",
+      "type": "concept",
+      "total": 5,
+      "eps": [
+        {
+          "ep_id": 83,
+          "count": 2,
+          "first_anchor": "gqa-1"
+        },
+        {
+          "ep_id": 112,
+          "count": 3,
+          "first_anchor": "gqa-1"
+        }
+      ]
+    },
+    {
+      "id": "kimi-k2",
+      "label": "Kimi K2 Thinking",
       "type": "model",
       "total": 5,
       "eps": [
         {
-          "ep_id": 81,
-          "count": 2,
-          "first_anchor": "kimi-1"
-        },
-        {
-          "ep_id": 121,
-          "count": 3,
-          "first_anchor": "kimi-1"
+          "ep_id": 75,
+          "count": 5,
+          "first_anchor": "kimi-k2-1"
         }
       ]
     },
@@ -2136,6 +1992,19 @@
           "ep_id": 97,
           "count": 1,
           "first_anchor": "lablup-1"
+        }
+      ]
+    },
+    {
+      "id": "nanobananapro",
+      "label": "Nano Banana Pro",
+      "type": "model",
+      "total": 5,
+      "eps": [
+        {
+          "ep_id": 77,
+          "count": 5,
+          "first_anchor": "nanobananapro-1"
         }
       ]
     },
@@ -2171,7 +2040,7 @@
       ]
     },
     {
-      "id": "pi-agent",
+      "id": "pi",
       "label": "Pi",
       "type": "concept",
       "total": 5,
@@ -2179,38 +2048,7 @@
         {
           "ep_id": 85,
           "count": 5,
-          "first_anchor": "pi-agent-1"
-        }
-      ]
-    },
-    {
-      "id": "platform-37",
-      "label": "Platform 37",
-      "type": "concept",
-      "total": 5,
-      "eps": [
-        {
-          "ep_id": 90,
-          "count": 5,
-          "first_anchor": "platform-37-1"
-        }
-      ]
-    },
-    {
-      "id": "qwen",
-      "label": "Qwen",
-      "type": "model",
-      "total": 5,
-      "eps": [
-        {
-          "ep_id": 106,
-          "count": 2,
-          "first_anchor": "qwen-1"
-        },
-        {
-          "ep_id": 122,
-          "count": 3,
-          "first_anchor": "qwen-1"
+          "first_anchor": "pi-1"
         }
       ]
     },
@@ -2224,24 +2062,6 @@
           "ep_id": 111,
           "count": 5,
           "first_anchor": "richard-sutton-1"
-        }
-      ]
-    },
-    {
-      "id": "solar",
-      "label": "SOLAR",
-      "type": "model",
-      "total": 5,
-      "eps": [
-        {
-          "ep_id": 109,
-          "count": 1,
-          "first_anchor": "solar-1"
-        },
-        {
-          "ep_id": 111,
-          "count": 4,
-          "first_anchor": "solar-1"
         }
       ]
     },
@@ -2272,25 +2092,25 @@
       ]
     },
     {
-      "id": "verifiable-reward",
-      "label": "verifiable reward function",
+      "id": "test-time-compute",
+      "label": "test-time compute",
       "type": "concept",
       "total": 5,
       "eps": [
         {
           "ep_id": 45,
+          "count": 1,
+          "first_anchor": "test-time-compute-1"
+        },
+        {
+          "ep_id": 102,
           "count": 3,
-          "first_anchor": "verifiable-reward-1"
+          "first_anchor": "test-time-compute-1"
         },
         {
-          "ep_id": 79,
+          "ep_id": 114,
           "count": 1,
-          "first_anchor": "verifiable-reward-1"
-        },
-        {
-          "ep_id": 80,
-          "count": 1,
-          "first_anchor": "verifiable-reward-1"
+          "first_anchor": "test-time-compute-1"
         }
       ]
     },
@@ -2313,54 +2133,69 @@
       ]
     },
     {
-      "id": "misalignment",
-      "label": "오정렬",
-      "type": "concept",
-      "total": 5,
-      "eps": [
-        {
-          "ep_id": 110,
-          "count": 5,
-          "first_anchor": "misalignment-1"
-        }
-      ]
-    },
-    {
-      "id": "recursive-self-improvement",
-      "label": "재귀적 자기 개선",
+      "id": "control-plane",
+      "label": "컨트롤 플레인",
       "type": "concept",
       "total": 5,
       "eps": [
         {
           "ep_id": 107,
-          "count": 5,
-          "first_anchor": "recursive-self-improvement-1"
+          "count": 1,
+          "first_anchor": "control-plane-1"
+        },
+        {
+          "ep_id": 110,
+          "count": 2,
+          "first_anchor": "control-plane-1"
+        },
+        {
+          "ep_id": 111,
+          "count": 2,
+          "first_anchor": "control-plane-1"
         }
       ]
     },
     {
-      "id": "compute",
-      "label": "컴퓨트",
+      "id": "programmazione",
+      "label": "프로그램(programmazione)",
       "type": "concept",
       "total": 5,
       "eps": [
         {
-          "ep_id": 121,
+          "ep_id": 76,
           "count": 5,
-          "first_anchor": "compute-1"
+          "first_anchor": "programmazione-1"
         }
       ]
     },
     {
-      "id": "aaii",
-      "label": "AAII",
+      "id": "progettazione",
+      "label": "프로젝트(progettazione)",
+      "type": "concept",
+      "total": 5,
+      "eps": [
+        {
+          "ep_id": 76,
+          "count": 5,
+          "first_anchor": "progettazione-1"
+        }
+      ]
+    },
+    {
+      "id": "3blue1brown",
+      "label": "3Blue1Brown",
       "type": "concept",
       "total": 4,
       "eps": [
         {
-          "ep_id": 111,
-          "count": 4,
-          "first_anchor": "aaii-1"
+          "ep_id": 83,
+          "count": 2,
+          "first_anchor": "3blue1brown-1"
+        },
+        {
+          "ep_id": 119,
+          "count": 2,
+          "first_anchor": "3blue1brown-1"
         }
       ]
     },
@@ -2430,6 +2265,32 @@
       ]
     },
     {
+      "id": "opus55",
+      "label": "Claude Opus 5.5",
+      "type": "model",
+      "total": 4,
+      "eps": [
+        {
+          "ep_id": 116,
+          "count": 4,
+          "first_anchor": "opus55-1"
+        }
+      ]
+    },
+    {
+      "id": "fable-5-2",
+      "label": "Fable 5.2",
+      "type": "model",
+      "total": 4,
+      "eps": [
+        {
+          "ep_id": 123,
+          "count": 4,
+          "first_anchor": "fable-5-2-1"
+        }
+      ]
+    },
+    {
       "id": "gan",
       "label": "GAN",
       "type": "concept",
@@ -2448,56 +2309,46 @@
       ]
     },
     {
-      "id": "gdpval",
-      "label": "GDPVal",
+      "id": "kda",
+      "label": "Kimi Delta Attention",
       "type": "concept",
       "total": 4,
       "eps": [
         {
-          "ep_id": 79,
-          "count": 3,
-          "first_anchor": "gdpval-1"
-        },
-        {
-          "ep_id": 121,
-          "count": 1,
-          "first_anchor": "gdpval-1"
+          "ep_id": 107,
+          "count": 4,
+          "first_anchor": "kda-1"
         }
       ]
     },
     {
-      "id": "imagenet",
-      "label": "ImageNet",
+      "id": "lpddr",
+      "label": "LPDDR",
       "type": "concept",
       "total": 4,
       "eps": [
         {
           "ep_id": 90,
-          "count": 4,
-          "first_anchor": "imagenet-1"
+          "count": 2,
+          "first_anchor": "lpddr-1"
+        },
+        {
+          "ep_id": 112,
+          "count": 2,
+          "first_anchor": "lpddr-1"
         }
       ]
     },
     {
-      "id": "llm",
-      "label": "LLM",
-      "type": "concept",
+      "id": "mamba",
+      "label": "Mamba",
+      "type": "model",
       "total": 4,
       "eps": [
         {
-          "ep_id": 76,
-          "count": 2,
-          "first_anchor": "llm-1"
-        },
-        {
-          "ep_id": 78,
-          "count": 1,
-          "first_anchor": "llm-1"
-        },
-        {
-          "ep_id": 79,
-          "count": 1,
-          "first_anchor": "llm-1"
+          "ep_id": 80,
+          "count": 4,
+          "first_anchor": "mamba-1"
         }
       ]
     },
@@ -2524,6 +2375,19 @@
           "ep_id": 85,
           "count": 4,
           "first_anchor": "moltbook-1"
+        }
+      ]
+    },
+    {
+      "id": "oh-my-opencode",
+      "label": "Oh-My-Opencode",
+      "type": "concept",
+      "total": 4,
+      "eps": [
+        {
+          "ep_id": 83,
+          "count": 4,
+          "first_anchor": "oh-my-opencode-1"
         }
       ]
     },
@@ -2582,6 +2446,37 @@
       ]
     },
     {
+      "id": "platform-37",
+      "label": "Platform 37",
+      "type": "concept",
+      "total": 4,
+      "eps": [
+        {
+          "ep_id": 90,
+          "count": 4,
+          "first_anchor": "platform-37-1"
+        }
+      ]
+    },
+    {
+      "id": "qwen",
+      "label": "Qwen",
+      "type": "model",
+      "total": 4,
+      "eps": [
+        {
+          "ep_id": 106,
+          "count": 2,
+          "first_anchor": "qwen-1"
+        },
+        {
+          "ep_id": 123,
+          "count": 2,
+          "first_anchor": "qwen-1"
+        }
+      ]
+    },
+    {
       "id": "rlhf",
       "label": "RLHF",
       "type": "concept",
@@ -2623,15 +2518,25 @@
       ]
     },
     {
-      "id": "autoregressive",
-      "label": "auto-regressive",
+      "id": "capability-overhang",
+      "label": "capability overhang",
       "type": "concept",
       "total": 4,
       "eps": [
         {
-          "ep_id": 83,
-          "count": 4,
-          "first_anchor": "autoregressive-1"
+          "ep_id": 85,
+          "count": 2,
+          "first_anchor": "capability-overhang-1"
+        },
+        {
+          "ep_id": 91,
+          "count": 1,
+          "first_anchor": "capability-overhang-1"
+        },
+        {
+          "ep_id": 94,
+          "count": 1,
+          "first_anchor": "capability-overhang-1"
         }
       ]
     },
@@ -2649,46 +2554,51 @@
       ]
     },
     {
-      "id": "operation-loop",
-      "label": "operation loop",
+      "id": "verifiable-reward",
+      "label": "verifiable reward function",
       "type": "concept",
       "total": 4,
       "eps": [
         {
-          "ep_id": 120,
-          "count": 4,
-          "first_anchor": "operation-loop-1"
-        }
-      ]
-    },
-    {
-      "id": "soft-lookup",
-      "label": "soft lookup",
-      "type": "concept",
-      "total": 4,
-      "eps": [
-        {
-          "ep_id": 83,
-          "count": 4,
-          "first_anchor": "soft-lookup-1"
-        }
-      ]
-    },
-    {
-      "id": "top-k",
-      "label": "top-k",
-      "type": "concept",
-      "total": 4,
-      "eps": [
-        {
-          "ep_id": 83,
-          "count": 1,
-          "first_anchor": "top-k-1"
+          "ep_id": 45,
+          "count": 3,
+          "first_anchor": "verifiable-reward-1"
         },
         {
-          "ep_id": 95,
+          "ep_id": 80,
+          "count": 1,
+          "first_anchor": "verifiable-reward-1"
+        }
+      ]
+    },
+    {
+      "id": "runaways-alliance",
+      "label": "도망자 연합",
+      "type": "concept",
+      "total": 4,
+      "eps": [
+        {
+          "ep_id": 79,
+          "count": 4,
+          "first_anchor": "runaways-alliance-1"
+        }
+      ]
+    },
+    {
+      "id": "multi-agent",
+      "label": "멀티 에이전트",
+      "type": "concept",
+      "total": 4,
+      "eps": [
+        {
+          "ep_id": 88,
+          "count": 1,
+          "first_anchor": "multi-agent-1"
+        },
+        {
+          "ep_id": 115,
           "count": 3,
-          "first_anchor": "top-k-1"
+          "first_anchor": "multi-agent-1"
         }
       ]
     },
@@ -2706,6 +2616,29 @@
       ]
     },
     {
+      "id": "sam-altman",
+      "label": "샘 올트먼",
+      "type": "person",
+      "total": 4,
+      "eps": [
+        {
+          "ep_id": 85,
+          "count": 1,
+          "first_anchor": "sam-altman-1"
+        },
+        {
+          "ep_id": 106,
+          "count": 1,
+          "first_anchor": "sam-altman-1"
+        },
+        {
+          "ep_id": 115,
+          "count": 2,
+          "first_anchor": "sam-altman-1"
+        }
+      ]
+    },
+    {
       "id": "silicon-photonics",
       "label": "실리콘 포토닉스",
       "type": "concept",
@@ -2715,6 +2648,19 @@
           "ep_id": 108,
           "count": 4,
           "first_anchor": "silicon-photonics-1"
+        }
+      ]
+    },
+    {
+      "id": "watt",
+      "label": "와트",
+      "type": "concept",
+      "total": 4,
+      "eps": [
+        {
+          "ep_id": 77,
+          "count": 4,
+          "first_anchor": "watt-1"
         }
       ]
     },
@@ -2732,69 +2678,41 @@
       ]
     },
     {
-      "id": "lee-jinwon",
-      "label": "이진원",
-      "type": "person",
+      "id": "generalization",
+      "label": "일반화",
+      "type": "concept",
       "total": 4,
       "eps": [
         {
-          "ep_id": 90,
+          "ep_id": 78,
           "count": 4,
-          "first_anchor": "lee-jinwon-1"
+          "first_anchor": "generalization-1"
         }
       ]
     },
     {
-      "id": "control-plane",
-      "label": "컨트롤 플레인",
+      "id": "continuous-learning",
+      "label": "지속 학습",
       "type": "concept",
       "total": 4,
       "eps": [
         {
-          "ep_id": 107,
-          "count": 1,
-          "first_anchor": "control-plane-1"
-        },
-        {
-          "ep_id": 110,
-          "count": 2,
-          "first_anchor": "control-plane-1"
-        },
-        {
-          "ep_id": 111,
-          "count": 1,
-          "first_anchor": "control-plane-1"
-        }
-      ]
-    },
-    {
-      "id": "pretraining",
-      "label": "프리트레이닝",
-      "type": "concept",
-      "total": 4,
-      "eps": [
-        {
-          "ep_id": 75,
+          "ep_id": 88,
           "count": 4,
-          "first_anchor": "pretraining-1"
+          "first_anchor": "continuous-learning-1"
         }
       ]
     },
     {
-      "id": "3blue1brown",
-      "label": "3Blue1Brown",
+      "id": "compute",
+      "label": "컴퓨트",
       "type": "concept",
-      "total": 3,
+      "total": 4,
       "eps": [
         {
-          "ep_id": 83,
-          "count": 1,
-          "first_anchor": "3blue1brown-1"
-        },
-        {
-          "ep_id": 119,
-          "count": 2,
-          "first_anchor": "3blue1brown-1"
+          "ep_id": 121,
+          "count": 4,
+          "first_anchor": "compute-1"
         }
       ]
     },
@@ -2825,33 +2743,28 @@
       ]
     },
     {
-      "id": "alphaevolve",
-      "label": "AlphaEvolve",
+      "id": "ai-entrepreneur",
+      "label": "AI entrepreneur",
       "type": "concept",
       "total": 3,
       "eps": [
         {
-          "ep_id": 80,
-          "count": 2,
-          "first_anchor": "alphaevolve-1"
-        },
-        {
-          "ep_id": 82,
-          "count": 1,
-          "first_anchor": "alphaevolve-1"
+          "ep_id": 79,
+          "count": 3,
+          "first_anchor": "ai-entrepreneur-1"
         }
       ]
     },
     {
-      "id": "anthropic-s1",
-      "label": "Anthropic S-1",
-      "type": "concept",
+      "id": "alpha-evolve",
+      "label": "AlphaEvolve",
+      "type": "model",
       "total": 3,
       "eps": [
         {
-          "ep_id": 121,
+          "ep_id": 80,
           "count": 3,
-          "first_anchor": "anthropic-s1-1"
+          "first_anchor": "alpha-evolve-1"
         }
       ]
     },
@@ -2869,38 +2782,64 @@
       ]
     },
     {
-      "id": "claude-opus45",
-      "label": "Claude Opus 4.5",
-      "type": "model",
+      "id": "boris-cherny",
+      "label": "Boris Cherny",
+      "type": "person",
+      "total": 3,
+      "eps": [
+        {
+          "ep_id": 82,
+          "count": 2,
+          "first_anchor": "boris-cherny-1"
+        },
+        {
+          "ep_id": 88,
+          "count": 1,
+          "first_anchor": "boris-cherny-1"
+        }
+      ]
+    },
+    {
+      "id": "cot-faithfulness",
+      "label": "CoT Faithfulness",
+      "type": "concept",
+      "total": 3,
+      "eps": [
+        {
+          "ep_id": 82,
+          "count": 3,
+          "first_anchor": "cot-faithfulness-1"
+        }
+      ]
+    },
+    {
+      "id": "david-sacks",
+      "label": "David Sacks",
+      "type": "person",
+      "total": 3,
+      "eps": [
+        {
+          "ep_id": 115,
+          "count": 3,
+          "first_anchor": "david-sacks-1"
+        }
+      ]
+    },
+    {
+      "id": "dwarkesh-patel",
+      "label": "Dwarkesh Patel",
+      "type": "person",
       "total": 3,
       "eps": [
         {
           "ep_id": 78,
           "count": 2,
-          "first_anchor": "claude-opus45-1"
+          "first_anchor": "dwarkesh-patel-1"
         },
         {
-          "ep_id": 82,
+          "ep_id": 105,
           "count": 1,
-          "first_anchor": "claude-opus45-1"
-        }
-      ]
-    },
-    {
-      "id": "claude-opus46",
-      "label": "Claude Opus 4.6",
-      "type": "model",
-      "total": 3,
-      "eps": [
-        {
-          "ep_id": 85,
-          "count": 1,
-          "first_anchor": "claude-opus46-1"
-        },
-        {
-          "ep_id": 87,
-          "count": 2,
-          "first_anchor": "claude-opus46-1"
+          "first_anchor": "dwarkesh-patel-1"
         }
       ]
     },
@@ -2918,20 +2857,20 @@
       ]
     },
     {
-      "id": "fable-5-5",
-      "label": "Fable 5.5",
-      "type": "model",
+      "id": "gdpval",
+      "label": "GDPVal",
+      "type": "concept",
       "total": 3,
       "eps": [
         {
-          "ep_id": 118,
-          "count": 1,
-          "first_anchor": "fable-5-5-1"
+          "ep_id": 79,
+          "count": 2,
+          "first_anchor": "gdpval-1"
         },
         {
-          "ep_id": 122,
-          "count": 2,
-          "first_anchor": "fable-5-5-1"
+          "ep_id": 121,
+          "count": 1,
+          "first_anchor": "gdpval-1"
         }
       ]
     },
@@ -2945,6 +2884,50 @@
           "ep_id": 90,
           "count": 3,
           "first_anchor": "gpt-1"
+        }
+      ]
+    },
+    {
+      "id": "gpt-5",
+      "label": "GPT-5",
+      "type": "model",
+      "total": 3,
+      "eps": [
+        {
+          "ep_id": 75,
+          "count": 1,
+          "first_anchor": "gpt-5-1"
+        },
+        {
+          "ep_id": 80,
+          "count": 2,
+          "first_anchor": "gpt-5-1"
+        }
+      ]
+    },
+    {
+      "id": "gpt52",
+      "label": "GPT-5.2",
+      "type": "model",
+      "total": 3,
+      "eps": [
+        {
+          "ep_id": 79,
+          "count": 3,
+          "first_anchor": "gpt52-1"
+        }
+      ]
+    },
+    {
+      "id": "gpt-5-2",
+      "label": "GPT-5.2",
+      "type": "model",
+      "total": 3,
+      "eps": [
+        {
+          "ep_id": 80,
+          "count": 3,
+          "first_anchor": "gpt-5-2-1"
         }
       ]
     },
@@ -2975,6 +2958,37 @@
       ]
     },
     {
+      "id": "genie",
+      "label": "Genie",
+      "type": "model",
+      "total": 3,
+      "eps": [
+        {
+          "ep_id": 80,
+          "count": 3,
+          "first_anchor": "genie-1"
+        }
+      ]
+    },
+    {
+      "id": "gilbert-strang",
+      "label": "Gilbert Strang",
+      "type": "person",
+      "total": 3,
+      "eps": [
+        {
+          "ep_id": 83,
+          "count": 2,
+          "first_anchor": "gilbert-strang-1"
+        },
+        {
+          "ep_id": 87,
+          "count": 1,
+          "first_anchor": "gilbert-strang-1"
+        }
+      ]
+    },
+    {
       "id": "grant-sanderson",
       "label": "Grant Sanderson",
       "type": "person",
@@ -2993,15 +3007,15 @@
       ]
     },
     {
-      "id": "gqa",
-      "label": "Grouped-Query Attention",
+      "id": "hwp",
+      "label": "HWP 파일 인식",
       "type": "concept",
       "total": 3,
       "eps": [
         {
-          "ep_id": 112,
+          "ep_id": 77,
           "count": 3,
-          "first_anchor": "gqa-1"
+          "first_anchor": "hwp-1"
         }
       ]
     },
@@ -3024,15 +3038,33 @@
       ]
     },
     {
-      "id": "jev",
-      "label": "Jev",
-      "type": "model",
+      "id": "imagenet",
+      "label": "ImageNet",
+      "type": "concept",
       "total": 3,
       "eps": [
         {
-          "ep_id": 115,
+          "ep_id": 90,
           "count": 3,
-          "first_anchor": "jev-1"
+          "first_anchor": "imagenet-1"
+        }
+      ]
+    },
+    {
+      "id": "jakub-pachocki",
+      "label": "Jakub Pachocki",
+      "type": "person",
+      "total": 3,
+      "eps": [
+        {
+          "ep_id": 113,
+          "count": 2,
+          "first_anchor": "jakub-pachocki-1"
+        },
+        {
+          "ep_id": 115,
+          "count": 1,
+          "first_anchor": "jakub-pachocki-1"
         }
       ]
     },
@@ -3050,51 +3082,33 @@
       ]
     },
     {
-      "id": "kimi-delta-attention",
-      "label": "Kimi Delta Attention",
-      "type": "concept",
+      "id": "kimi",
+      "label": "Kimi",
+      "type": "model",
       "total": 3,
       "eps": [
         {
-          "ep_id": 107,
+          "ep_id": 81,
+          "count": 2,
+          "first_anchor": "kimi-1"
+        },
+        {
+          "ep_id": 121,
+          "count": 1,
+          "first_anchor": "kimi-1"
+        }
+      ]
+    },
+    {
+      "id": "kimi-k31",
+      "label": "Kimi K3.1",
+      "type": "model",
+      "total": 3,
+      "eps": [
+        {
+          "ep_id": 120,
           "count": 3,
-          "first_anchor": "kimi-delta-attention-1"
-        }
-      ]
-    },
-    {
-      "id": "lpddr",
-      "label": "LPDDR",
-      "type": "concept",
-      "total": 3,
-      "eps": [
-        {
-          "ep_id": 90,
-          "count": 1,
-          "first_anchor": "lpddr-1"
-        },
-        {
-          "ep_id": 112,
-          "count": 2,
-          "first_anchor": "lpddr-1"
-        }
-      ]
-    },
-    {
-      "id": "lean",
-      "label": "Lean",
-      "type": "concept",
-      "total": 3,
-      "eps": [
-        {
-          "ep_id": 80,
-          "count": 1,
-          "first_anchor": "lean-1"
-        },
-        {
-          "ep_id": 105,
-          "count": 2,
-          "first_anchor": "lean-1"
+          "first_anchor": "kimi-k31-1"
         }
       ]
     },
@@ -3112,15 +3126,54 @@
       ]
     },
     {
-      "id": "npu",
-      "label": "NPU",
+      "id": "mvk",
+      "label": "MVK",
       "type": "concept",
       "total": 3,
       "eps": [
         {
-          "ep_id": 90,
+          "ep_id": 87,
           "count": 3,
-          "first_anchor": "npu-1"
+          "first_anchor": "mvk-1"
+        }
+      ]
+    },
+    {
+      "id": "mario-zechner",
+      "label": "Mario Zechner",
+      "type": "person",
+      "total": 3,
+      "eps": [
+        {
+          "ep_id": 85,
+          "count": 3,
+          "first_anchor": "mario-zechner-1"
+        }
+      ]
+    },
+    {
+      "id": "minimum-viable-knowledge",
+      "label": "Minimum Viable Knowledge",
+      "type": "concept",
+      "total": 3,
+      "eps": [
+        {
+          "ep_id": 83,
+          "count": 3,
+          "first_anchor": "minimum-viable-knowledge-1"
+        }
+      ]
+    },
+    {
+      "id": "nemotron",
+      "label": "NVIDIA Nemotron",
+      "type": "model",
+      "total": 3,
+      "eps": [
+        {
+          "ep_id": 80,
+          "count": 3,
+          "first_anchor": "nemotron-1"
         }
       ]
     },
@@ -3138,19 +3191,6 @@
       ]
     },
     {
-      "id": "nano-banana-pro",
-      "label": "Nano Banana Pro",
-      "type": "model",
-      "total": 3,
-      "eps": [
-        {
-          "ep_id": 77,
-          "count": 3,
-          "first_anchor": "nano-banana-pro-1"
-        }
-      ]
-    },
-    {
       "id": "navier-stokes",
       "label": "Navier–Stokes 방정식",
       "type": "concept",
@@ -3164,15 +3204,15 @@
       ]
     },
     {
-      "id": "near-frontier-lab",
-      "label": "Near Frontier Lab",
+      "id": "nebius",
+      "label": "Nebius",
       "type": "concept",
       "total": 3,
       "eps": [
         {
-          "ep_id": 120,
+          "ep_id": 107,
           "count": 3,
-          "first_anchor": "near-frontier-lab-1"
+          "first_anchor": "nebius-1"
         }
       ]
     },
@@ -3186,24 +3226,6 @@
           "ep_id": 93,
           "count": 3,
           "first_anchor": "oh-my-1"
-        }
-      ]
-    },
-    {
-      "id": "oh-my-opencode",
-      "label": "Oh-My-Opencode",
-      "type": "concept",
-      "total": 3,
-      "eps": [
-        {
-          "ep_id": 82,
-          "count": 1,
-          "first_anchor": "oh-my-opencode-1"
-        },
-        {
-          "ep_id": 83,
-          "count": 2,
-          "first_anchor": "oh-my-opencode-1"
         }
       ]
     },
@@ -3247,15 +3269,41 @@
       ]
     },
     {
-      "id": "rsi-loop",
-      "label": "RSI loop",
+      "id": "opus-5",
+      "label": "Opus 5",
+      "type": "model",
+      "total": 3,
+      "eps": [
+        {
+          "ep_id": 106,
+          "count": 3,
+          "first_anchor": "opus-5-1"
+        }
+      ]
+    },
+    {
+      "id": "pr12",
+      "label": "PR 12",
       "type": "concept",
       "total": 3,
       "eps": [
         {
-          "ep_id": 118,
+          "ep_id": 90,
           "count": 3,
-          "first_anchor": "rsi-loop-1"
+          "first_anchor": "pr12-1"
+        }
+      ]
+    },
+    {
+      "id": "sima",
+      "label": "SIMA",
+      "type": "model",
+      "total": 3,
+      "eps": [
+        {
+          "ep_id": 80,
+          "count": 3,
+          "first_anchor": "sima-1"
         }
       ]
     },
@@ -3273,6 +3321,19 @@
       ]
     },
     {
+      "id": "satya-nadella",
+      "label": "Satya Nadella",
+      "type": "person",
+      "total": 3,
+      "eps": [
+        {
+          "ep_id": 115,
+          "count": 3,
+          "first_anchor": "satya-nadella-1"
+        }
+      ]
+    },
+    {
       "id": "sigrid-jin",
       "label": "Sigrid Jin",
       "type": "person",
@@ -3282,6 +3343,19 @@
           "ep_id": 93,
           "count": 3,
           "first_anchor": "sigrid-jin-1"
+        }
+      ]
+    },
+    {
+      "id": "sparse-moe",
+      "label": "Sparse MoE",
+      "type": "concept",
+      "total": 3,
+      "eps": [
+        {
+          "ep_id": 82,
+          "count": 3,
+          "first_anchor": "sparse-moe-1"
         }
       ]
     },
@@ -3338,43 +3412,20 @@
       ]
     },
     {
-      "id": "auto-research",
-      "label": "auto research",
+      "id": "arxiv",
+      "label": "arXiv",
       "type": "concept",
       "total": 3,
       "eps": [
         {
-          "ep_id": 90,
-          "count": 1,
-          "first_anchor": "auto-research-1"
-        },
-        {
-          "ep_id": 91,
-          "count": 1,
-          "first_anchor": "auto-research-1"
-        },
-        {
-          "ep_id": 92,
-          "count": 1,
-          "first_anchor": "auto-research-1"
-        }
-      ]
-    },
-    {
-      "id": "capex",
-      "label": "capex 곡선",
-      "type": "concept",
-      "total": 3,
-      "eps": [
-        {
-          "ep_id": 115,
-          "count": 1,
-          "first_anchor": "capex-1"
-        },
-        {
-          "ep_id": 118,
+          "ep_id": 82,
           "count": 2,
-          "first_anchor": "capex-1"
+          "first_anchor": "arxiv-1"
+        },
+        {
+          "ep_id": 105,
+          "count": 1,
+          "first_anchor": "arxiv-1"
         }
       ]
     },
@@ -3388,50 +3439,6 @@
           "ep_id": 99,
           "count": 3,
           "first_anchor": "code-as-harness-1"
-        }
-      ]
-    },
-    {
-      "id": "convex-hull",
-      "label": "convex hull",
-      "type": "concept",
-      "total": 3,
-      "eps": [
-        {
-          "ep_id": 89,
-          "count": 1,
-          "first_anchor": "convex-hull-1"
-        },
-        {
-          "ep_id": 118,
-          "count": 2,
-          "first_anchor": "convex-hull-1"
-        }
-      ]
-    },
-    {
-      "id": "embedding",
-      "label": "embedding",
-      "type": "concept",
-      "total": 3,
-      "eps": [
-        {
-          "ep_id": 83,
-          "count": 3,
-          "first_anchor": "embedding-1"
-        }
-      ]
-    },
-    {
-      "id": "inductive-bias",
-      "label": "inductive bias",
-      "type": "concept",
-      "total": 3,
-      "eps": [
-        {
-          "ep_id": 78,
-          "count": 3,
-          "first_anchor": "inductive-bias-1"
         }
       ]
     },
@@ -3462,6 +3469,19 @@
       ]
     },
     {
+      "id": "operation-loop",
+      "label": "operation loop",
+      "type": "concept",
+      "total": 3,
+      "eps": [
+        {
+          "ep_id": 120,
+          "count": 3,
+          "first_anchor": "operation-loop-1"
+        }
+      ]
+    },
+    {
       "id": "proprietary-data",
       "label": "proprietary data",
       "type": "concept",
@@ -3471,6 +3491,24 @@
           "ep_id": 45,
           "count": 3,
           "first_anchor": "proprietary-data-1"
+        }
+      ]
+    },
+    {
+      "id": "scaling-law",
+      "label": "scaling law",
+      "type": "concept",
+      "total": 3,
+      "eps": [
+        {
+          "ep_id": 77,
+          "count": 2,
+          "first_anchor": "scaling-law-1"
+        },
+        {
+          "ep_id": 120,
+          "count": 1,
+          "first_anchor": "scaling-law-1"
         }
       ]
     },
@@ -3488,6 +3526,19 @@
       ]
     },
     {
+      "id": "soft-lookup",
+      "label": "soft lookup",
+      "type": "concept",
+      "total": 3,
+      "eps": [
+        {
+          "ep_id": 83,
+          "count": 3,
+          "first_anchor": "soft-lookup-1"
+        }
+      ]
+    },
+    {
       "id": "sub-agent",
       "label": "sub-agent",
       "type": "concept",
@@ -3501,20 +3552,33 @@
       ]
     },
     {
-      "id": "time-gap",
-      "label": "time gap",
+      "id": "top-k",
+      "label": "top-k",
       "type": "concept",
       "total": 3,
       "eps": [
         {
-          "ep_id": 77,
-          "count": 2,
-          "first_anchor": "time-gap-1"
+          "ep_id": 95,
+          "count": 3,
+          "first_anchor": "top-k-1"
+        }
+      ]
+    },
+    {
+      "id": "weight-space-programming",
+      "label": "weight-space programming",
+      "type": "concept",
+      "total": 3,
+      "eps": [
+        {
+          "ep_id": 122,
+          "count": 1,
+          "first_anchor": "weight-space-programming-1"
         },
         {
-          "ep_id": 118,
-          "count": 1,
-          "first_anchor": "time-gap-1"
+          "ep_id": 123,
+          "count": 2,
+          "first_anchor": "weight-space-programming-1"
         }
       ]
     },
@@ -3545,6 +3609,19 @@
       ]
     },
     {
+      "id": "intrinsic-motivation",
+      "label": "내적 동기",
+      "type": "concept",
+      "total": 3,
+      "eps": [
+        {
+          "ep_id": 78,
+          "count": 3,
+          "first_anchor": "intrinsic-motivation-1"
+        }
+      ]
+    },
+    {
       "id": "dataset-eng",
       "label": "데이터셋 엔지니어링",
       "type": "concept",
@@ -3559,7 +3636,7 @@
     },
     {
       "id": "reggio-emilia",
-      "label": "레지오 에밀리아",
+      "label": "레지오 에밀리아 접근법",
       "type": "concept",
       "total": 3,
       "eps": [
@@ -3571,46 +3648,72 @@
       ]
     },
     {
-      "id": "reasoning-trace",
-      "label": "리즈닝 트레이스",
+      "id": "vibe-coding",
+      "label": "바이브 코딩",
+      "type": "concept",
+      "total": 3,
+      "eps": [
+        {
+          "ep_id": 76,
+          "count": 2,
+          "first_anchor": "vibe-coding-1"
+        },
+        {
+          "ep_id": 85,
+          "count": 1,
+          "first_anchor": "vibe-coding-1"
+        }
+      ]
+    },
+    {
+      "id": "reward-hacking",
+      "label": "보상 해킹",
       "type": "concept",
       "total": 3,
       "eps": [
         {
           "ep_id": 110,
           "count": 3,
-          "first_anchor": "reasoning-trace-1"
+          "first_anchor": "reward-hacking-1"
         }
       ]
     },
     {
-      "id": "satya-nadella",
-      "label": "사티아 나델라",
-      "type": "person",
-      "total": 3,
-      "eps": [
-        {
-          "ep_id": 115,
-          "count": 3,
-          "first_anchor": "satya-nadella-1"
-        }
-      ]
-    },
-    {
-      "id": "taste",
-      "label": "취향",
+      "id": "sample-efficiency",
+      "label": "샘플 효율",
       "type": "concept",
       "total": 3,
       "eps": [
         {
-          "ep_id": 92,
-          "count": 1,
-          "first_anchor": "taste-1"
-        },
+          "ep_id": 78,
+          "count": 3,
+          "first_anchor": "sample-efficiency-1"
+        }
+      ]
+    },
+    {
+      "id": "attention",
+      "label": "어텐션",
+      "type": "concept",
+      "total": 3,
+      "eps": [
         {
-          "ep_id": 101,
-          "count": 2,
-          "first_anchor": "taste-1"
+          "ep_id": 83,
+          "count": 3,
+          "first_anchor": "attention-1"
+        }
+      ]
+    },
+    {
+      "id": "misalignment",
+      "label": "오정렬",
+      "type": "concept",
+      "total": 3,
+      "eps": [
+        {
+          "ep_id": 110,
+          "count": 3,
+          "first_anchor": "misalignment-1"
         }
       ]
     },
@@ -3628,19 +3731,6 @@
       ]
     },
     {
-      "id": "hanmi-kindergarten",
-      "label": "한미유치원",
-      "type": "concept",
-      "total": 3,
-      "eps": [
-        {
-          "ep_id": 76,
-          "count": 3,
-          "first_anchor": "hanmi-kindergarten-1"
-        }
-      ]
-    },
-    {
       "id": "mesh-algorithm",
       "label": "3D 메쉬 알고리즘",
       "type": "concept",
@@ -3650,6 +3740,19 @@
           "ep_id": 89,
           "count": 2,
           "first_anchor": "mesh-algorithm-1"
+        }
+      ]
+    },
+    {
+      "id": "ax-k2",
+      "label": "A.X K2",
+      "type": "model",
+      "total": 2,
+      "eps": [
+        {
+          "ep_id": 111,
+          "count": 2,
+          "first_anchor": "ax-k2-1"
         }
       ]
     },
@@ -3680,20 +3783,15 @@
       ]
     },
     {
-      "id": "ai-slop",
-      "label": "AI slop",
+      "id": "api",
+      "label": "API",
       "type": "concept",
       "total": 2,
       "eps": [
         {
-          "ep_id": 83,
-          "count": 1,
-          "first_anchor": "ai-slop-1"
-        },
-        {
-          "ep_id": 85,
-          "count": 1,
-          "first_anchor": "ai-slop-1"
+          "ep_id": 121,
+          "count": 2,
+          "first_anchor": "api-1"
         }
       ]
     },
@@ -3711,24 +3809,6 @@
       ]
     },
     {
-      "id": "asi",
-      "label": "ASI",
-      "type": "concept",
-      "total": 2,
-      "eps": [
-        {
-          "ep_id": 78,
-          "count": 1,
-          "first_anchor": "asi-1"
-        },
-        {
-          "ep_id": 79,
-          "count": 1,
-          "first_anchor": "asi-1"
-        }
-      ]
-    },
-    {
       "id": "alec-radford",
       "label": "Alec Radford",
       "type": "person",
@@ -3738,6 +3818,19 @@
           "ep_id": 105,
           "count": 2,
           "first_anchor": "alec-radford-1"
+        }
+      ]
+    },
+    {
+      "id": "all-in-summit",
+      "label": "All-In Summit",
+      "type": "concept",
+      "total": 2,
+      "eps": [
+        {
+          "ep_id": 115,
+          "count": 2,
+          "first_anchor": "all-in-summit-1"
         }
       ]
     },
@@ -3768,19 +3861,6 @@
       ]
     },
     {
-      "id": "alpha-go",
-      "label": "AlphaGo",
-      "type": "model",
-      "total": 2,
-      "eps": [
-        {
-          "ep_id": 121,
-          "count": 2,
-          "first_anchor": "alpha-go-1"
-        }
-      ]
-    },
-    {
       "id": "amanda-askell",
       "label": "Amanda Askell",
       "type": "person",
@@ -3788,13 +3868,21 @@
       "eps": [
         {
           "ep_id": 79,
-          "count": 1,
+          "count": 2,
           "first_anchor": "amanda-askell-1"
-        },
+        }
+      ]
+    },
+    {
+      "id": "andy-jones",
+      "label": "Andy Jones",
+      "type": "person",
+      "total": 2,
+      "eps": [
         {
-          "ep_id": 88,
-          "count": 1,
-          "first_anchor": "amanda-askell-1"
+          "ep_id": 79,
+          "count": 2,
+          "first_anchor": "andy-jones-1"
         }
       ]
     },
@@ -3864,19 +3952,6 @@
       ]
     },
     {
-      "id": "bogdanov-takens",
-      "label": "Bogdanov–Takens 분기",
-      "type": "concept",
-      "total": 2,
-      "eps": [
-        {
-          "ep_id": 121,
-          "count": 2,
-          "first_anchor": "bogdanov-takens-1"
-        }
-      ]
-    },
-    {
       "id": "boston-dynamics-atlas",
       "label": "Boston Dynamics Atlas",
       "type": "concept",
@@ -3890,6 +3965,19 @@
       ]
     },
     {
+      "id": "brad-gerstner",
+      "label": "Brad Gerstner",
+      "type": "person",
+      "total": 2,
+      "eps": [
+        {
+          "ep_id": 115,
+          "count": 2,
+          "first_anchor": "brad-gerstner-1"
+        }
+      ]
+    },
+    {
       "id": "cds-spread",
       "label": "CDS spread",
       "type": "concept",
@@ -3899,6 +3987,19 @@
           "ep_id": 120,
           "count": 2,
           "first_anchor": "cds-spread-1"
+        }
+      ]
+    },
+    {
+      "id": "colt",
+      "label": "COLT",
+      "type": "concept",
+      "total": 2,
+      "eps": [
+        {
+          "ep_id": 80,
+          "count": 2,
+          "first_anchor": "colt-1"
         }
       ]
     },
@@ -3960,6 +4061,32 @@
       ]
     },
     {
+      "id": "claude-opus-4-5",
+      "label": "Claude Opus 4.5",
+      "type": "model",
+      "total": 2,
+      "eps": [
+        {
+          "ep_id": 82,
+          "count": 2,
+          "first_anchor": "claude-opus-4-5-1"
+        }
+      ]
+    },
+    {
+      "id": "claude-opus46",
+      "label": "Claude Opus 4.6",
+      "type": "model",
+      "total": 2,
+      "eps": [
+        {
+          "ep_id": 87,
+          "count": 2,
+          "first_anchor": "claude-opus46-1"
+        }
+      ]
+    },
+    {
       "id": "claw-code",
       "label": "Claw Code",
       "type": "concept",
@@ -3969,19 +4096,6 @@
           "ep_id": 93,
           "count": 2,
           "first_anchor": "claw-code-1"
-        }
-      ]
-    },
-    {
-      "id": "compaction",
-      "label": "Compaction",
-      "type": "concept",
-      "total": 2,
-      "eps": [
-        {
-          "ep_id": 88,
-          "count": 2,
-          "first_anchor": "compaction-1"
         }
       ]
     },
@@ -4025,46 +4139,20 @@
       ]
     },
     {
-      "id": "dario-amodei",
-      "label": "Dario Amodei",
-      "type": "person",
+      "id": "deepseek-v4-flash",
+      "label": "DeepSeek V4 Flash",
+      "type": "model",
       "total": 2,
       "eps": [
-        {
-          "ep_id": 45,
-          "count": 1,
-          "first_anchor": "dario-amodei-1"
-        },
         {
           "ep_id": 107,
           "count": 1,
-          "first_anchor": "dario-amodei-1"
-        }
-      ]
-    },
-    {
-      "id": "deepseek-v4",
-      "label": "DeepSeek V4",
-      "type": "model",
-      "total": 2,
-      "eps": [
+          "first_anchor": "deepseek-v4-flash-1"
+        },
         {
-          "ep_id": 110,
-          "count": 2,
-          "first_anchor": "deepseek-v4-1"
-        }
-      ]
-    },
-    {
-      "id": "deepseek-v41-flash",
-      "label": "DeepSeek V4.1 Flash",
-      "type": "model",
-      "total": 2,
-      "eps": [
-        {
-          "ep_id": 120,
-          "count": 2,
-          "first_anchor": "deepseek-v41-flash-1"
+          "ep_id": 109,
+          "count": 1,
+          "first_anchor": "deepseek-v4-flash-1"
         }
       ]
     },
@@ -4082,6 +4170,19 @@
       ]
     },
     {
+      "id": "discovery-loop",
+      "label": "Discovery Loop",
+      "type": "concept",
+      "total": 2,
+      "eps": [
+        {
+          "ep_id": 110,
+          "count": 2,
+          "first_anchor": "discovery-loop-1"
+        }
+      ]
+    },
+    {
       "id": "donald-knuth",
       "label": "Donald Knuth",
       "type": "person",
@@ -4091,24 +4192,6 @@
           "ep_id": 89,
           "count": 2,
           "first_anchor": "donald-knuth-1"
-        }
-      ]
-    },
-    {
-      "id": "dwarkesh-patel",
-      "label": "Dwarkesh Patel",
-      "type": "person",
-      "total": 2,
-      "eps": [
-        {
-          "ep_id": 78,
-          "count": 1,
-          "first_anchor": "dwarkesh-patel-1"
-        },
-        {
-          "ep_id": 105,
-          "count": 1,
-          "first_anchor": "dwarkesh-patel-1"
         }
       ]
     },
@@ -4126,6 +4209,19 @@
       ]
     },
     {
+      "id": "erdos-problem",
+      "label": "Erdős 문제",
+      "type": "concept",
+      "total": 2,
+      "eps": [
+        {
+          "ep_id": 80,
+          "count": 2,
+          "first_anchor": "erdos-problem-1"
+        }
+      ]
+    },
+    {
       "id": "evo-2",
       "label": "Evo 2",
       "type": "model",
@@ -4135,6 +4231,19 @@
           "ep_id": 114,
           "count": 2,
           "first_anchor": "evo-2-1"
+        }
+      ]
+    },
+    {
+      "id": "ffn",
+      "label": "FFN",
+      "type": "concept",
+      "total": 2,
+      "eps": [
+        {
+          "ep_id": 82,
+          "count": 2,
+          "first_anchor": "ffn-1"
         }
       ]
     },
@@ -4152,38 +4261,7 @@
       ]
     },
     {
-      "id": "francois-chollet",
-      "label": "François Chollet",
-      "type": "person",
-      "total": 2,
-      "eps": [
-        {
-          "ep_id": 113,
-          "count": 1,
-          "first_anchor": "francois-chollet-1"
-        },
-        {
-          "ep_id": 118,
-          "count": 1,
-          "first_anchor": "francois-chollet-1"
-        }
-      ]
-    },
-    {
-      "id": "geb",
-      "label": "GEB",
-      "type": "concept",
-      "total": 2,
-      "eps": [
-        {
-          "ep_id": 78,
-          "count": 2,
-          "first_anchor": "geb-1"
-        }
-      ]
-    },
-    {
-      "id": "gpt53-codex",
+      "id": "gpt-5-3-codex",
       "label": "GPT-5.3-Codex",
       "type": "model",
       "total": 2,
@@ -4191,7 +4269,7 @@
         {
           "ep_id": 85,
           "count": 2,
-          "first_anchor": "gpt53-codex-1"
+          "first_anchor": "gpt-5-3-codex-1"
         }
       ]
     },
@@ -4248,28 +4326,15 @@
       ]
     },
     {
-      "id": "carbon",
-      "label": "Gemini 4 Carbon",
-      "type": "model",
-      "total": 2,
-      "eps": [
-        {
-          "ep_id": 121,
-          "count": 2,
-          "first_anchor": "carbon-1"
-        }
-      ]
-    },
-    {
-      "id": "genie",
-      "label": "Genie",
-      "type": "model",
+      "id": "genesis-mission",
+      "label": "Genesis Mission",
+      "type": "concept",
       "total": 2,
       "eps": [
         {
           "ep_id": 80,
           "count": 2,
-          "first_anchor": "genie-1"
+          "first_anchor": "genesis-mission-1"
         }
       ]
     },
@@ -4287,19 +4352,6 @@
       ]
     },
     {
-      "id": "godel",
-      "label": "Gödel",
-      "type": "person",
-      "total": 2,
-      "eps": [
-        {
-          "ep_id": 79,
-          "count": 2,
-          "first_anchor": "godel-1"
-        }
-      ]
-    },
-    {
       "id": "hla",
       "label": "HLA",
       "type": "concept",
@@ -4309,32 +4361,6 @@
           "ep_id": 114,
           "count": 2,
           "first_anchor": "hla-1"
-        }
-      ]
-    },
-    {
-      "id": "hwp",
-      "label": "HWP",
-      "type": "concept",
-      "total": 2,
-      "eps": [
-        {
-          "ep_id": 77,
-          "count": 2,
-          "first_anchor": "hwp-1"
-        }
-      ]
-    },
-    {
-      "id": "hilbert",
-      "label": "Hilbert",
-      "type": "person",
-      "total": 2,
-      "eps": [
-        {
-          "ep_id": 79,
-          "count": 2,
-          "first_anchor": "hilbert-1"
         }
       ]
     },
@@ -4365,19 +4391,6 @@
       ]
     },
     {
-      "id": "hyperclova",
-      "label": "HyperCLOVA",
-      "type": "model",
-      "total": 2,
-      "eps": [
-        {
-          "ep_id": 90,
-          "count": 2,
-          "first_anchor": "hyperclova-1"
-        }
-      ]
-    },
-    {
       "id": "integrated-gradients",
       "label": "Integrated Gradients",
       "type": "concept",
@@ -4391,15 +4404,41 @@
       ]
     },
     {
-      "id": "jakub-pachocki",
-      "label": "Jakub Pachocki",
-      "type": "person",
+      "id": "jev",
+      "label": "Jev",
+      "type": "model",
       "total": 2,
       "eps": [
         {
-          "ep_id": 113,
+          "ep_id": 115,
           "count": 2,
-          "first_anchor": "jakub-pachocki-1"
+          "first_anchor": "jev-1"
+        }
+      ]
+    },
+    {
+      "id": "k-exaone",
+      "label": "K-EXAONE",
+      "type": "model",
+      "total": 2,
+      "eps": [
+        {
+          "ep_id": 111,
+          "count": 2,
+          "first_anchor": "k-exaone-1"
+        }
+      ]
+    },
+    {
+      "id": "ktx",
+      "label": "KTX",
+      "type": "concept",
+      "total": 2,
+      "eps": [
+        {
+          "ep_id": 121,
+          "count": 2,
+          "first_anchor": "ktx-1"
         }
       ]
     },
@@ -4417,15 +4456,15 @@
       ]
     },
     {
-      "id": "kimi-k31",
-      "label": "Kimi K3.1",
-      "type": "model",
+      "id": "knuth-plass",
+      "label": "Knuth-Plass",
+      "type": "concept",
       "total": 2,
       "eps": [
         {
-          "ep_id": 120,
+          "ep_id": 111,
           "count": 2,
-          "first_anchor": "kimi-k31-1"
+          "first_anchor": "knuth-plass-1"
         }
       ]
     },
@@ -4465,6 +4504,32 @@
           "ep_id": 84,
           "count": 2,
           "first_anchor": "lerobot-1"
+        }
+      ]
+    },
+    {
+      "id": "lean",
+      "label": "Lean",
+      "type": "concept",
+      "total": 2,
+      "eps": [
+        {
+          "ep_id": 105,
+          "count": 2,
+          "first_anchor": "lean-1"
+        }
+      ]
+    },
+    {
+      "id": "leopold-aschenbrenner",
+      "label": "Leopold Aschenbrenner",
+      "type": "person",
+      "total": 2,
+      "eps": [
+        {
+          "ep_id": 107,
+          "count": 2,
+          "first_anchor": "leopold-aschenbrenner-1"
         }
       ]
     },
@@ -4526,28 +4591,15 @@
       ]
     },
     {
-      "id": "mamba",
-      "label": "Mamba",
+      "id": "man-computer-symbiosis",
+      "label": "Man-Computer Symbiosis",
       "type": "concept",
       "total": 2,
       "eps": [
         {
-          "ep_id": 80,
+          "ep_id": 90,
           "count": 2,
-          "first_anchor": "mamba-1"
-        }
-      ]
-    },
-    {
-      "id": "mimo",
-      "label": "MiMo",
-      "type": "model",
-      "total": 2,
-      "eps": [
-        {
-          "ep_id": 115,
-          "count": 2,
-          "first_anchor": "mimo-1"
+          "first_anchor": "man-computer-symbiosis-1"
         }
       ]
     },
@@ -4591,28 +4643,28 @@
       ]
     },
     {
-      "id": "nemotron",
-      "label": "NVIDIA Nemotron",
-      "type": "model",
-      "total": 2,
-      "eps": [
-        {
-          "ep_id": 80,
-          "count": 2,
-          "first_anchor": "nemotron-1"
-        }
-      ]
-    },
-    {
-      "id": "opencode",
-      "label": "OpenCode",
+      "id": "near-frontier-lab",
+      "label": "Near Frontier Lab",
       "type": "concept",
       "total": 2,
       "eps": [
         {
-          "ep_id": 82,
+          "ep_id": 120,
           "count": 2,
-          "first_anchor": "opencode-1"
+          "first_anchor": "near-frontier-lab-1"
+        }
+      ]
+    },
+    {
+      "id": "notebooklm",
+      "label": "NotebookLM",
+      "type": "concept",
+      "total": 2,
+      "eps": [
+        {
+          "ep_id": 76,
+          "count": 2,
+          "first_anchor": "notebooklm-1"
         }
       ]
     },
@@ -4626,6 +4678,19 @@
           "ep_id": 105,
           "count": 2,
           "first_anchor": "ppo-1"
+        }
+      ]
+    },
+    {
+      "id": "paul-christiano",
+      "label": "Paul Christiano",
+      "type": "person",
+      "total": 2,
+      "eps": [
+        {
+          "ep_id": 115,
+          "count": 2,
+          "first_anchor": "paul-christiano-1"
         }
       ]
     },
@@ -4663,13 +4728,73 @@
       "eps": [
         {
           "ep_id": 82,
-          "count": 1,
+          "count": 2,
           "first_anchor": "qkv-1"
-        },
+        }
+      ]
+    },
+    {
+      "id": "rl-scaling",
+      "label": "RL 스케일링",
+      "type": "concept",
+      "total": 2,
+      "eps": [
+        {
+          "ep_id": 78,
+          "count": 2,
+          "first_anchor": "rl-scaling-1"
+        }
+      ]
+    },
+    {
+      "id": "rsi-loop",
+      "label": "RSI loop",
+      "type": "concept",
+      "total": 2,
+      "eps": [
+        {
+          "ep_id": 118,
+          "count": 2,
+          "first_anchor": "rsi-loop-1"
+        }
+      ]
+    },
+    {
+      "id": "ramp",
+      "label": "Ramp",
+      "type": "concept",
+      "total": 2,
+      "eps": [
+        {
+          "ep_id": 123,
+          "count": 2,
+          "first_anchor": "ramp-1"
+        }
+      ]
+    },
+    {
+      "id": "rope",
+      "label": "RoPE",
+      "type": "concept",
+      "total": 2,
+      "eps": [
         {
           "ep_id": 83,
-          "count": 1,
-          "first_anchor": "qkv-1"
+          "count": 2,
+          "first_anchor": "rope-1"
+        }
+      ]
+    },
+    {
+      "id": "robinhood",
+      "label": "Robinhood",
+      "type": "concept",
+      "total": 2,
+      "eps": [
+        {
+          "ep_id": 122,
+          "count": 2,
+          "first_anchor": "robinhood-1"
         }
       ]
     },
@@ -4731,6 +4856,19 @@
       ]
     },
     {
+      "id": "s1-filing",
+      "label": "S-1 filing",
+      "type": "concept",
+      "total": 2,
+      "eps": [
+        {
+          "ep_id": 121,
+          "count": 2,
+          "first_anchor": "s1-filing-1"
+        }
+      ]
+    },
+    {
       "id": "sft",
       "label": "SFT",
       "type": "concept",
@@ -4749,28 +4887,15 @@
       ]
     },
     {
-      "id": "sima",
-      "label": "SIMA",
-      "type": "model",
+      "id": "ssm",
+      "label": "SSM",
+      "type": "concept",
       "total": 2,
       "eps": [
         {
           "ep_id": 80,
           "count": 2,
-          "first_anchor": "sima-1"
-        }
-      ]
-    },
-    {
-      "id": "saas",
-      "label": "SaaS",
-      "type": "concept",
-      "total": 2,
-      "eps": [
-        {
-          "ep_id": 85,
-          "count": 2,
-          "first_anchor": "saas-1"
+          "first_anchor": "ssm-1"
         }
       ]
     },
@@ -4784,6 +4909,19 @@
           "ep_id": 92,
           "count": 2,
           "first_anchor": "sarah-guo-1"
+        }
+      ]
+    },
+    {
+      "id": "simile",
+      "label": "Simile",
+      "type": "concept",
+      "total": 2,
+      "eps": [
+        {
+          "ep_id": 122,
+          "count": 2,
+          "first_anchor": "simile-1"
         }
       ]
     },
@@ -4839,62 +4977,21 @@
       "eps": [
         {
           "ep_id": 78,
-          "count": 1,
-          "first_anchor": "strange-loop-1"
-        },
-        {
-          "ep_id": 79,
-          "count": 1,
-          "first_anchor": "strange-loop-1"
-        }
-      ]
-    },
-    {
-      "id": "sebastien-bubeck",
-      "label": "Sébastien Bubeck",
-      "type": "person",
-      "total": 2,
-      "eps": [
-        {
-          "ep_id": 80,
-          "count": 1,
-          "first_anchor": "sebastien-bubeck-1"
-        },
-        {
-          "ep_id": 114,
-          "count": 1,
-          "first_anchor": "sebastien-bubeck-1"
-        }
-      ]
-    },
-    {
-      "id": "tescreal",
-      "label": "TESCREAL",
-      "type": "concept",
-      "total": 2,
-      "eps": [
-        {
-          "ep_id": 121,
           "count": 2,
-          "first_anchor": "tescreal-1"
+          "first_anchor": "strange-loop-1"
         }
       ]
     },
     {
-      "id": "tpu",
-      "label": "TPU",
+      "id": "the-second-half",
+      "label": "The Second Half",
       "type": "concept",
       "total": 2,
       "eps": [
         {
-          "ep_id": 77,
-          "count": 1,
-          "first_anchor": "tpu-1"
-        },
-        {
-          "ep_id": 78,
-          "count": 1,
-          "first_anchor": "tpu-1"
+          "ep_id": 88,
+          "count": 2,
+          "first_anchor": "the-second-half-1"
         }
       ]
     },
@@ -4921,6 +5018,19 @@
           "ep_id": 89,
           "count": 2,
           "first_anchor": "threejs-1"
+        }
+      ]
+    },
+    {
+      "id": "trello",
+      "label": "Trello",
+      "type": "concept",
+      "total": 2,
+      "eps": [
+        {
+          "ep_id": 76,
+          "count": 2,
+          "first_anchor": "trello-1"
         }
       ]
     },
@@ -4969,19 +5079,6 @@
       ]
     },
     {
-      "id": "vibe-check",
-      "label": "Vibe Check",
-      "type": "concept",
-      "total": 2,
-      "eps": [
-        {
-          "ep_id": 77,
-          "count": 2,
-          "first_anchor": "vibe-check-1"
-        }
-      ]
-    },
-    {
       "id": "vision-transformer",
       "label": "Vision Transformer",
       "type": "model",
@@ -4991,24 +5088,6 @@
           "ep_id": 90,
           "count": 2,
           "first_anchor": "vision-transformer-1"
-        }
-      ]
-    },
-    {
-      "id": "yao-shunyu",
-      "label": "Yao Shunyu",
-      "type": "person",
-      "total": 2,
-      "eps": [
-        {
-          "ep_id": 78,
-          "count": 1,
-          "first_anchor": "yao-shunyu-1"
-        },
-        {
-          "ep_id": 88,
-          "count": 1,
-          "first_anchor": "yao-shunyu-1"
         }
       ]
     },
@@ -5039,20 +5118,20 @@
       ]
     },
     {
-      "id": "arxiv",
-      "label": "arXiv",
+      "id": "auto-research",
+      "label": "auto research",
       "type": "concept",
       "total": 2,
       "eps": [
         {
-          "ep_id": 82,
+          "ep_id": 91,
           "count": 1,
-          "first_anchor": "arxiv-1"
+          "first_anchor": "auto-research-1"
         },
         {
-          "ep_id": 105,
+          "ep_id": 92,
           "count": 1,
-          "first_anchor": "arxiv-1"
+          "first_anchor": "auto-research-1"
         }
       ]
     },
@@ -5070,20 +5149,15 @@
       ]
     },
     {
-      "id": "capability-overhang",
-      "label": "capability overhang",
+      "id": "capex",
+      "label": "capex 곡선",
       "type": "concept",
       "total": 2,
       "eps": [
         {
-          "ep_id": 91,
-          "count": 1,
-          "first_anchor": "capability-overhang-1"
-        },
-        {
-          "ep_id": 94,
-          "count": 1,
-          "first_anchor": "capability-overhang-1"
+          "ep_id": 115,
+          "count": 2,
+          "first_anchor": "capex-1"
         }
       ]
     },
@@ -5140,24 +5214,6 @@
       ]
     },
     {
-      "id": "domain-gap",
-      "label": "domain gap",
-      "type": "concept",
-      "total": 2,
-      "eps": [
-        {
-          "ep_id": 77,
-          "count": 1,
-          "first_anchor": "domain-gap-1"
-        },
-        {
-          "ep_id": 118,
-          "count": 1,
-          "first_anchor": "domain-gap-1"
-        }
-      ]
-    },
-    {
       "id": "foundational-approach",
       "label": "foundational approach",
       "type": "concept",
@@ -5180,6 +5236,19 @@
           "ep_id": 45,
           "count": 2,
           "first_anchor": "vertical-integration-1"
+        }
+      ]
+    },
+    {
+      "id": "hill-climbing",
+      "label": "hill climbing",
+      "type": "concept",
+      "total": 2,
+      "eps": [
+        {
+          "ep_id": 111,
+          "count": 2,
+          "first_anchor": "hill-climbing-1"
         }
       ]
     },
@@ -5211,24 +5280,6 @@
           "ep_id": 92,
           "count": 1,
           "first_anchor": "microgpt-1"
-        }
-      ]
-    },
-    {
-      "id": "o1",
-      "label": "o1",
-      "type": "model",
-      "total": 2,
-      "eps": [
-        {
-          "ep_id": 78,
-          "count": 1,
-          "first_anchor": "o1-1"
-        },
-        {
-          "ep_id": 81,
-          "count": 1,
-          "first_anchor": "o1-1"
         }
       ]
     },
@@ -5285,6 +5336,19 @@
       ]
     },
     {
+      "id": "pre-training",
+      "label": "pre-training",
+      "type": "concept",
+      "total": 2,
+      "eps": [
+        {
+          "ep_id": 81,
+          "count": 2,
+          "first_anchor": "pre-training-1"
+        }
+      ]
+    },
+    {
       "id": "reasoning-model",
       "label": "reasoning model",
       "type": "concept",
@@ -5307,19 +5371,6 @@
           "ep_id": 83,
           "count": 2,
           "first_anchor": "residual-stream-1"
-        }
-      ]
-    },
-    {
-      "id": "scaling-law",
-      "label": "scaling law",
-      "type": "concept",
-      "total": 2,
-      "eps": [
-        {
-          "ep_id": 120,
-          "count": 2,
-          "first_anchor": "scaling-law-1"
         }
       ]
     },
@@ -5359,37 +5410,6 @@
           "ep_id": 97,
           "count": 2,
           "first_anchor": "slow-ai-1"
-        }
-      ]
-    },
-    {
-      "id": "soul-document",
-      "label": "soul document",
-      "type": "concept",
-      "total": 2,
-      "eps": [
-        {
-          "ep_id": 79,
-          "count": 1,
-          "first_anchor": "soul-document-1"
-        },
-        {
-          "ep_id": 86,
-          "count": 1,
-          "first_anchor": "soul-document-1"
-        }
-      ]
-    },
-    {
-      "id": "speed-superintelligence",
-      "label": "speed superintelligence",
-      "type": "concept",
-      "total": 2,
-      "eps": [
-        {
-          "ep_id": 77,
-          "count": 2,
-          "first_anchor": "speed-superintelligence-1"
         }
       ]
     },
@@ -5446,33 +5466,46 @@
       ]
     },
     {
-      "id": "runaways-alliance",
-      "label": "도망자 연합",
+      "id": "geb",
+      "label": "괴델, 에셔, 바흐",
       "type": "concept",
       "total": 2,
       "eps": [
         {
-          "ep_id": 79,
+          "ep_id": 78,
           "count": 2,
-          "first_anchor": "runaways-alliance-1"
+          "first_anchor": "geb-1"
         }
       ]
     },
     {
-      "id": "domain-tacit-knowledge",
-      "label": "도메인 암묵지",
+      "id": "inductive-bias",
+      "label": "귀납적 편향",
       "type": "concept",
       "total": 2,
       "eps": [
         {
-          "ep_id": 85,
+          "ep_id": 78,
+          "count": 2,
+          "first_anchor": "inductive-bias-1"
+        }
+      ]
+    },
+    {
+      "id": "jagged-intelligence",
+      "label": "들쭉날쭉한 지능",
+      "type": "concept",
+      "total": 2,
+      "eps": [
+        {
+          "ep_id": 103,
           "count": 1,
-          "first_anchor": "domain-tacit-knowledge-1"
+          "first_anchor": "jagged-intelligence-1"
         },
         {
-          "ep_id": 89,
+          "ep_id": 115,
           "count": 1,
-          "first_anchor": "domain-tacit-knowledge-1"
+          "first_anchor": "jagged-intelligence-1"
         }
       ]
     },
@@ -5490,15 +5523,15 @@
       ]
     },
     {
-      "id": "multi-agent",
-      "label": "멀티 에이전트",
+      "id": "reasoning-trace",
+      "label": "리즈닝 트레이스",
       "type": "concept",
       "total": 2,
       "eps": [
         {
-          "ep_id": 115,
+          "ep_id": 110,
           "count": 2,
-          "first_anchor": "multi-agent-1"
+          "first_anchor": "reasoning-trace-1"
         }
       ]
     },
@@ -5529,6 +5562,19 @@
       ]
     },
     {
+      "id": "vintage",
+      "label": "모델 빈티지",
+      "type": "concept",
+      "total": 2,
+      "eps": [
+        {
+          "ep_id": 77,
+          "count": 2,
+          "first_anchor": "vintage-1"
+        }
+      ]
+    },
+    {
       "id": "baek-nam-jun",
       "label": "백남준",
       "type": "person",
@@ -5538,19 +5584,6 @@
           "ep_id": 119,
           "count": 2,
           "first_anchor": "baek-nam-jun-1"
-        }
-      ]
-    },
-    {
-      "id": "reward-hacking",
-      "label": "보상 해킹",
-      "type": "concept",
-      "total": 2,
-      "eps": [
-        {
-          "ep_id": 110,
-          "count": 2,
-          "first_anchor": "reward-hacking-1"
         }
       ]
     },
@@ -5568,6 +5601,58 @@
       ]
     },
     {
+      "id": "posttraining",
+      "label": "사후 학습",
+      "type": "concept",
+      "total": 2,
+      "eps": [
+        {
+          "ep_id": 77,
+          "count": 2,
+          "first_anchor": "posttraining-1"
+        }
+      ]
+    },
+    {
+      "id": "speed-superintelligence",
+      "label": "속도 초지능",
+      "type": "concept",
+      "total": 2,
+      "eps": [
+        {
+          "ep_id": 77,
+          "count": 2,
+          "first_anchor": "speed-superintelligence-1"
+        }
+      ]
+    },
+    {
+      "id": "atelierista",
+      "label": "아틀리에리스타",
+      "type": "concept",
+      "total": 2,
+      "eps": [
+        {
+          "ep_id": 76,
+          "count": 2,
+          "first_anchor": "atelierista-1"
+        }
+      ]
+    },
+    {
+      "id": "tacit-knowledge",
+      "label": "암묵지",
+      "type": "concept",
+      "total": 2,
+      "eps": [
+        {
+          "ep_id": 85,
+          "count": 2,
+          "first_anchor": "tacit-knowledge-1"
+        }
+      ]
+    },
+    {
       "id": "quantization",
       "label": "양자화",
       "type": "concept",
@@ -5577,6 +5662,19 @@
           "ep_id": 75,
           "count": 2,
           "first_anchor": "quantization-1"
+        }
+      ]
+    },
+    {
+      "id": "prophetic-pedagogy",
+      "label": "예언적 교육학",
+      "type": "concept",
+      "total": 2,
+      "eps": [
+        {
+          "ep_id": 76,
+          "count": 2,
+          "first_anchor": "prophetic-pedagogy-1"
         }
       ]
     },
@@ -5594,32 +5692,6 @@
       ]
     },
     {
-      "id": "inference-market",
-      "label": "인퍼런스 시장",
-      "type": "concept",
-      "total": 2,
-      "eps": [
-        {
-          "ep_id": 118,
-          "count": 2,
-          "first_anchor": "inference-market-1"
-        }
-      ]
-    },
-    {
-      "id": "elon-musk",
-      "label": "일론 머스크",
-      "type": "person",
-      "total": 2,
-      "eps": [
-        {
-          "ep_id": 106,
-          "count": 2,
-          "first_anchor": "elon-musk-1"
-        }
-      ]
-    },
-    {
       "id": "jennifer-doudna",
       "label": "제니퍼 다우드나",
       "type": "person",
@@ -5629,6 +5701,37 @@
           "ep_id": 102,
           "count": 2,
           "first_anchor": "jennifer-doudna-1"
+        }
+      ]
+    },
+    {
+      "id": "sovereign-ai",
+      "label": "주권 AI",
+      "type": "concept",
+      "total": 2,
+      "eps": [
+        {
+          "ep_id": 100,
+          "count": 1,
+          "first_anchor": "sovereign-ai-1"
+        },
+        {
+          "ep_id": 111,
+          "count": 1,
+          "first_anchor": "sovereign-ai-1"
+        }
+      ]
+    },
+    {
+      "id": "orthogonal-design",
+      "label": "직교적 설계",
+      "type": "concept",
+      "total": 2,
+      "eps": [
+        {
+          "ep_id": 85,
+          "count": 2,
+          "first_anchor": "orthogonal-design-1"
         }
       ]
     },
@@ -5646,28 +5749,15 @@
       ]
     },
     {
-      "id": "frontier-lab",
-      "label": "프론티어 랩",
-      "type": "concept",
+      "id": "hilbert",
+      "label": "힐베르트",
+      "type": "person",
       "total": 2,
       "eps": [
         {
-          "ep_id": 121,
+          "ep_id": 79,
           "count": 2,
-          "first_anchor": "frontier-lab-1"
-        }
-      ]
-    },
-    {
-      "id": "ax-k2",
-      "label": "A.X K2",
-      "type": "model",
-      "total": 1,
-      "eps": [
-        {
-          "ep_id": 111,
-          "count": 1,
-          "first_anchor": "ax-k2-1"
+          "first_anchor": "hilbert-1"
         }
       ]
     },
@@ -5698,28 +5788,15 @@
       ]
     },
     {
-      "id": "ahm",
-      "label": "AHM 성명",
+      "id": "ai-capex",
+      "label": "AI capex",
       "type": "concept",
       "total": 1,
       "eps": [
         {
           "ep_id": 118,
           "count": 1,
-          "first_anchor": "ahm-1"
-        }
-      ]
-    },
-    {
-      "id": "ai-entrepreneur",
-      "label": "AI entrepreneur",
-      "type": "concept",
-      "total": 1,
-      "eps": [
-        {
-          "ep_id": 79,
-          "count": 1,
-          "first_anchor": "ai-entrepreneur-1"
+          "first_anchor": "ai-capex-1"
         }
       ]
     },
@@ -5880,28 +5957,15 @@
       ]
     },
     {
-      "id": "agent-teams",
-      "label": "Agent Teams",
-      "type": "concept",
+      "id": "ajeya-cotra",
+      "label": "Ajeya Cotra",
+      "type": "person",
       "total": 1,
       "eps": [
         {
-          "ep_id": 85,
+          "ep_id": 115,
           "count": 1,
-          "first_anchor": "agent-teams-1"
-        }
-      ]
-    },
-    {
-      "id": "alberta-plan",
-      "label": "Alberta Plan",
-      "type": "concept",
-      "total": 1,
-      "eps": [
-        {
-          "ep_id": 111,
-          "count": 1,
-          "first_anchor": "alberta-plan-1"
+          "first_anchor": "ajeya-cotra-1"
         }
       ]
     },
@@ -5932,15 +5996,28 @@
       ]
     },
     {
-      "id": "andy-jones",
-      "label": "Andy Jones",
-      "type": "person",
+      "id": "aristotle",
+      "label": "Aristotle",
+      "type": "model",
       "total": 1,
       "eps": [
         {
-          "ep_id": 79,
+          "ep_id": 80,
           "count": 1,
-          "first_anchor": "andy-jones-1"
+          "first_anchor": "aristotle-1"
+        }
+      ]
+    },
+    {
+      "id": "artifactory",
+      "label": "Artifactory",
+      "type": "concept",
+      "total": 1,
+      "eps": [
+        {
+          "ep_id": 110,
+          "count": 1,
+          "first_anchor": "artifactory-1"
         }
       ]
     },
@@ -5984,6 +6061,19 @@
       ]
     },
     {
+      "id": "autoresearch",
+      "label": "Autoresearch",
+      "type": "concept",
+      "total": 1,
+      "eps": [
+        {
+          "ep_id": 90,
+          "count": 1,
+          "first_anchor": "autoresearch-1"
+        }
+      ]
+    },
+    {
       "id": "balaji",
       "label": "Balaji Srinivasan",
       "type": "person",
@@ -6010,28 +6100,15 @@
       ]
     },
     {
-      "id": "blaise-aguera-y-arcas",
-      "label": "Blaise Agüera y Arcas",
-      "type": "person",
+      "id": "bogdanov-takens",
+      "label": "Bogdanov–Takens 분기",
+      "type": "concept",
       "total": 1,
       "eps": [
         {
-          "ep_id": 79,
+          "ep_id": 121,
           "count": 1,
-          "first_anchor": "blaise-aguera-y-arcas-1"
-        }
-      ]
-    },
-    {
-      "id": "boris-cherny",
-      "label": "Boris Cherny",
-      "type": "person",
-      "total": 1,
-      "eps": [
-        {
-          "ep_id": 88,
-          "count": 1,
-          "first_anchor": "boris-cherny-1"
+          "first_anchor": "bogdanov-takens-1"
         }
       ]
     },
@@ -6045,19 +6122,6 @@
           "ep_id": 86,
           "count": 1,
           "first_anchor": "claude-md-1"
-        }
-      ]
-    },
-    {
-      "id": "colt",
-      "label": "COLT",
-      "type": "concept",
-      "total": 1,
-      "eps": [
-        {
-          "ep_id": 80,
-          "count": 1,
-          "first_anchor": "colt-1"
         }
       ]
     },
@@ -6101,28 +6165,41 @@
       ]
     },
     {
-      "id": "chatgpt-pro-thinking",
-      "label": "ChatGPT Pro Thinking",
+      "id": "claude-opus",
+      "label": "Claude Opus",
       "type": "model",
       "total": 1,
       "eps": [
         {
-          "ep_id": 118,
+          "ep_id": 107,
           "count": 1,
-          "first_anchor": "chatgpt-pro-thinking-1"
+          "first_anchor": "claude-opus-1"
         }
       ]
     },
     {
-      "id": "chris-olah",
-      "label": "Chris Olah",
-      "type": "person",
+      "id": "claude-opus-45",
+      "label": "Claude Opus 4.5",
+      "type": "model",
       "total": 1,
       "eps": [
         {
-          "ep_id": 90,
+          "ep_id": 78,
           "count": 1,
-          "first_anchor": "chris-olah-1"
+          "first_anchor": "claude-opus-45-1"
+        }
+      ]
+    },
+    {
+      "id": "claude-opus-4-6",
+      "label": "Claude Opus 4.6",
+      "type": "model",
+      "total": 1,
+      "eps": [
+        {
+          "ep_id": 85,
+          "count": 1,
+          "first_anchor": "claude-opus-4-6-1"
         }
       ]
     },
@@ -6140,32 +6217,6 @@
       ]
     },
     {
-      "id": "co-scientist",
-      "label": "Co-scientist",
-      "type": "concept",
-      "total": 1,
-      "eps": [
-        {
-          "ep_id": 82,
-          "count": 1,
-          "first_anchor": "co-scientist-1"
-        }
-      ]
-    },
-    {
-      "id": "cot-faithfulness",
-      "label": "CoT Faithfulness",
-      "type": "concept",
-      "total": 1,
-      "eps": [
-        {
-          "ep_id": 82,
-          "count": 1,
-          "first_anchor": "cot-faithfulness-1"
-        }
-      ]
-    },
-    {
       "id": "commonwealth-fusion",
       "label": "Commonwealth Fusion",
       "type": "concept",
@@ -6179,15 +6230,15 @@
       ]
     },
     {
-      "id": "constitutional-ai",
-      "label": "Constitutional AI",
+      "id": "compaction",
+      "label": "Compaction",
       "type": "concept",
       "total": 1,
       "eps": [
         {
           "ep_id": 88,
           "count": 1,
-          "first_anchor": "constitutional-ai-1"
+          "first_anchor": "compaction-1"
         }
       ]
     },
@@ -6283,67 +6334,41 @@
       ]
     },
     {
-      "id": "daniel-kokotajlo",
-      "label": "Daniel Kokotajlo",
-      "type": "person",
-      "total": 1,
-      "eps": [
-        {
-          "ep_id": 122,
-          "count": 1,
-          "first_anchor": "daniel-kokotajlo-1"
-        }
-      ]
-    },
-    {
-      "id": "deepseek-v4-flash",
-      "label": "DeepSeek V4 Flash",
+      "id": "deepseek-v4",
+      "label": "DeepSeek V4",
       "type": "model",
       "total": 1,
       "eps": [
         {
-          "ep_id": 109,
+          "ep_id": 88,
           "count": 1,
-          "first_anchor": "deepseek-v4-flash-1"
+          "first_anchor": "deepseek-v4-1"
         }
       ]
     },
     {
-      "id": "discord",
-      "label": "Discord",
-      "type": "concept",
+      "id": "deepseek-v41",
+      "label": "DeepSeek V4.1",
+      "type": "model",
       "total": 1,
       "eps": [
         {
-          "ep_id": 79,
+          "ep_id": 115,
           "count": 1,
-          "first_anchor": "discord-1"
+          "first_anchor": "deepseek-v41-1"
         }
       ]
     },
     {
-      "id": "discovery-loop",
-      "label": "Discovery Loop",
-      "type": "concept",
+      "id": "deepseek-v41-flash",
+      "label": "DeepSeek V4.1 Flash",
+      "type": "model",
       "total": 1,
       "eps": [
         {
-          "ep_id": 110,
+          "ep_id": 120,
           "count": 1,
-          "first_anchor": "discovery-loop-1"
-        }
-      ]
-    },
-    {
-      "id": "douglas-hofstadter",
-      "label": "Douglas Hofstadter",
-      "type": "person",
-      "total": 1,
-      "eps": [
-        {
-          "ep_id": 78,
-          "count": 1,
-          "first_anchor": "douglas-hofstadter-1"
+          "first_anchor": "deepseek-v41-flash-1"
         }
       ]
     },
@@ -6370,19 +6395,6 @@
           "ep_id": 117,
           "count": 1,
           "first_anchor": "erpnext-1"
-        }
-      ]
-    },
-    {
-      "id": "epoch-ai",
-      "label": "Epoch AI",
-      "type": "concept",
-      "total": 1,
-      "eps": [
-        {
-          "ep_id": 79,
-          "count": 1,
-          "first_anchor": "epoch-ai-1"
         }
       ]
     },
@@ -6478,20 +6490,46 @@
       ]
     },
     {
-      "id": "fog-of-progress",
-      "label": "Fog of Progress",
-      "type": "concept",
+      "id": "francois-chollet",
+      "label": "François Chollet",
+      "type": "person",
       "total": 1,
       "eps": [
         {
-          "ep_id": 88,
+          "ep_id": 113,
           "count": 1,
-          "first_anchor": "fog-of-progress-1"
+          "first_anchor": "francois-chollet-1"
         }
       ]
     },
     {
-      "id": "glm5",
+      "id": "chollet",
+      "label": "François Chollet",
+      "type": "person",
+      "total": 1,
+      "eps": [
+        {
+          "ep_id": 118,
+          "count": 1,
+          "first_anchor": "chollet-1"
+        }
+      ]
+    },
+    {
+      "id": "frontier-science",
+      "label": "Frontier Science",
+      "type": "concept",
+      "total": 1,
+      "eps": [
+        {
+          "ep_id": 80,
+          "count": 1,
+          "first_anchor": "frontier-science-1"
+        }
+      ]
+    },
+    {
+      "id": "gl-m5",
       "label": "GLM 5",
       "type": "model",
       "total": 1,
@@ -6499,7 +6537,7 @@
         {
           "ep_id": 88,
           "count": 1,
-          "first_anchor": "glm5-1"
+          "first_anchor": "gl-m5-1"
         }
       ]
     },
@@ -6530,20 +6568,7 @@
       ]
     },
     {
-      "id": "gpt-4",
-      "label": "GPT-4",
-      "type": "model",
-      "total": 1,
-      "eps": [
-        {
-          "ep_id": 110,
-          "count": 1,
-          "first_anchor": "gpt-4-1"
-        }
-      ]
-    },
-    {
-      "id": "gpt-51-codex-max",
+      "id": "gpt51codexmax",
       "label": "GPT-5.1-Codex-Max",
       "type": "model",
       "total": 1,
@@ -6551,7 +6576,7 @@
         {
           "ep_id": 77,
           "count": 1,
-          "first_anchor": "gpt-51-codex-max-1"
+          "first_anchor": "gpt51codexmax-1"
         }
       ]
     },
@@ -6582,7 +6607,7 @@
       ]
     },
     {
-      "id": "terra",
+      "id": "gpt-61-terra",
       "label": "GPT-6.1 Terra",
       "type": "model",
       "total": 1,
@@ -6590,20 +6615,7 @@
         {
           "ep_id": 121,
           "count": 1,
-          "first_anchor": "terra-1"
-        }
-      ]
-    },
-    {
-      "id": "gpt-6-2",
-      "label": "GPT-6.2",
-      "type": "model",
-      "total": 1,
-      "eps": [
-        {
-          "ep_id": 122,
-          "count": 1,
-          "first_anchor": "gpt-6-2-1"
+          "first_anchor": "gpt-61-terra-1"
         }
       ]
     },
@@ -6647,15 +6659,28 @@
       ]
     },
     {
-      "id": "gary-tan",
-      "label": "Gary Tan",
-      "type": "person",
+      "id": "gemini-3",
+      "label": "Gemini 3",
+      "type": "model",
       "total": 1,
       "eps": [
         {
-          "ep_id": 110,
+          "ep_id": 78,
           "count": 1,
-          "first_anchor": "gary-tan-1"
+          "first_anchor": "gemini-3-1"
+        }
+      ]
+    },
+    {
+      "id": "gemini-3-pro",
+      "label": "Gemini 3 Pro",
+      "type": "model",
+      "total": 1,
+      "eps": [
+        {
+          "ep_id": 79,
+          "count": 1,
+          "first_anchor": "gemini-3-pro-1"
         }
       ]
     },
@@ -6686,58 +6711,6 @@
       ]
     },
     {
-      "id": "gemini35",
-      "label": "Gemini 3.5",
-      "type": "model",
-      "total": 1,
-      "eps": [
-        {
-          "ep_id": 85,
-          "count": 1,
-          "first_anchor": "gemini35-1"
-        }
-      ]
-    },
-    {
-      "id": "gemini-4",
-      "label": "Gemini 4",
-      "type": "model",
-      "total": 1,
-      "eps": [
-        {
-          "ep_id": 118,
-          "count": 1,
-          "first_anchor": "gemini-4-1"
-        }
-      ]
-    },
-    {
-      "id": "generative-ui",
-      "label": "Generative UI",
-      "type": "concept",
-      "total": 1,
-      "eps": [
-        {
-          "ep_id": 77,
-          "count": 1,
-          "first_anchor": "generative-ui-1"
-        }
-      ]
-    },
-    {
-      "id": "genesis-mission",
-      "label": "Genesis Mission",
-      "type": "concept",
-      "total": 1,
-      "eps": [
-        {
-          "ep_id": 80,
-          "count": 1,
-          "first_anchor": "genesis-mission-1"
-        }
-      ]
-    },
-    {
       "id": "geoffrey-hinton",
       "label": "Geoffrey Hinton",
       "type": "person",
@@ -6751,28 +6724,28 @@
       ]
     },
     {
-      "id": "gilbert-strang",
-      "label": "Gilbert Strang",
+      "id": "geoffrey-huntley",
+      "label": "Geoffrey Huntley",
       "type": "person",
       "total": 1,
       "eps": [
         {
-          "ep_id": 87,
+          "ep_id": 85,
           "count": 1,
-          "first_anchor": "gilbert-strang-1"
+          "first_anchor": "geoffrey-huntley-1"
         }
       ]
     },
     {
-      "id": "google",
-      "label": "Google",
+      "id": "google-hydrogen",
+      "label": "Google Hydrogen",
       "type": "model",
       "total": 1,
       "eps": [
         {
-          "ep_id": 78,
+          "ep_id": 123,
           "count": 1,
-          "first_anchor": "google-1"
+          "first_anchor": "google-hydrogen-1"
         }
       ]
     },
@@ -6803,15 +6776,28 @@
       ]
     },
     {
-      "id": "hill-climbing",
-      "label": "Hill climbing",
-      "type": "concept",
+      "id": "harold-gothson",
+      "label": "Harold Göthson",
+      "type": "person",
       "total": 1,
       "eps": [
         {
-          "ep_id": 111,
+          "ep_id": 76,
           "count": 1,
-          "first_anchor": "hill-climbing-1"
+          "first_anchor": "harold-gothson-1"
+        }
+      ]
+    },
+    {
+      "id": "holden-karnofsky",
+      "label": "Holden Karnofsky",
+      "type": "person",
+      "total": 1,
+      "eps": [
+        {
+          "ep_id": 115,
+          "count": 1,
+          "first_anchor": "holden-karnofsky-1"
         }
       ]
     },
@@ -6825,6 +6811,32 @@
           "ep_id": 85,
           "count": 1,
           "first_anchor": "human-in-the-loop-1"
+        }
+      ]
+    },
+    {
+      "id": "hype-studies",
+      "label": "Hype Studies",
+      "type": "concept",
+      "total": 1,
+      "eps": [
+        {
+          "ep_id": 107,
+          "count": 1,
+          "first_anchor": "hype-studies-1"
+        }
+      ]
+    },
+    {
+      "id": "hyperclova",
+      "label": "HyperCLOVA",
+      "type": "model",
+      "total": 1,
+      "eps": [
+        {
+          "ep_id": 90,
+          "count": 1,
+          "first_anchor": "hyperclova-1"
         }
       ]
     },
@@ -6855,6 +6867,19 @@
       ]
     },
     {
+      "id": "inkling-2",
+      "label": "Inkling 2",
+      "type": "model",
+      "total": 1,
+      "eps": [
+        {
+          "ep_id": 123,
+          "count": 1,
+          "first_anchor": "inkling-2-1"
+        }
+      ]
+    },
+    {
       "id": "inkling-2-small",
       "label": "Inkling 2 Small",
       "type": "model",
@@ -6864,6 +6889,19 @@
           "ep_id": 122,
           "count": 1,
           "first_anchor": "inkling-2-small-1"
+        }
+      ]
+    },
+    {
+      "id": "jacob-coxon",
+      "label": "Jacob Coxon",
+      "type": "person",
+      "total": 1,
+      "eps": [
+        {
+          "ep_id": 123,
+          "count": 1,
+          "first_anchor": "jacob-coxon-1"
         }
       ]
     },
@@ -6890,6 +6928,19 @@
           "ep_id": 94,
           "count": 1,
           "first_anchor": "jan-leike-1"
+        }
+      ]
+    },
+    {
+      "id": "jared-kaplan",
+      "label": "Jared Kaplan",
+      "type": "person",
+      "total": 1,
+      "eps": [
+        {
+          "ep_id": 76,
+          "count": 1,
+          "first_anchor": "jared-kaplan-1"
         }
       ]
     },
@@ -6933,7 +6984,7 @@
       ]
     },
     {
-      "id": "jevons",
+      "id": "jevons-paradox",
       "label": "Jevons Paradox",
       "type": "concept",
       "total": 1,
@@ -6941,7 +6992,7 @@
         {
           "ep_id": 121,
           "count": 1,
-          "first_anchor": "jevons-1"
+          "first_anchor": "jevons-paradox-1"
         }
       ]
     },
@@ -6955,19 +7006,6 @@
           "ep_id": 119,
           "count": 1,
           "first_anchor": "john-cage-1"
-        }
-      ]
-    },
-    {
-      "id": "k-exaone",
-      "label": "K-EXAONE",
-      "type": "model",
-      "total": 1,
-      "eps": [
-        {
-          "ep_id": 111,
-          "count": 1,
-          "first_anchor": "k-exaone-1"
         }
       ]
     },
@@ -6994,19 +7032,6 @@
           "ep_id": 94,
           "count": 1,
           "first_anchor": "knowledge-distillation-1"
-        }
-      ]
-    },
-    {
-      "id": "knuth-plass",
-      "label": "Knuth-Plass 알고리즘",
-      "type": "concept",
-      "total": 1,
-      "eps": [
-        {
-          "ep_id": 111,
-          "count": 1,
-          "first_anchor": "knuth-plass-1"
         }
       ]
     },
@@ -7046,32 +7071,6 @@
           "ep_id": 81,
           "count": 1,
           "first_anchor": "llm-rl-1"
-        }
-      ]
-    },
-    {
-      "id": "llm-daydreaming",
-      "label": "LLM daydreaming",
-      "type": "concept",
-      "total": 1,
-      "eps": [
-        {
-          "ep_id": 82,
-          "count": 1,
-          "first_anchor": "llm-daydreaming-1"
-        }
-      ]
-    },
-    {
-      "id": "leopold-aschenbrenner",
-      "label": "Leopold Aschenbrenner",
-      "type": "person",
-      "total": 1,
-      "eps": [
-        {
-          "ep_id": 107,
-          "count": 1,
-          "first_anchor": "leopold-aschenbrenner-1"
         }
       ]
     },
@@ -7128,15 +7127,15 @@
       ]
     },
     {
-      "id": "midi",
-      "label": "MIDI",
+      "id": "metafont",
+      "label": "METAFONT",
       "type": "concept",
       "total": 1,
       "eps": [
         {
-          "ep_id": 76,
+          "ep_id": 111,
           "count": 1,
-          "first_anchor": "midi-1"
+          "first_anchor": "metafont-1"
         }
       ]
     },
@@ -7167,19 +7166,6 @@
       ]
     },
     {
-      "id": "man-computer-symbiosis",
-      "label": "Man-Computer Symbiosis",
-      "type": "concept",
-      "total": 1,
-      "eps": [
-        {
-          "ep_id": 90,
-          "count": 1,
-          "first_anchor": "man-computer-symbiosis-1"
-        }
-      ]
-    },
-    {
       "id": "managed-agent",
       "label": "Managed Agent",
       "type": "concept",
@@ -7206,20 +7192,7 @@
       ]
     },
     {
-      "id": "mario-zechner",
-      "label": "Mario Zechner",
-      "type": "person",
-      "total": 1,
-      "eps": [
-        {
-          "ep_id": 85,
-          "count": 1,
-          "first_anchor": "mario-zechner-1"
-        }
-      ]
-    },
-    {
-      "id": "math-2-0",
+      "id": "math-2",
       "label": "Math 2.0",
       "type": "concept",
       "total": 1,
@@ -7227,7 +7200,7 @@
         {
           "ep_id": 118,
           "count": 1,
-          "first_anchor": "math-2-0-1"
+          "first_anchor": "math-2-1"
         }
       ]
     },
@@ -7241,19 +7214,6 @@
           "ep_id": 118,
           "count": 1,
           "first_anchor": "mathpocalypse-1"
-        }
-      ]
-    },
-    {
-      "id": "michael-nielsen",
-      "label": "Michael Nielsen",
-      "type": "person",
-      "total": 1,
-      "eps": [
-        {
-          "ep_id": 118,
-          "count": 1,
-          "first_anchor": "michael-nielsen-1"
         }
       ]
     },
@@ -7336,19 +7296,6 @@
       ]
     },
     {
-      "id": "moonshot-ai",
-      "label": "Moonshot AI",
-      "type": "concept",
-      "total": 1,
-      "eps": [
-        {
-          "ep_id": 88,
-          "count": 1,
-          "first_anchor": "moonshot-ai-1"
-        }
-      ]
-    },
-    {
       "id": "moravec-paradox",
       "label": "Moravec paradox",
       "type": "concept",
@@ -7358,6 +7305,19 @@
           "ep_id": 84,
           "count": 1,
           "first_anchor": "moravec-paradox-1"
+        }
+      ]
+    },
+    {
+      "id": "mujoco",
+      "label": "MuJoCo",
+      "type": "concept",
+      "total": 1,
+      "eps": [
+        {
+          "ep_id": 123,
+          "count": 1,
+          "first_anchor": "mujoco-1"
         }
       ]
     },
@@ -7427,15 +7387,15 @@
       ]
     },
     {
-      "id": "nick-bostrom",
-      "label": "Nick Bostrom",
-      "type": "person",
+      "id": "neural-networks-are-already-clean",
+      "label": "Neural Networks Are Already Clean",
+      "type": "concept",
       "total": 1,
       "eps": [
         {
-          "ep_id": 77,
+          "ep_id": 122,
           "count": 1,
-          "first_anchor": "nick-bostrom-1"
+          "first_anchor": "neural-networks-are-already-clean-1"
         }
       ]
     },
@@ -7505,6 +7465,19 @@
       ]
     },
     {
+      "id": "operator-agent",
+      "label": "Operator Agent",
+      "type": "concept",
+      "total": 1,
+      "eps": [
+        {
+          "ep_id": 111,
+          "count": 1,
+          "first_anchor": "operator-agent-1"
+        }
+      ]
+    },
+    {
       "id": "opus-48",
       "label": "Opus 4.8",
       "type": "model",
@@ -7514,6 +7487,19 @@
           "ep_id": 103,
           "count": 1,
           "first_anchor": "opus-48-1"
+        }
+      ]
+    },
+    {
+      "id": "opus-55",
+      "label": "Opus 5.5",
+      "type": "model",
+      "total": 1,
+      "eps": [
+        {
+          "ep_id": 120,
+          "count": 1,
+          "first_anchor": "opus-55-1"
         }
       ]
     },
@@ -7557,32 +7543,6 @@
       ]
     },
     {
-      "id": "pareidolia",
-      "label": "Pareidolia",
-      "type": "concept",
-      "total": 1,
-      "eps": [
-        {
-          "ep_id": 82,
-          "count": 1,
-          "first_anchor": "pareidolia-1"
-        }
-      ]
-    },
-    {
-      "id": "peter-steinberger",
-      "label": "Peter Steinberger",
-      "type": "person",
-      "total": 1,
-      "eps": [
-        {
-          "ep_id": 85,
-          "count": 1,
-          "first_anchor": "peter-steinberger-1"
-        }
-      ]
-    },
-    {
       "id": "pix2pix",
       "label": "Pix2Pix",
       "type": "model",
@@ -7592,19 +7552,6 @@
           "ep_id": 101,
           "count": 1,
           "first_anchor": "pix2pix-1"
-        }
-      ]
-    },
-    {
-      "id": "progettazione",
-      "label": "Progettazione",
-      "type": "concept",
-      "total": 1,
-      "eps": [
-        {
-          "ep_id": 76,
-          "count": 1,
-          "first_anchor": "progettazione-1"
         }
       ]
     },
@@ -7622,19 +7569,6 @@
       ]
     },
     {
-      "id": "quasi-frontier-labs",
-      "label": "Quasi Frontier Labs",
-      "type": "concept",
-      "total": 1,
-      "eps": [
-        {
-          "ep_id": 118,
-          "count": 1,
-          "first_anchor": "quasi-frontier-labs-1"
-        }
-      ]
-    },
-    {
       "id": "qwenputer",
       "label": "Qwenputer",
       "type": "concept",
@@ -7648,28 +7582,28 @@
       ]
     },
     {
-      "id": "rl-scaling",
-      "label": "RL scaling",
+      "id": "risc-v-cpu",
+      "label": "RISC-V CPU",
       "type": "concept",
       "total": 1,
       "eps": [
         {
-          "ep_id": 78,
+          "ep_id": 122,
           "count": 1,
-          "first_anchor": "rl-scaling-1"
+          "first_anchor": "risc-v-cpu-1"
         }
       ]
     },
     {
-      "id": "ray-kurzweil",
-      "label": "Ray Kurzweil",
-      "type": "person",
+      "id": "ralphthon",
+      "label": "Ralphthon",
+      "type": "concept",
       "total": 1,
       "eps": [
         {
-          "ep_id": 79,
+          "ep_id": 90,
           "count": 1,
-          "first_anchor": "ray-kurzweil-1"
+          "first_anchor": "ralphthon-1"
         }
       ]
     },
@@ -7700,32 +7634,6 @@
       ]
     },
     {
-      "id": "rope",
-      "label": "RoPE",
-      "type": "concept",
-      "total": 1,
-      "eps": [
-        {
-          "ep_id": 83,
-          "count": 1,
-          "first_anchor": "rope-1"
-        }
-      ]
-    },
-    {
-      "id": "robinhood",
-      "label": "Robinhood",
-      "type": "concept",
-      "total": 1,
-      "eps": [
-        {
-          "ep_id": 122,
-          "count": 1,
-          "first_anchor": "robinhood-1"
-        }
-      ]
-    },
-    {
       "id": "sglang",
       "label": "SGLang",
       "type": "concept",
@@ -7752,19 +7660,6 @@
       ]
     },
     {
-      "id": "second-brain",
-      "label": "Second Brain",
-      "type": "concept",
-      "total": 1,
-      "eps": [
-        {
-          "ep_id": 88,
-          "count": 1,
-          "first_anchor": "second-brain-1"
-        }
-      ]
-    },
-    {
       "id": "semianalysis",
       "label": "SemiAnalysis",
       "type": "concept",
@@ -7774,19 +7669,6 @@
           "ep_id": 106,
           "count": 1,
           "first_anchor": "semianalysis-1"
-        }
-      ]
-    },
-    {
-      "id": "shallotpeat",
-      "label": "Shallotpeat",
-      "type": "concept",
-      "total": 1,
-      "eps": [
-        {
-          "ep_id": 77,
-          "count": 1,
-          "first_anchor": "shallotpeat-1"
         }
       ]
     },
@@ -7817,19 +7699,6 @@
       ]
     },
     {
-      "id": "simile",
-      "label": "Simile",
-      "type": "concept",
-      "total": 1,
-      "eps": [
-        {
-          "ep_id": 122,
-          "count": 1,
-          "first_anchor": "simile-1"
-        }
-      ]
-    },
-    {
       "id": "smolvla",
       "label": "SmolVLA",
       "type": "model",
@@ -7839,19 +7708,6 @@
           "ep_id": 84,
           "count": 1,
           "first_anchor": "smolvla-1"
-        }
-      ]
-    },
-    {
-      "id": "solomonoff-induction",
-      "label": "Solomonoff induction",
-      "type": "concept",
-      "total": 1,
-      "eps": [
-        {
-          "ep_id": 78,
-          "count": 1,
-          "first_anchor": "solomonoff-induction-1"
         }
       ]
     },
@@ -7908,19 +7764,6 @@
       ]
     },
     {
-      "id": "strudel",
-      "label": "Strudel",
-      "type": "concept",
-      "total": 1,
-      "eps": [
-        {
-          "ep_id": 77,
-          "count": 1,
-          "first_anchor": "strudel-1"
-        }
-      ]
-    },
-    {
       "id": "sudocut",
       "label": "SudoCut",
       "type": "concept",
@@ -7947,32 +7790,6 @@
       ]
     },
     {
-      "id": "syncretism",
-      "label": "Syncretism",
-      "type": "concept",
-      "total": 1,
-      "eps": [
-        {
-          "ep_id": 77,
-          "count": 1,
-          "first_anchor": "syncretism-1"
-        }
-      ]
-    },
-    {
-      "id": "system-1",
-      "label": "System 1",
-      "type": "concept",
-      "total": 1,
-      "eps": [
-        {
-          "ep_id": 115,
-          "count": 1,
-          "first_anchor": "system-1-1"
-        }
-      ]
-    },
-    {
       "id": "system-12",
       "label": "System 1/2",
       "type": "concept",
@@ -7986,6 +7803,45 @@
       ]
     },
     {
+      "id": "sebastien-bubeck",
+      "label": "Sébastien Bubeck",
+      "type": "person",
+      "total": 1,
+      "eps": [
+        {
+          "ep_id": 114,
+          "count": 1,
+          "first_anchor": "sebastien-bubeck-1"
+        }
+      ]
+    },
+    {
+      "id": "tescreal",
+      "label": "TESCREAL",
+      "type": "concept",
+      "total": 1,
+      "eps": [
+        {
+          "ep_id": 121,
+          "count": 1,
+          "first_anchor": "tescreal-1"
+        }
+      ]
+    },
+    {
+      "id": "tpu",
+      "label": "TPU",
+      "type": "concept",
+      "total": 1,
+      "eps": [
+        {
+          "ep_id": 78,
+          "count": 1,
+          "first_anchor": "tpu-1"
+        }
+      ]
+    },
+    {
       "id": "t-brain",
       "label": "T_brain",
       "type": "concept",
@@ -7995,19 +7851,6 @@
           "ep_id": 97,
           "count": 1,
           "first_anchor": "t-brain-1"
-        }
-      ]
-    },
-    {
-      "id": "tangled-hierarchy",
-      "label": "Tangled Hierarchy",
-      "type": "concept",
-      "total": 1,
-      "eps": [
-        {
-          "ep_id": 78,
-          "count": 1,
-          "first_anchor": "tangled-hierarchy-1"
         }
       ]
     },
@@ -8051,45 +7894,6 @@
       ]
     },
     {
-      "id": "the-second-half",
-      "label": "The Second Half",
-      "type": "concept",
-      "total": 1,
-      "eps": [
-        {
-          "ep_id": 88,
-          "count": 1,
-          "first_anchor": "the-second-half-1"
-        }
-      ]
-    },
-    {
-      "id": "thomas-wolf",
-      "label": "Thomas Wolf",
-      "type": "person",
-      "total": 1,
-      "eps": [
-        {
-          "ep_id": 122,
-          "count": 1,
-          "first_anchor": "thomas-wolf-1"
-        }
-      ]
-    },
-    {
-      "id": "trello",
-      "label": "Trello",
-      "type": "concept",
-      "total": 1,
-      "eps": [
-        {
-          "ep_id": 76,
-          "count": 1,
-          "first_anchor": "trello-1"
-        }
-      ]
-    },
-    {
       "id": "vc",
       "label": "VC",
       "type": "concept",
@@ -8103,32 +7907,6 @@
       ]
     },
     {
-      "id": "vernor-vinge",
-      "label": "Vernor Vinge",
-      "type": "person",
-      "total": 1,
-      "eps": [
-        {
-          "ep_id": 118,
-          "count": 1,
-          "first_anchor": "vernor-vinge-1"
-        }
-      ]
-    },
-    {
-      "id": "vibetunnel",
-      "label": "VibeTunnel",
-      "type": "concept",
-      "total": 1,
-      "eps": [
-        {
-          "ep_id": 85,
-          "count": 1,
-          "first_anchor": "vibetunnel-1"
-        }
-      ]
-    },
-    {
       "id": "vinod-khosla",
       "label": "Vinod Khosla",
       "type": "person",
@@ -8138,19 +7916,6 @@
           "ep_id": 99,
           "count": 1,
           "first_anchor": "vinod-khosla-1"
-        }
-      ]
-    },
-    {
-      "id": "visual-layout-labs",
-      "label": "Visual Layout Labs",
-      "type": "concept",
-      "total": 1,
-      "eps": [
-        {
-          "ep_id": 77,
-          "count": 1,
-          "first_anchor": "visual-layout-labs-1"
         }
       ]
     },
@@ -8181,6 +7946,32 @@
       ]
     },
     {
+      "id": "world-model",
+      "label": "World Model",
+      "type": "concept",
+      "total": 1,
+      "eps": [
+        {
+          "ep_id": 80,
+          "count": 1,
+          "first_anchor": "world-model-1"
+        }
+      ]
+    },
+    {
+      "id": "xiaomi-mimo",
+      "label": "Xiaomi MiMo",
+      "type": "model",
+      "total": 1,
+      "eps": [
+        {
+          "ep_id": 115,
+          "count": 1,
+          "first_anchor": "xiaomi-mimo-1"
+        }
+      ]
+    },
+    {
       "id": "y-combinator",
       "label": "Y Combinator",
       "type": "concept",
@@ -8207,15 +7998,41 @@
       ]
     },
     {
-      "id": "yi-tay",
-      "label": "Yi Tay",
+      "id": "yao-shunyu",
+      "label": "Yao Shunyu",
       "type": "person",
       "total": 1,
       "eps": [
         {
-          "ep_id": 77,
+          "ep_id": 88,
           "count": 1,
-          "first_anchor": "yi-tay-1"
+          "first_anchor": "yao-shunyu-1"
+        }
+      ]
+    },
+    {
+      "id": "yoshua-bengio",
+      "label": "Yoshua Bengio",
+      "type": "person",
+      "total": 1,
+      "eps": [
+        {
+          "ep_id": 115,
+          "count": 1,
+          "first_anchor": "yoshua-bengio-1"
+        }
+      ]
+    },
+    {
+      "id": "yuk-hui",
+      "label": "Yuk Hui",
+      "type": "person",
+      "total": 1,
+      "eps": [
+        {
+          "ep_id": 107,
+          "count": 1,
+          "first_anchor": "yuk-hui-1"
         }
       ]
     },
@@ -8233,19 +8050,6 @@
       ]
     },
     {
-      "id": "zoomable-interface",
-      "label": "Zoomable interface",
-      "type": "concept",
-      "total": 1,
-      "eps": [
-        {
-          "ep_id": 111,
-          "count": 1,
-          "first_anchor": "zoomable-interface-1"
-        }
-      ]
-    },
-    {
       "id": "agentic-attacker",
       "label": "agentic attacker",
       "type": "concept",
@@ -8259,19 +8063,6 @@
       ]
     },
     {
-      "id": "agile",
-      "label": "agile",
-      "type": "concept",
-      "total": 1,
-      "eps": [
-        {
-          "ep_id": 76,
-          "count": 1,
-          "first_anchor": "agile-1"
-        }
-      ]
-    },
-    {
       "id": "atomic-skill",
       "label": "atomic skill",
       "type": "concept",
@@ -8281,19 +8072,6 @@
           "ep_id": 81,
           "count": 1,
           "first_anchor": "atomic-skill-1"
-        }
-      ]
-    },
-    {
-      "id": "autonomous-company",
-      "label": "autonomous company",
-      "type": "concept",
-      "total": 1,
-      "eps": [
-        {
-          "ep_id": 79,
-          "count": 1,
-          "first_anchor": "autonomous-company-1"
         }
       ]
     },
@@ -8350,6 +8128,19 @@
       ]
     },
     {
+      "id": "convex-hull",
+      "label": "convex hull",
+      "type": "concept",
+      "total": 1,
+      "eps": [
+        {
+          "ep_id": 89,
+          "count": 1,
+          "first_anchor": "convex-hull-1"
+        }
+      ]
+    },
+    {
       "id": "cron",
       "label": "cron",
       "type": "concept",
@@ -8402,6 +8193,19 @@
       ]
     },
     {
+      "id": "distillation",
+      "label": "distillation",
+      "type": "concept",
+      "total": 1,
+      "eps": [
+        {
+          "ep_id": 45,
+          "count": 1,
+          "first_anchor": "distillation-1"
+        }
+      ]
+    },
+    {
       "id": "entropy",
       "label": "entropy",
       "type": "concept",
@@ -8428,19 +8232,6 @@
       ]
     },
     {
-      "id": "graph-rag",
-      "label": "graph RAG",
-      "type": "concept",
-      "total": 1,
-      "eps": [
-        {
-          "ep_id": 85,
-          "count": 1,
-          "first_anchor": "graph-rag-1"
-        }
-      ]
-    },
-    {
       "id": "heterogeneous-integration",
       "label": "heterogeneous integration",
       "type": "concept",
@@ -8454,28 +8245,15 @@
       ]
     },
     {
-      "id": "high-entropy-token",
-      "label": "high-entropy token",
+      "id": "induction-circuit",
+      "label": "induction circuit",
       "type": "concept",
       "total": 1,
       "eps": [
         {
-          "ep_id": 76,
+          "ep_id": 83,
           "count": 1,
-          "first_anchor": "high-entropy-token-1"
-        }
-      ]
-    },
-    {
-      "id": "imovie",
-      "label": "iMovie",
-      "type": "concept",
-      "total": 1,
-      "eps": [
-        {
-          "ep_id": 76,
-          "count": 1,
-          "first_anchor": "imovie-1"
+          "first_anchor": "induction-circuit-1"
         }
       ]
     },
@@ -8558,15 +8336,15 @@
       ]
     },
     {
-      "id": "multi-head-attention",
-      "label": "multi-head attention",
+      "id": "multi-teacher",
+      "label": "multi-teacher on-policy distillation",
       "type": "concept",
       "total": 1,
       "eps": [
         {
-          "ep_id": 83,
+          "ep_id": 107,
           "count": 1,
-          "first_anchor": "multi-head-attention-1"
+          "first_anchor": "multi-teacher-1"
         }
       ]
     },
@@ -8584,15 +8362,15 @@
       ]
     },
     {
-      "id": "neocloud",
-      "label": "neocloud",
-      "type": "concept",
+      "id": "o1",
+      "label": "o1",
+      "type": "model",
       "total": 1,
       "eps": [
         {
-          "ep_id": 118,
+          "ep_id": 81,
           "count": 1,
-          "first_anchor": "neocloud-1"
+          "first_anchor": "o1-1"
         }
       ]
     },
@@ -8610,15 +8388,28 @@
       ]
     },
     {
-      "id": "programmazione",
-      "label": "programmazione",
+      "id": "proxy-metric",
+      "label": "proxy 지표",
       "type": "concept",
       "total": 1,
       "eps": [
         {
-          "ep_id": 76,
+          "ep_id": 111,
           "count": 1,
-          "first_anchor": "programmazione-1"
+          "first_anchor": "proxy-metric-1"
+        }
+      ]
+    },
+    {
+      "id": "real-to-sim",
+      "label": "real-to-sim",
+      "type": "concept",
+      "total": 1,
+      "eps": [
+        {
+          "ep_id": 123,
+          "count": 1,
+          "first_anchor": "real-to-sim-1"
         }
       ]
     },
@@ -8675,19 +8466,6 @@
       ]
     },
     {
-      "id": "shared-task-list",
-      "label": "shared task list",
-      "type": "concept",
-      "total": 1,
-      "eps": [
-        {
-          "ep_id": 85,
-          "count": 1,
-          "first_anchor": "shared-task-list-1"
-        }
-      ]
-    },
-    {
       "id": "sim-to-real-gap",
       "label": "sim-to-real gap",
       "type": "concept",
@@ -8701,15 +8479,15 @@
       ]
     },
     {
-      "id": "skill-creator",
-      "label": "skill-creator",
+      "id": "soul-document",
+      "label": "soul document",
       "type": "concept",
       "total": 1,
       "eps": [
         {
-          "ep_id": 82,
+          "ep_id": 86,
           "count": 1,
-          "first_anchor": "skill-creator-1"
+          "first_anchor": "soul-document-1"
         }
       ]
     },
@@ -8740,19 +8518,6 @@
       ]
     },
     {
-      "id": "speech-jammer",
-      "label": "speech jammer",
-      "type": "concept",
-      "total": 1,
-      "eps": [
-        {
-          "ep_id": 83,
-          "count": 1,
-          "first_anchor": "speech-jammer-1"
-        }
-      ]
-    },
-    {
       "id": "sudoremove",
       "label": "sudoremove",
       "type": "concept",
@@ -8762,19 +8527,6 @@
           "ep_id": 84,
           "count": 1,
           "first_anchor": "sudoremove-1"
-        }
-      ]
-    },
-    {
-      "id": "synthetic-data",
-      "label": "synthetic data",
-      "type": "concept",
-      "total": 1,
-      "eps": [
-        {
-          "ep_id": 79,
-          "count": 1,
-          "first_anchor": "synthetic-data-1"
         }
       ]
     },
@@ -8805,19 +8557,6 @@
       ]
     },
     {
-      "id": "vibe-coding",
-      "label": "vibe coding",
-      "type": "concept",
-      "total": 1,
-      "eps": [
-        {
-          "ep_id": 76,
-          "count": 1,
-          "first_anchor": "vibe-coding-1"
-        }
-      ]
-    },
-    {
       "id": "vibe-physics",
       "label": "vibe physics",
       "type": "concept",
@@ -8844,19 +8583,6 @@
       ]
     },
     {
-      "id": "weight-space-programming",
-      "label": "weight-space programming",
-      "type": "concept",
-      "total": 1,
-      "eps": [
-        {
-          "ep_id": 122,
-          "count": 1,
-          "first_anchor": "weight-space-programming-1"
-        }
-      ]
-    },
-    {
       "id": "wet-lab",
       "label": "wet lab",
       "type": "concept",
@@ -8866,19 +8592,6 @@
           "ep_id": 80,
           "count": 1,
           "first_anchor": "wet-lab-1"
-        }
-      ]
-    },
-    {
-      "id": "world-model",
-      "label": "world model",
-      "type": "concept",
-      "total": 1,
-      "eps": [
-        {
-          "ep_id": 80,
-          "count": 1,
-          "first_anchor": "world-model-1"
         }
       ]
     },
@@ -8896,6 +8609,32 @@
       ]
     },
     {
+      "id": "godels-staircase",
+      "label": "괴델의 계단",
+      "type": "concept",
+      "total": 1,
+      "eps": [
+        {
+          "ep_id": 79,
+          "count": 1,
+          "first_anchor": "godels-staircase-1"
+        }
+      ]
+    },
+    {
+      "id": "godels-incompleteness",
+      "label": "괴델의 불완전성 정리",
+      "type": "concept",
+      "total": 1,
+      "eps": [
+        {
+          "ep_id": 79,
+          "count": 1,
+          "first_anchor": "godels-incompleteness-1"
+        }
+      ]
+    },
+    {
       "id": "kwon-woosuk",
       "label": "권우석",
       "type": "person",
@@ -8905,6 +8644,19 @@
           "ep_id": 104,
           "count": 1,
           "first_anchor": "kwon-woosuk-1"
+        }
+      ]
+    },
+    {
+      "id": "play-seed",
+      "label": "놀이 씨앗",
+      "type": "concept",
+      "total": 1,
+      "eps": [
+        {
+          "ep_id": 76,
+          "count": 1,
+          "first_anchor": "play-seed-1"
         }
       ]
     },
@@ -8935,6 +8687,19 @@
       ]
     },
     {
+      "id": "domain-tacit-knowledge",
+      "label": "도메인 암묵지",
+      "type": "concept",
+      "total": 1,
+      "eps": [
+        {
+          "ep_id": 89,
+          "count": 1,
+          "first_anchor": "domain-tacit-knowledge-1"
+        }
+      ]
+    },
+    {
       "id": "domain-priming",
       "label": "도메인 프라이밍",
       "type": "concept",
@@ -8948,19 +8713,6 @@
       ]
     },
     {
-      "id": "jagged-intelligence",
-      "label": "들쭉날쭉한 지능",
-      "type": "concept",
-      "total": 1,
-      "eps": [
-        {
-          "ep_id": 103,
-          "count": 1,
-          "first_anchor": "jagged-intelligence-1"
-        }
-      ]
-    },
-    {
       "id": "design-debt",
       "label": "디자인 부채",
       "type": "concept",
@@ -8970,6 +8722,19 @@
           "ep_id": 101,
           "count": 1,
           "first_anchor": "design-debt-1"
+        }
+      ]
+    },
+    {
+      "id": "long-tail",
+      "label": "롱테일 구조",
+      "type": "concept",
+      "total": 1,
+      "eps": [
+        {
+          "ep_id": 121,
+          "count": 1,
+          "first_anchor": "long-tail-1"
         }
       ]
     },
@@ -9052,6 +8817,19 @@
       ]
     },
     {
+      "id": "molecular-cloning",
+      "label": "분자 클로닝",
+      "type": "concept",
+      "total": 1,
+      "eps": [
+        {
+          "ep_id": 80,
+          "count": 1,
+          "first_anchor": "molecular-cloning-1"
+        }
+      ]
+    },
+    {
       "id": "brownout",
       "label": "브라운아웃",
       "type": "concept",
@@ -9078,19 +8856,6 @@
       ]
     },
     {
-      "id": "sam-altman",
-      "label": "샘 올트먼",
-      "type": "person",
-      "total": 1,
-      "eps": [
-        {
-          "ep_id": 106,
-          "count": 1,
-          "first_anchor": "sam-altman-1"
-        }
-      ]
-    },
-    {
       "id": "generative-misreading",
       "label": "생성형 오독",
       "type": "concept",
@@ -9104,15 +8869,28 @@
       ]
     },
     {
-      "id": "linear-algebra",
-      "label": "선형대수",
+      "id": "xiaomi",
+      "label": "샤오미",
       "type": "concept",
       "total": 1,
       "eps": [
         {
-          "ep_id": 83,
+          "ep_id": 80,
           "count": 1,
-          "first_anchor": "linear-algebra-1"
+          "first_anchor": "xiaomi-1"
+        }
+      ]
+    },
+    {
+      "id": "skill-creator",
+      "label": "스킬 크리에이터",
+      "type": "concept",
+      "total": 1,
+      "eps": [
+        {
+          "ep_id": 82,
+          "count": 1,
+          "first_anchor": "skill-creator-1"
         }
       ]
     },
@@ -9130,32 +8908,6 @@
       ]
     },
     {
-      "id": "ariadne-thread",
-      "label": "아리아드네의 실",
-      "type": "concept",
-      "total": 1,
-      "eps": [
-        {
-          "ep_id": 76,
-          "count": 1,
-          "first_anchor": "ariadne-thread-1"
-        }
-      ]
-    },
-    {
-      "id": "atelierista",
-      "label": "아틀리에리스타",
-      "type": "concept",
-      "total": 1,
-      "eps": [
-        {
-          "ep_id": 76,
-          "count": 1,
-          "first_anchor": "atelierista-1"
-        }
-      ]
-    },
-    {
       "id": "unbundling-oracle",
       "label": "언번들링 Oracle",
       "type": "concept",
@@ -9165,6 +8917,19 @@
           "ep_id": 106,
           "count": 1,
           "first_anchor": "unbundling-oracle-1"
+        }
+      ]
+    },
+    {
+      "id": "agent-swarm",
+      "label": "에이전트 swarm",
+      "type": "concept",
+      "total": 1,
+      "eps": [
+        {
+          "ep_id": 85,
+          "count": 1,
+          "first_anchor": "agent-swarm-1"
         }
       ]
     },
@@ -9195,15 +8960,15 @@
       ]
     },
     {
-      "id": "open-model",
-      "label": "오픈 모델",
-      "type": "concept",
+      "id": "william-gibson",
+      "label": "윌리엄 깁슨",
+      "type": "person",
       "total": 1,
       "eps": [
         {
-          "ep_id": 115,
+          "ep_id": 76,
           "count": 1,
-          "first_anchor": "open-model-1"
+          "first_anchor": "william-gibson-1"
         }
       ]
     },
@@ -9247,19 +9012,6 @@
       ]
     },
     {
-      "id": "sovereign-ai",
-      "label": "주권 AI",
-      "type": "concept",
-      "total": 1,
-      "eps": [
-        {
-          "ep_id": 100,
-          "count": 1,
-          "first_anchor": "sovereign-ai-1"
-        }
-      ]
-    },
-    {
       "id": "map-territory",
       "label": "지도는 영토가 아니다",
       "type": "concept",
@@ -9269,6 +9021,19 @@
           "ep_id": 103,
           "count": 1,
           "first_anchor": "map-territory-1"
+        }
+      ]
+    },
+    {
+      "id": "knowledge-work-git",
+      "label": "지식 노동의 Git",
+      "type": "concept",
+      "total": 1,
+      "eps": [
+        {
+          "ep_id": 110,
+          "count": 1,
+          "first_anchor": "knowledge-work-git-1"
         }
       ]
     },
@@ -9325,6 +9090,19 @@
       ]
     },
     {
+      "id": "pareidolia",
+      "label": "파레이돌리아",
+      "type": "concept",
+      "total": 1,
+      "eps": [
+        {
+          "ep_id": 82,
+          "count": 1,
+          "first_anchor": "pareidolia-1"
+        }
+      ]
+    },
+    {
       "id": "pedagogista",
       "label": "페다고지스타",
       "type": "concept",
@@ -9334,19 +9112,6 @@
           "ep_id": 76,
           "count": 1,
           "first_anchor": "pedagogista-1"
-        }
-      ]
-    },
-    {
-      "id": "proxy-metric",
-      "label": "프록시 지표",
-      "type": "concept",
-      "total": 1,
-      "eps": [
-        {
-          "ep_id": 111,
-          "count": 1,
-          "first_anchor": "proxy-metric-1"
         }
       ]
     },
@@ -9390,15 +9155,15 @@
       ]
     },
     {
-      "id": "scarcity",
-      "label": "희소성",
+      "id": "environment-scaling",
+      "label": "환경 스케일링",
       "type": "concept",
       "total": 1,
       "eps": [
         {
-          "ep_id": 118,
+          "ep_id": 88,
           "count": 1,
-          "first_anchor": "scarcity-1"
+          "first_anchor": "environment-scaling-1"
         }
       ]
     }

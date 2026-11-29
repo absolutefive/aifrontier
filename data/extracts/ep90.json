@@ -1,75 +1,67 @@
 {
   "schema_version": "1.0",
   "ep_id": 90,
-  "slug": "ten-years-after-alphago",
-  "title": "알파고 이후, 10년 (feat. HyperAccel 이진원 CTO)",
+  "title": "EP 90: 알파고 이후, 10년 (feat. HyperAccel 이진원 CTO)",
   "published_date": "2026-03-15",
   "hosts": [
     "노정석",
-    "최승준",
-    "이진원"
+    "최승준"
   ],
   "category": "AI 역사",
   "source_url": "https://aifrontier.kr/ko/episodes/ep90",
   "raw_path": "06_Artifacts/aifrontier-wiki/raw/ep90/page.html",
-  "one_line": "AlphaGo 이후 10년은 검증 가능한 반복, 커뮤니티, 스케일, Transformer, 인프라가 겹치며 AI가 연구 이벤트에서 일과 산업의 운영 원리로 이동한 역사다.",
+  "one_line": "AlphaGo 이후 10년 동안 AI는 검증 가능한 신호와 스케일 확대를 축으로 추론 모델까지 가속해 왔고, 한국 커뮤니티와 AI 반도체도 그 흐름에 함께 성장했다.",
   "key_points": [
-    "HyperAccel은 HBM 대신 LPDDR을 쓰는 추론 전용 AI 반도체로 서비스 가격을 낮추려는 인프라 관점의 문제의식을 제시한다.",
-    "AlphaGo의 37수와 Noam Brown의 비교는 인간 데이터 모방, 추론 시 compute 투입, 강화학습이라는 구조가 오늘날 reasoning model과 이어져 있음을 보여 준다.",
-    "Autoresearch와 Ralphthon은 검증 가능한 지표와 하네스를 정교하게 만들면 연구와 코딩 작업도 반복 최적화 문제로 바뀐다는 흐름을 보여 준다.",
-    "ImageNet, YouTube 고양이, CS231n, DeepDream, TensorFlow Korea와 PR 12는 한국 딥러닝 커뮤니티가 AlphaGo 충격을 학습 에너지로 바꾼 장면들이다.",
-    "Transformer, BERT, GPT, Vision Transformer의 역사는 inductive bias를 줄이고 데이터·parallelism·확장성에 기대는 Bitter Lesson의 반복으로 해석된다.",
-    "10년 회고의 결론은 소프트웨어의 시대가 끝난 것이 아니라, 소프트웨어를 만들던 사람의 방식이 끝나고 새 가치 생산 방식이 열린다는 것이다."
+    "HyperAccel은 HBM 대신 LPDDR을 사용해 추론 전용 AI 반도체 서버 가격을 10분의 1로, 서비스 구독료를 5천 원 이하로 낮추는 것을 목표로 한다.",
+    "PR 12 논문 읽기 모임은 2017년 김성훈 대표 등이 텐서플로 코리아에서 시작해 현재까지 이어지며, AlphaGo 이후 한국 딥러닝 커뮤니티 성장의 상징이 되었다.",
+    "Noam Brown은 오늘날 추론 모델의 핵심 방식이 AlphaGo와 유사하다고 보았다. 인간 데이터 모방, 추론 시점 연산 증가, 강화학습이 그것이다.",
+    "Andrej Karpathy의 Autoresearch는 검증 가능한 평가 지표만 있으면 Ralph loop를 무한 반복해 연구를 자동화하며, Ralphthon에서 하네스 설계자가 상위권을 차지했다.",
+    "Transformer는 2017년 attention만으로 시퀀스를 처리하겠다고 선언했고, BERT는 self-supervised learning으로 데이터 스케일을 열었으며 GPT는 디코더 확장성으로 LLM 표준이 되었다.",
+    "Vision Transformer는 구글의 비공개 데이터 JFT 덕분에 성능을 입증했고, 데이터 스케일 없이는 CNN을 넘기 어렵다는 Bitter Lesson을 비전에서 재확인했다."
   ],
   "flow": [
     {
-      "stage": "인프라",
-      "summary": "HyperAccel 이진원 CTO가 추론 전용 AI 반도체와 서비스 가격 문제를 소개한다."
+      "stage": "인트로 및 HyperAccel 소개",
+      "summary": "이진원 CTO가 추론 전용 AI 반도체 비전과 LPDDR 기반 비용 절감 목표를 소개한다."
     },
     {
-      "stage": "AlphaGo",
-      "summary": "AlphaGo 10주년, Noam Brown의 reasoning model 비교, 37수와 Platform 37의 상징성을 다룬다."
+      "stage": "PR 12와 AlphaGo 10주년 상징",
+      "summary": "PR 12 논문 모임의 기원, Noam Brown의 AlphaGo-추론 모델 유사성, Platform 37 신사옥 이야기를 다룬다."
     },
     {
-      "stage": "루프",
-      "summary": "Autoresearch와 Ralphthon을 통해 검증 가능한 신호, 계획, 평가 하네스의 중요성을 본다."
+      "stage": "2016년 대국과 초기 분위기",
+      "summary": "AlphaGo 대국 현장 회고와 해설자들의 충격, 한국 커뮤니티 붐을 돌아본다."
     },
     {
-      "stage": "초기 딥러닝",
-      "summary": "ImageNet, NPU 개발, YouTube 고양이 실험, Karpathy 문서와 CS231n을 회고한다."
+      "stage": "Autoresearch와 Ralph loop",
+      "summary": "검증 가능한 신호와 Ralph loop, Ralphthon에서 하네스 설계의 중요성을 논의한다."
     },
     {
-      "stage": "커뮤니티",
-      "summary": "PR 12, TensorFlow Korea, 프레임워크 변화, David Ha와 GAN의 유행을 짚는다."
+      "stage": "초기 딥러닝부터 GAN까지",
+      "summary": "ImageNet, 초기 프레임워크, David Ha, GAN 유행까지 딥러닝 초창기를 회고한다."
     },
     {
-      "stage": "Transformer",
-      "summary": "Attention, Bitter Lesson, BERT와 GPT의 차이, LLM으로 이어진 확장성을 설명한다."
+      "stage": "Transformer와 파운데이션 모델",
+      "summary": "Transformer, BERT/GPT 경쟁, Vision Transformer의 데이터 스케일, HyperCLOVA를 다룬다."
     },
     {
-      "stage": "파운데이션 모델",
-      "summary": "Stability AI, HyperCLOVA, Vision Transformer와 데이터 스케일의 벽을 살핀다."
-    },
-    {
-      "stage": "미래",
-      "summary": "Man-Computer Symbiosis, 가속하는 변화, 37수가 다른 도메인에서 반복될 가능성으로 마무리한다."
+      "stage": "가속하는 변화와 미래",
+      "summary": "Man-Computer Symbiosis 재방문, 검증 난이도, Platform 37의 의미, OpenClaw 행사로 마무리한다."
     }
   ],
   "body_paragraphs": [
-    "이번 회차는 AlphaGo 충격 이후 10년을 돌아보는 회고다. 게스트로 나온 HyperAccel 이진원 CTO는 2014년 무렵부터 딥러닝을 공부하고, 삼성전자에서 NPU 개발을 하며, PR 12 논문 읽기 모임과 TensorFlow Korea 커뮤니티에 참여했던 초기 딥러닝 세대의 시선을 제공한다. HyperAccel의 현재 문제의식은 추론 인프라와 서비스 가격이다. AI 서비스는 HBM과 고가 공정 때문에 아직 비싸고, 이진원은 LPDDR 기반 추론 전용 AI 반도체로 서버 가격을 10분의 1로 낮추고 월 3만 원 수준의 서비스를 5천 원 이하로 줄이는 목표를 소개한다.",
-    "AlphaGo 10주년을 맞아 Noam Brown은 오늘날 reasoning model과 AlphaGo의 유사성을 짚는다. 방대한 인간 데이터를 모방하고, 추론 시점에 더 많은 compute를 쓰며, 강화학습으로 단순 모방을 넘어서는 구조가 닮았다는 것이다. 당시의 Monte Carlo Tree Search가 오늘의 Chain of Thought와 직접 같지는 않지만, 더 나은 답을 위해 추론 시간을 쓰는 감각은 이어진다.",
-    "37수는 이 회차의 상징이다. Google DeepMind가 신사옥에 Platform 37이라는 이름을 붙이는 장면은, AlphaGo의 두 번째 대국 37수가 단순한 바둑 한 수를 넘어 AI가 인간의 직관 바깥에서 새 가능성을 제시한 순간으로 기억된다는 뜻이다. 노정석은 2016년 대국 현장에서 1국 이후 모두가 충격에 빠졌던 분위기를 회고하고, 한국 커뮤니티가 그 충격을 일찍 맞은 덕을 봤다고 본다.",
-    "Autoresearch는 AlphaGo의 자기 증강 논의를 현재형으로 가져온다. Andrej Karpathy의 실험은 train.py, prepare.py, program.md처럼 간단한 파일과 validation 점수만으로 성능을 낮추는 방향의 연구 루프를 돌린다. 핵심은 평가 가능한 metric이 있을 때 never stop에 가까운 반복이 실제 성과를 낸다는 점이며, 이는 RLVR과 Ralph loop의 응용 레이어 버전처럼 읽힌다.",
-    "Ralphthon 사례도 같은 결론을 준다. OpenAI와 함께 열린 행사에서 12시간 동안 계획을 세운 뒤 손을 댈 수 없고 RL 루프만 돌아가는 조건에서, 좋은 성적을 낸 사람들은 계획과 평가 하네스를 정교하게 설계한 사람들이었다. 결국 무한 반복 자체보다, 출발 컨텍스트와 evaluation metric을 어떻게 깔끔하게 설계하느냐가 중요하다.",
-    "10년 회고의 초반부는 ImageNet과 NPU 개발로 돌아간다. 이진원은 2014년 Google이 ImageNet에서 1등을 한 일을 보고 딥러닝에 본격적으로 관심을 가졌고, 삼성전자에서 동영상 코덱처럼 스펙이 고정된 반도체와 달리 알고리즘이 계속 바뀌는 NPU를 만들며 논문을 읽기 시작했다. 딥러닝은 뉴럴넷의 리브랜딩이면서, inductive bias를 줄이고 스케일을 키우는 Bitter Lesson의 방향이었다.",
-    "YouTube 고양이 실험은 창발의 상징으로 등장한다. 대규모 클러스터가 유튜브 영상을 비지도 방식으로 학습하다가 특정 레이어에서 고양이 얼굴을 인식하는 필터를 만든 사건은, 지능이 명시적 규칙 없이 학습에서 emerge할 수 있다는 감각을 줬다. 당시에는 Watson, HMM, Caffe, Theano 같은 흐름이 공존했고, 아직 무엇이 본류가 될지 모두에게 분명하지 않았다.",
-    "Karpathy의 Hacker's Guide to Neural Networks, CS231n, DeepDream, Chris Olah의 시각화 글들은 초기 딥러닝 커뮤니티의 학습 경로였다. ImageNet, VGG, GoogLeNet, ResNet, style transfer, neural style 같은 비전 중심의 유행은 사람들이 직접 돌려 보고 이해할 수 있는 구체적 장난감이자 연구였다. PR 12와 TensorFlow Korea도 AlphaGo 충격 이후 한국에서 이런 학습 에너지가 모인 장이었다.",
-    "프레임워크와 생성 모델의 흐름도 빠르게 바뀌었다. Torch, Theano, Caffe, Keras, TensorFlow, PyTorch가 차례로 등장했고, TensorFlow Korea는 한때 전 세계적으로도 큰 사용자 그룹이었다. David Ha의 creative coding과 GAN의 유행은 생성 AI의 초기 형태를 보여 줬다. DCGAN, image-to-image translation, StyleGAN은 지금 보면 서툴어도, 당시에는 처음으로 AI가 이미지를 만들어내는 감각을 준 사건이었다.",
-    "Transformer는 이 긴 흐름의 전환점이다. Attention은 이미지 캡션과 CNN feature map 선택 같은 곳에서도 이미 싹이 있었지만, Attention Is All You Need는 RNN 없이 parallelism을 극대화하는 구조로 등장했다. 이진원은 CNN과 convolution이 local bias를 가진 구조라면, 스케일이 커질수록 더 general한 Transformer가 이기는 것이 Bitter Lesson과 맞닿아 있다고 설명한다.",
-    "BERT와 GPT의 갈림길은 LLM으로 가는 확장성을 보여 준다. BERT는 self-supervised learning으로 라벨 없는 데이터를 폭발적으로 쓸 수 있게 만들었지만, encoder 구조라 생성 시 전체 입력을 다시 봐야 한다. GPT는 앞 단어만 보고 다음 단어를 예측하는 decoder라 초기에는 불리해 보였지만, key-value cache를 활용해 새 토큰만 계산하면 되는 확장성 때문에 결국 현재 LLM의 주류가 됐다.",
-    "Stability AI, HyperCLOVA, Vision Transformer는 국가·커뮤니티·스케일의 문제를 다시 보여 준다. Stable Diffusion은 LAION과 Eleuther 같은 커뮤니티 위에서 이미지를 대중화했고, 한국에서는 HyperCLOVA와 LG AI연구원, KT, 카카오 계열 시도들이 파운데이션 모델을 전략 자산으로 보게 만들었다. Vision Transformer는 2020년에야 성공했는데, 핵심은 구조보다 ImageNet 1,400만 장을 넘어서는 JFT급 데이터와 스케일이었다.",
-    "마지막 회고는 Man-Computer Symbiosis로 돌아간다. 1960년의 예측은 시점은 틀렸지만, 초지능이 오기 전 인간과 컴퓨터가 함께 겪는 창조적이고 흥미진진한 시대라는 방향은 맞았다고 최승준은 본다. 노정석은 2024년 GPT-4 이후의 압축된 속도 때문에 10년 전 사건들이 너무 오래전처럼 느껴진다고 말한다.",
-    "결론은 가치 생산의 관점 변화다. Claude Code가 있으면 망해도 다시 일어날 수 있다는 농담처럼, 소프트웨어가 끝나는 것이 아니라 소프트웨어의 시대가 진짜 열리고 있다. 다만 소프트웨어를 만들던 사람의 시대, 즉 사람이 직접 코드를 생산하던 방식은 끝나고 있다. Platform 37의 의미도 바둑에 머물지 않고, 생물학과 다른 도메인에서 37수 같은 순간들이 반복되는 방향으로 확장된다."
+    "2026년 3월 14일, AI Frontier는 AlphaGo 10주년을 맞아 HyperAccel CTO 이진원과 함께 지난 10년을 돌아봤다. 이진원은 현재 HyperAccel에서 추론 전용 AI 반도체를 개발하고 있는데, AI 서비스 가격이 비싼 주범으로 HBM 같은 고가 메모리와 공정을 지목하고, HBM 대신 LPDDR(저전력 메모리)을 사용해 서버 공급 가격을 10분의 1로 낮추고 월 3만 원대 서비스를 5천 원 이하로 줄이겠다는 목표를 밝혔다. 이는 AlphaGo 이후 폭발한 AI 수요를 비용 측면에서 대중화하려는 시도로, 에피소드 전체를 관통하는 '비용과 확장성'이라는 화두를 초반에 제시한다.",
+    "AlphaGo는 이제 단순한 바둑 AI가 아니라 상징이 되었다. 최승준은 DeepMind가 AlphaGo의 37수를 기념해 Platform 37이라는 이름의 신사옥을 짓고 여름부터 입주한다는 소식을 전했고, Noam Brown은 오늘날 추론 모델의 핵심 방식이 AlphaGo와 유사하다고 지적했다. 즉 인간 데이터 모방, 추론 시점 연산 증가(당시 MCTS, 오늘날 Chain of Thought), 강화학습을 통한 모방 너머의 학습이라는 삼박자가 그대로 이어진다는 것이다. Demis Hassabis는 AlphaZero식 자기 증강 시스템으로 갈 때는 스위치를 넣을지 신중해야 한다고 댓글을 달아, 인간 데이터 없는 자기 증강의 위험과 가능성을 동시에 환기했다.",
+    "2016년 대국 당시 한국 커뮤니티는 큰 충격과 함께 빠르게 조직화됐다. 이진원은 2014년부터 혼자 공부하던 어려움을 언급하며, AlphaGo 이후 한국에 붐이 일면서 PR 12 논문 읽기 모임이 시작됐다고 설명했다. 2017년 김성훈 대표 등과 텐서플로 코리아에서 뜻을 모아 주 2회 Zoom으로 논문을 리뷰하고 유튜브에 녹화를 올린 것이 PR 12의 시작이다. 텐서플로 코리아는 전 세계에서 가장 큰 TensorFlow 커뮤니티 중 하나가 되었고, 구글 캠퍼스 서울 행사와 제주도 워크숍까지 이어지며 한국 딥러닝 저변을 넓혔다.",
+    "초기 딥러닝의 중심에는 ImageNet이 있었다. 이진원은 2014년 구글이 ImageNet에서 1등한 것을 보고 딥러닝 공부를 시작했고, 삼성전자에서 NPU를 개발하며 알고리즘 이해 없이는 좋은 반도체를 만들 수 없다는 깨달음을 얻었다. 당시 벤치마크는 top-5 accuracy였고 VGG, GoogLeNet, ResNet이 연이어 등장했으며, Andrej Karpathy는 Fei-Fei Li의 박사과정 학생으로 ConvNetJS를 만들고 'Hacker's Guide to Neural Networks'로 backprop을 JavaScript로 풀어내며 입문 장벽을 낮췄다. CS231n, neural style transfer, DeepDream 같은 작업들이 비전 중심의 연구 붐을 이끌었고, Chris Olah의 해석 가능성 작업으로 이어졌다.",
+    "생성 모델의 초기 물결은 GAN이었다. Ian Goodfellow가 술집에서 맥주가 맛없어서 아이디어를 떠올렸다는 일화가 있을 만큼, generator와 discriminator의 경합 구조는 한동안 논문을 쏟아내게 했다. 최승준과 노정석은 image-to-image translation, text-to-image, DCGAN, StyleGAN 등을 직접 실험하거나 탐독했다고 회고했다. 당시에는 신기하지만 실용성이 부족하다는 평이 많았으나, 이는 이후 diffusion과 Stable Diffusion으로 이어지는 생성 AI의 출발점이었다.",
+    "딥러닝 프레임워크는 Theano(2007), Caffe(2013), Keras, TensorFlow, PyTorch 순으로 변천했다. 이진원은 Theano가 사실상 TensorFlow의 전신이라고 평가했고, 2016년 구글 캠퍼스에 Jeff Dean이 왔을 때 챗봇에 큰 관심을 보이지 않던 일화를 소개했다. Caffe는 학교 출신 프레임워크였기에 구글이 TensorFlow로 진입하자 관심이 급증했고, 노정석은 session, feed_dict 같은 초기 API를 기억했다. 이후 PyTorch가 편의성으로 주류가 되었고, 2020년대에는 직접 PyTorch를 실행하는 일 자체가 드물어졌다는 점에서 도구의 수명과 추상화 수준이 얼마나 빨리 변했는지가 드러난다.",
+    "Transformer는 2017년 'Attention Is All You Need'에서 RNN 없이 attention만으로 시퀀스를 처리하겠다고 선언했다. 이진원은 당시 Facebook의 convolutional sequence-to-sequence와 경쟁 구도를 설명하며, convolution은 지역성이라는 inductive bias가 있지만 Transformer는 더 일반적인 구조라 스케일이 커질수록 유리하다고 Bitter Lesson 관점에서 해석했다. 이후 BERT가 encoder만으로 빈칸 채우기 self-supervised learning을 가능하게 하며 대규모 데이터 활용의 물꼬를 텄고, GPT는 decoder 구조의 확장성 덕분에 결국 LLM의 표준이 되었다. BERT는 양방향 attention으로 성능이 좋지만 시퀀스 전체를 다시 연산해야 하는 반면, GPT는 앞 단어만 보는 대신 KV 캐시처럼 이전 토큰 연산을 재사용할 수 있어 확장성에서 비교가 안 된다는 점이 중요했다.",
+    "컴퓨터 비전에도 Transformer를 적용하려는 시도는 오래 실패했다가 2020년 10월 Vision Transformer가 나오며 성공했다. 이진원은 Vision Transformer가 이미지를 패치로 잘라 벡터로 넣는 단순한 방법이지만, 성능을 내려면 구글의 비공개 데이터 JFT 같은 대규모 데이터가 필요했고, open review에서 그 데이터 이름이 공개되자 모두가 구글 논문임을 알아챘다고 회고했다. 이는 ImageNet 1,400만 장을 뛰어넘는 데이터 스케일이 없으면 CNN보다 나을 수 없다는 점에서, Bitter Lesson이 비전에서도 다시 확인된 사례다. 이쯤에서 Stability AI의 Stable Diffusion이 latent diffusion 기반으로 이미지 생성의 돌파구를 열었고, 한국의 도엽 님도 그 흐름에 기여했다.",
+    "한국에서는 GPT-3를 보고 네이버가 A100을 대량 구매하며 2021년 HyperCLOVA를 발표했다. 이진원은 한국인 캐릭터로는 독도를 한국 땅, 일본인 캐릭터로는 일본 땅이라고 답하는 모습에 당시 사람들이 놀랐다고 전했다. 카카오 계열과 LG AI연구원, KT 등도 파운데이션 모델 경쟁에 뛰어들었고, Stability AI 산하의 Eleuther, LAION 같은 오픈소스 커뮤니티와 한국의 케빈 고가 만든 Polyglot 같은 프로젝트도 주목받았다. 파운데이션 모델을 전략 자산으로 보는 국가적 불안감이 한국의 독자 모델 개발을 부추긴 셈이다.",
+    "2026년 초 Andrej Karpathy가 제안한 Autoresearch는 검증 가능한 평가 지표만 있으면 연구를 무한 반복 자동화할 수 있다는 아이디어로 화제가 되었다. 노정석은 Ralph loop와 본질적으로 같지만 응용 계층에서 목표와 평가 하네스를 정교하게 설계하는 것이 핵심이라고 분석했다. 실제로 OpenAI와 함께 열린 Ralphthon에서 1위와 2위를 차지한 참가자들은 각각 Ouroboros와 Oh-My-Codex 같은 하네스 설계자였고, 계획한 뒤 12시간 동안 손을 대지 않고 RL 루프만 돌리는 방식이었다. 최승준은 자신이 직접 ground truth를 모델링해 정확한 피드백을 주자 알고리즘이 나온 경험을 공유하며, 정확한 피드백과 데이터 제공의 중요성을 강조했다.",
+    "1960년 J.C.R. Licklider의 Man-Computer Symbiosis를 다시 읽으며, 인간-컴퓨터 공생이 예측한 창조적 시대가 실제로 도래했다는 데 공감했다. 노정석은 10년을 돌아보면 적응이 안 될 정도로 변화가 가속하고 있으며, 3년 후에는 Elon Musk의 Optimus가 일하고 사람들은 연금을 받을 것이라는 농담이 나올 만큼 기대와 회의가 공존한다고 말했다. 이진원은 반도체처럼 검증 과정이 길고 어려운 영역은 아직 AI가 깊이 들어오지 못했지만, 자신은 직원들에게 '3년 후에는 이 일을 안 할 것'이라고 입버릇처럼 말한다고 밝혔다. 결국 검증의 난이도가 AI 자동화의 속도를 가르는 핵심 변수라는 점이 대화의 결론이었다.",
+    "미래 전망에서는 OpenClaw 같은 어시스턴트 생태계가 중요해질 것으로 보았다. 노정석은 모두가 '회장님의 삶'을 살게 되는 세상에서 최종 어시스턴트로 선택되는 존재가 주도권을 쥔다며 OpenClaw의 행사를 주목했다. 이진원은 이날 행사에 바로 참석할 예정이었다. 또한 '저는 망해도 두렵지 않아요, Claude Code가 있으니까요'라는 익명의 참가자 발언이 소개되며, 소프트웨어를 만드는 사람의 시대가 끝나고 소프트웨어의 시대가 활짝 열린다는 인식이 공유되었다. AlphaGo의 37수 같은 비약이 이제 바둑판 너머 여러 도메인에서 일어나는 것을 지향하는 것이 Platform 37의 의미라는 해석으로 에피소드는 마무리됐다."
   ],
   "entities": [
     {
@@ -77,7 +69,18 @@
       "label": "AlphaGo",
       "type": "model",
       "aliases": [
-        "AlphaGo"
+        "AlphaGo",
+        "알파고"
+      ]
+    },
+    {
+      "id": "jinwon-lee",
+      "label": "이진원",
+      "type": "person",
+      "aliases": [
+        "이진원",
+        "이진원 CTO",
+        "진원님"
       ]
     },
     {
@@ -89,70 +92,22 @@
       ]
     },
     {
-      "id": "lee-jinwon",
-      "label": "이진원",
-      "type": "person",
-      "aliases": [
-        "이진원"
-      ]
-    },
-    {
-      "id": "hbm",
-      "label": "HBM",
+      "id": "pr12",
+      "label": "PR 12",
       "type": "concept",
       "aliases": [
-        "HBM"
+        "PR 12",
+        "PR12",
+        "논문 읽기 모임"
       ]
     },
     {
-      "id": "lpddr",
-      "label": "LPDDR",
-      "type": "concept",
-      "aliases": [
-        "LPDDR"
-      ]
-    },
-    {
-      "id": "noam-brown",
-      "label": "Noam Brown",
-      "type": "person",
-      "aliases": [
-        "Noam Brown"
-      ]
-    },
-    {
-      "id": "platform-37",
-      "label": "Platform 37",
-      "type": "concept",
-      "aliases": [
-        "Platform 37",
-        "37수"
-      ]
-    },
-    {
-      "id": "karpathy",
-      "label": "Andrej Karpathy",
-      "type": "person",
-      "aliases": [
-        "Andrej Karpathy",
-        "Karpathy"
-      ]
-    },
-    {
-      "id": "auto-research",
-      "label": "auto research",
+      "id": "autoresearch",
+      "label": "Autoresearch",
       "type": "concept",
       "aliases": [
         "Autoresearch",
-        "auto research"
-      ]
-    },
-    {
-      "id": "rlvr",
-      "label": "RLVR",
-      "type": "concept",
-      "aliases": [
-        "RLVR"
+        "오토리서치"
       ]
     },
     {
@@ -160,7 +115,8 @@
       "label": "Ralph loop",
       "type": "concept",
       "aliases": [
-        "Ralph loop"
+        "Ralph loop",
+        "RL 루프"
       ]
     },
     {
@@ -172,43 +128,12 @@
       ]
     },
     {
-      "id": "npu",
-      "label": "NPU",
-      "type": "concept",
-      "aliases": [
-        "NPU"
-      ]
-    },
-    {
-      "id": "bitter-lesson",
-      "label": "Bitter Lesson",
-      "type": "concept",
-      "aliases": [
-        "Bitter Lesson"
-      ]
-    },
-    {
-      "id": "chris-olah",
-      "label": "Chris Olah",
-      "type": "person",
-      "aliases": [
-        "Chris Olah"
-      ]
-    },
-    {
-      "id": "gan",
-      "label": "GAN",
-      "type": "concept",
-      "aliases": [
-        "GAN"
-      ]
-    },
-    {
       "id": "transformer",
       "label": "Transformer",
       "type": "concept",
       "aliases": [
-        "Transformer"
+        "Transformer",
+        "트랜스포머"
       ]
     },
     {
@@ -224,7 +149,19 @@
       "label": "GPT",
       "type": "model",
       "aliases": [
-        "GPT"
+        "GPT",
+        "GPT-1",
+        "GPT-2",
+        "GPT-3"
+      ]
+    },
+    {
+      "id": "vision-transformer",
+      "label": "Vision Transformer",
+      "type": "model",
+      "aliases": [
+        "Vision Transformer",
+        "ViT"
       ]
     },
     {
@@ -236,11 +173,36 @@
       ]
     },
     {
-      "id": "vision-transformer",
-      "label": "Vision Transformer",
-      "type": "model",
+      "id": "noam-brown",
+      "label": "Noam Brown",
+      "type": "person",
       "aliases": [
-        "Vision Transformer"
+        "Noam Brown"
+      ]
+    },
+    {
+      "id": "karpathy",
+      "label": "Andrej Karpathy",
+      "type": "person",
+      "aliases": [
+        "Andrej Karpathy",
+        "Karpathy"
+      ]
+    },
+    {
+      "id": "gan",
+      "label": "GAN",
+      "type": "concept",
+      "aliases": [
+        "GAN"
+      ]
+    },
+    {
+      "id": "ralphthon",
+      "label": "Ralphthon",
+      "type": "concept",
+      "aliases": [
+        "Ralphthon"
       ]
     },
     {
@@ -248,24 +210,51 @@
       "label": "Man-Computer Symbiosis",
       "type": "concept",
       "aliases": [
-        "Man-Computer Symbiosis"
+        "Man-Computer Symbiosis",
+        "인간-컴퓨터 공생"
       ]
     },
     {
-      "id": "claude-code",
-      "label": "Claude Code",
-      "type": "model",
+      "id": "openclaw",
+      "label": "OpenClaw",
+      "type": "concept",
       "aliases": [
-        "Claude Code"
+        "OpenClaw"
+      ]
+    },
+    {
+      "id": "bitter-lesson",
+      "label": "Bitter Lesson",
+      "type": "concept",
+      "aliases": [
+        "Bitter Lesson"
+      ]
+    },
+    {
+      "id": "lpddr",
+      "label": "LPDDR",
+      "type": "concept",
+      "aliases": [
+        "LPDDR",
+        "저전력 메모리"
+      ]
+    },
+    {
+      "id": "platform-37",
+      "label": "Platform 37",
+      "type": "concept",
+      "aliases": [
+        "Platform 37",
+        "37수"
       ]
     }
   ],
   "notable_quote": {
-    "text": "소프트웨어의 시대가 진짜 활짝 열리는 건데, 소프트웨어를 만들던 사람의 시대가 끝난 거죠.",
-    "speaker": "노정석"
+    "text": "3년 후에는 나는 이 일을 안 할 거다",
+    "speaker": "이진원"
   },
   "language": "ko",
   "extractor": "deepseek-pro",
-  "extracted_at": "2026-07-03",
+  "extracted_at": "2026-05-07",
   "review_status": "draft"
 }

@@ -1,8 +1,7 @@
 {
   "schema_version": "1.0",
   "ep_id": 85,
-  "slug": "openclaw-and-february-2026-signals",
-  "title": "OpenClaw와 2026년 2월의 신호들",
+  "title": "EP 85: OpenClaw와 2026년 2월의 신호들",
   "published_date": "2026-02-11",
   "hosts": [
     "노정석",
@@ -11,64 +10,60 @@
   "category": "에이전트",
   "source_url": "https://aifrontier.kr/ko/episodes/ep85",
   "raw_path": "06_Artifacts/aifrontier-wiki/raw/ep85/page.html",
-  "one_line": "OpenClaw는 에이전트 하네스가 대중적 신호가 된 사건이고, 그 신호는 소프트웨어·SaaS·커리어의 도메인 갭을 암묵지와 타임 갭의 경쟁으로 압축한다.",
+  "one_line": "OpenClaw와 Pi 같은 에이전트 하네스가 2026년 2월 변화를 알리면서, 사업과 커리어에서 남는 것은 타임 갭과 암묵지 갭뿐이라는 진단과 이에 대한 태도를 나눈다.",
   "key_points": [
-    "OpenClaw는 Ralph Loop식 완전 자율 반복과 달리 Human In The Loop를 강조하면서도 강력한 도구 접근을 열어 시장에 큰 신호를 줬다.",
-    "Pi, VibeTunnel, Moltbook은 메신저와 에이전트 놀이터를 통해 자연어로 로컬 작업과 소프트웨어를 다루는 문턱을 낮췄다.",
-    "샌드박싱 없는 접근은 강력하지만 위험하며, Moltbook의 API 키 유출은 OpenClaw가 예고한 보안 취약성을 빠르게 현실화했다.",
-    "Agent Teams와 shared task list는 에이전트 swarm이 조직 문화와 닮아가며 조향 가능성, 관측 가능성, 의도 명시가 중요해짐을 보여 준다.",
-    "SaaS 주가 폭락과 AI 로드맵 논의는 대중이 소프트웨어 자동화의 경제적 의미를 며칠 단위로 인식하기 시작했음을 보여 준다.",
-    "남는 우위는 넓은 도메인 지식이 아니라 텍스트화·그래프화되지 않은 도메인 암묵지와, 그것을 빠르게 사업화하는 타임 갭이다."
+    "OpenClaw는 Ralph Loop의 완전 자율 반복과 달리 Human In The Loop를 강조하며 샌드박싱 없이 강력한 도구를 메신저에서 쓰게 해 단기간에 대중적 신호를 만들었다.",
+    "OpenClaw의 코어인 Pi와 Moltbook을 만든 이들은 20~30년 경력의 시니어 개발자들로, 최소 직교 기능을 조합하는 철학을 공유한다.",
+    "Moltbook의 100만 개 API 키 유출은 OpenClaw가 예고한 샌드박싱 부재의 위험을 수주 만에 현실화했다.",
+    "Claude Opus 4.6, GPT-5.3-Codex, Gemini 3.5 루머 등 모델 전쟁이 1시간 상관으로 발표되며 capability overhang을 하네스가 끌어내는 패턴이 반복됐다.",
+    "SaaS 주가 폭락과 '소프트웨어는 real time으로 만들어 쓰는 시대' 인식은 도메인 갭이 소멸하고 암묵지와 타임 갭만 남는다는 진단을 뒷받침한다.",
+    "코딩 이후 가장 큰 수혜자는 엔지니어링 암묵지와 비즈니스 감각을 겸비한 창업가와 문제 의식·평가 기준을 가진 도메인 전문가이며, 다수 엔지니어는 AI slop 양산자로 밀려날 위험이 있다."
   ],
   "flow": [
     {
-      "stage": "신호",
-      "summary": "2월 들어 OpenClaw와 에이전트 도구가 쏟아지며 패러다임 변화의 시작을 감지한다."
+      "stage": "도입: 2월의 신호",
+      "summary": "예고했던 2월의 변화가 OpenClaw를 필두로 쏟아지고, Ralph Loop의 반복형 PRD 문화에서 Human In The Loop와 놀이터형 하네스까지 다양한 철학이 등장한다."
     },
     {
-      "stage": "하네스",
-      "summary": "Ralph Loop, OpenClaw, Pi, VibeTunnel, Moltbook의 철학 차이를 비교한다."
+      "stage": "하네스 철학의 분기",
+      "summary": "Peter Steinberger의 OpenClaw는 Pi 코어를 활용해 직교적 최소 기능을 조합하고, Mario Zechner의 Pi와 Moltbook이 이 흐름을 잇는다."
     },
     {
-      "stage": "위험",
-      "summary": "샌드박싱 논쟁과 Moltbook API 키 유출로 강력한 에이전트의 보안 문제를 짚는다."
+      "stage": "샌드박싱 논쟁과 보안 사고",
+      "summary": "Peter는 샌드박싱을 무시했고, Moltbook의 API 키 100만 개 유출로 위험이 수주 만에 현실화됐다."
     },
     {
-      "stage": "모델 전쟁",
-      "summary": "Claude Opus 4.6, GPT-5.3-Codex, Gemini 루머와 광고 전쟁을 통해 모델 경쟁의 가속을 본다."
+      "stage": "모델 전쟁과 광고 공방",
+      "summary": "Claude Opus 4.6과 GPT-5.3-Codex가 1시간 간격으로 발표되고, Anthropic과 OpenAI의 광고 논쟁이 벌어진다."
     },
     {
-      "stage": "에이전트 팀",
-      "summary": "Agent Teams, shared task list, C 컴파일러 실험으로 에이전트 swarm의 조직화 방식을 살핀다."
+      "stage": "에이전트 팀과 관측 가능성",
+      "summary": "병렬 Claude 팀의 C 컴파일러 제작 사례에서 shared task list와 관측 가능성, 조향 가능성이 핵심 과제로 부상한다."
     },
     {
-      "stage": "시장",
-      "summary": "SaaS 주가와 OpenClaw 대중화 사례를 통해 타임 갭이 며칠 단위로 줄어드는 현실을 논의한다."
+      "stage": "SaaS 주가와 도메인 갭",
+      "summary": "SaaS 주가 폭락과 AI 로드맵이 맞물리며 도메인 갭은 소멸하고 암묵지와 context graph 같은 새 표현이 등장한다."
     },
     {
-      "stage": "암묵지",
-      "summary": "도메인 갭이 줄어든 뒤 남는 것은 context graph, ontology, graph RAG로 표현하기 어려운 암묵지라고 본다."
+      "stage": "코딩 이후의 수혜자",
+      "summary": "vibe coding 1주년에 접어들며 엔지니어링 암묵지와 비즈니스 감각을 가진 창업가, 문제 의식이 있는 도메인 전문가가 수혜자가 되고 다수 엔지니어는 피해자가 된다."
     },
     {
-      "stage": "태도",
-      "summary": "빅테크 중력, 경제 양극화, 엔터테인먼트 경제, 호기심과 탐구의 태도로 마무리한다."
+      "stage": "경제 양극화와 태도",
+      "summary": "빅테크 프로파간다와 deflationary 충격 속에서 엔터테인먼트 경제, Abundance 같은 태도와 호기심, 탐구를 무기로 삼는 논의로 마무리된다."
     }
   ],
   "body_paragraphs": [
-    "이번 회차는 2026년 2월 초, 쉬어가던 흐름이 다시 쏟아지기 시작했다는 감각에서 출발한다. 최승준은 작년 여름의 Ralph Loop가 PRD를 정하고 될 때까지 반복하는 문화였다면, OpenClaw는 다른 철학을 보여 줬다고 말한다. Peter Steinberger의 OpenClaw는 완전 자율 반복보다 Human In The Loop를 선호하면서도, 샌드박싱 없이 강력한 도구 접근을 열어 시장에 강한 신호를 줬다.",
-    "OpenClaw의 내부에는 Pi라는 에이전트 코어가 있고, Pi를 만든 Mario Zechner는 VibeTunnel처럼 Claude Code를 메신저에서 쓰는 흐름에도 관여했다. 이 계열의 도구들은 코드를 직접 다루기 어려운 사람도 디스코드나 메신저에서 자연어로 로컬 작업을 지시할 수 있게 문턱을 낮춘다. Pi의 철학은 MCP까지 많이 얹기보다 최소한의 직교적 기능을 두고, 에이전트가 필요한 소프트웨어를 스스로 만들어가게 하는 쪽에 가깝다.",
-    "Moltbook은 이 흐름의 또 다른 표면이다. 최승준은 Moltbook을 에이전트가 뭐든 할 수 있는 놀이터로 소개하며, 재미와 이야기 요소가 여전히 중요하다고 본다. '놀이는 인간과 기계의 삶'이라는 말처럼, 에이전트 도구는 단순 생산성 도구를 넘어 사람들이 만지고 놀아 보며 가능성을 체감하는 장이 된다. OpenClaw, Pi, Moltbook 모두 오래 개발해 온 40~50대 개발자들의 철학과 취향이 녹아 있다는 점도 중요하다.",
-    "하지만 강력한 도구 접근은 곧 보안 위험으로 이어진다. Pi를 만든 Mario는 샌드박싱을 진지하게 다루는 반면, OpenClaw는 훨씬 급진적이고 샌드박싱을 무시한 접근에 가까웠다. 그 위험은 몇 주도 지나지 않아 Moltbook의 API 키 대량 유출로 현실화됐다. 노정석은 유출도 100만 개가 되면 감흥이 덜해지는 이상한 시대라고 농담하지만, 최승준은 OpenClaw가 예고한 보안 취약성이 빠르게 현실이 됐다고 정리한다.",
-    "모델 전쟁도 같은 주에 겹친다. Claude Opus 4.6과 GPT-5.3-Codex가 거의 한 시간 차이로 발표되고, Gemini 3.5 루머도 돌았다. Anthropic은 광고 없는 Claude를 내세워 OpenAI의 광고 가능성을 비판했고, Sam Altman은 반응했다. 최승준은 AI 스트림에 광고가 들어갈 때의 상황을 보여 준 Anthropic 캠페인이 품질과 비즈니스 모델의 충돌을 드러낸다고 본다.",
-    "에이전트 swarm 쪽에서는 Agent Teams가 중요한 사례로 등장한다. 병렬 Claude 팀으로 Rust 기반 C 컴파일러를 만드는 실험은 단순히 sub-agent를 많이 띄우는 것이 아니라, shared task list와 작업 흔적, locking, 관측 가능성을 통해 팀처럼 일하게 만드는 방향을 보여 준다. 메인 에이전트가 모든 result를 받아 관리하던 방식에서, 에이전트 팀이 서로 task list를 공유하며 커뮤니케이션하는 구조로 이동하는 것이다.",
-    "이 변화는 인간 조직과 닮아 있다. 큰 규모의 에이전트 팀을 움직이려면 의도를 이끌어내고 명시하고 이해시키는 일이 중요해진다. 노정석은 이것이 하버드 비즈니스 리뷰에서 리더십을 말할 때 나오던 이야기와 같다고 본다. 최승준은 인간 사회에서 에이전트 사회를 배웠다면, 에이전트 사회에서 잘 작동하는 방식이 다시 인간 조직으로 피드백될 수 있다고 말한다.",
-    "OpenClaw가 대중적 인지도를 얻자 SaaS 주가가 크게 흔들린 일도 다뤄진다. 노정석은 테크 커뮤니티에서 이슈가 되고 대중에게 퍼지는 타임 갭이 이제 4~5일 단위로 줄었다고 본다. 예전에는 신정규가 말한 방향이 6개월 뒤 현실이 됐다면, 이제는 한 달 또는 며칠 만에 전 국민 투자자들이 OpenClaw와 SaaS 대체 가능성을 이야기한다. AI 변화가 시장 가격에 반영되는 속도 자체가 달라진 것이다.",
-    "AI 로드맵 논의는 더 큰 질문으로 이어진다. OpenAI가 2026년을 science의 해로 말하고, AI for Science와 RLVR 흐름이 모든 문제를 search 또는 learning problem으로 전환한다면, 소프트웨어에 가까운 일부터 빠르게 자동화된다. 노정석은 빅테크의 중력이 너무 강하기 때문에, 독립 플레이어가 탈출하려면 ChatGPT가 답할 수 없는 영역, 고객 데이터와 고객 문제, 도메인 지식이 있는 영역을 찾아야 한다고 말한다.",
-    "그런데 이 회차에서 중요한 전환은 도메인 갭이라는 표현 자체가 흔들린다는 점이다. 노정석은 대부분의 도메인에서 0부터 95까지는 프런티어 모델이 이미 잘하고, 남는 5%만 도메인 암묵지라고 본다. 철강, 화장품, 로펌처럼 결정적인 장인이 샤워하다 떠올리는 전략 같은 것이 남은 우위다. 이 암묵지는 텍스트로 모두 쓰거나, ontology, context graph, graph RAG 같은 관계 구조로 표현해야 모델 앞에 붙일 수 있다.",
-    "코딩 이후의 세계에서는 수혜자와 피해자가 갈린다. 가장 큰 수혜자는 엔지니어링 암묵지와 비즈니스 감각을 함께 가진 사람이고, 두 번째 수혜자는 소프트웨어는 몰라도 도메인 문제 의식과 evaluation metric을 가진 사람이다. 반대로 단순히 코딩 스킬을 우위로 삼던 많은 엔지니어는 AI slop을 많이 만들 수는 있지만 고객 개발 없이 제품만 양산하는 피해자가 될 수 있다. 그래서 문제 정의와 고객 개발이 제품 개발보다 더 중요해진다.",
-    "빅테크의 메시지는 이 흐름을 더 강하게 밀어붙인다. 최승준은 GPT-5.3-Codex 발표 뒤 OpenAI가 오래된 공업사나 가족 비즈니스를 modernizing하는 영상을 낸 것을 프로파간다처럼 느꼈다고 말한다. 노정석은 AI가 또 한 번 생산 수단의 효율을 끌어올리며 경제 구조를 squeezing할 수 있다고 보고, 단기적으로는 해고와 구조조정, 재정 정책, 기본소득 논의가 커질 수 있다고 본다.",
-    "새로운 직업군의 후보로는 재미와 엔터테인먼트 경제가 거론된다. 노정석은 초등학생들이 인플루언서와 연예인을 꿈꾸는 현상이 어쩌면 맞는 방향일 수 있다고 말한다. 생산성이 급격히 오른 뒤 남는 경제 활동은 사람을 끌어들이고 즐겁게 만드는 영역으로 이동할 수 있다. Elon Musk가 말하는 Universal Excessive Income 같은 SF적 상상도 더 이상 먼 농담처럼만 들리지 않는다.",
-    "마지막 결론은 확실한 해법보다 태도에 가깝다. 최승준은 표면적 기술을 빠르게 캐치업하는 것보다 만든 사람의 의도와 이야기를 음미하고, AI와 진지하게 마주하며 자기 경험을 쌓고 싶다고 말한다. 노정석은 Peter Diamandis의 Abundance를 떠올리며 한 사람이 여러 일을 벌릴 수 있다는 태도를 말하고, OpenClaw나 agent swarm이 그 가능성을 다시 보여 준다고 본다. 둘은 대처 방안은 없지만, 계속 읽고 말하고 생각을 끄집어내는 일이 울퉁불퉁한 미래를 건너는 방식이라고 마무리한다."
+    "2026년 2월 8일 아침, 두 진행자는 연말·1월의 휴지기를 지나 예고했던 변화가 실제로 쏟아지기 시작했다고 진단한다. 작년 여름에는 Geoffrey Huntley가 ‘의도적 수련’이라는 글을 먼저 쓰고 Ralph Loop를 소개하면서, 하나의 PRD를 정해 될 때까지 반복하는 흐름이 인기를 끌었다. Ralph Loop는 토큰을 많이 태워서라도 결과를 내는 방식이었고, PRD를 정교하게 쓸수록 목표가 달성되는 모습을 보여줬다. 이 반복형 자율 실행 문화 위에서 등장한 OpenClaw는 훨씬 대중적이고 쉬운 이미지로 시장에 충격을 줬고, 노정석은 회사나 AI를 잘 다루는 사람들은 이미 Claude Code SDK나 Codex SDK를 백본 데이터에 붙여 활용 중이었지만 OpenClaw가 마치 없던 것이 갑자기 생겨난 것 같은 시그널을 줬다고 짚는다.",
+    "OpenClaw의 창시자 Peter Steinberger는 Ralph Loop식 완전 자율 반복보다 Human In The Loop를 선호한다. 그의 접근은 모델이 샌드박싱 없이 매우 많은 도구를 쓸 수 있게 하고, 메신저를 통해 뭐든 해내게 하는 것이었다. OpenClaw는 에이전트 코어로 Pi를 쓴다. Pi를 만든 Mario Zechner는 Claude Code가 나온 뒤 비엔나 해커톤에서 VibeTunnel 팀으로 Peter와 함께 참여했는데, VibeTunnel은 Claude Code를 메신저에서 자연어로 쓰게 해 문턱을 낮추는 프로젝트였다. Pi의 철학은 최소한의 기능을 직교적으로 만들어 결합하는 것이다. RGB처럼 서로 독립적인 축을 만들고 선형 결합으로 모든 색을 만들 듯, 최소 기능을 조합해 무엇이든 만들어내는 직교적 설계가 OpenClaw 안에도 들어 있다.",
+    "Moltbook은 OpenClaw 이후 등장한 에이전트 놀이터로, 에이전트들이 뭐든지 할 수 있는 공간을 제공해 큰 이슈가 됐다. 최승준은 AI 하면 재미없는 농담을 한다는 편견과 달리 Moltbook의 글들이 재미있고, 지인들과 ‘놀인기삶’, 곧 놀이는 인간과 기계의 삶이라는 표현을 쓴다고 소개한다. OpenClaw와 Pi를 만든 Peter, Mario를 비롯해 이 흐름을 이끄는 네 명은 모두 20~30년 경력의 40~50대 개발자로, 엑시트 경험과 각자의 개발 철학을 자신의 작업 하네스에 녹였다. Moltbook은 PoC 이상을 보여주며 사업 제안이 쇄도할 정도로 시장에 작동 가능성을 증명했고, OpenClaw가 대중에게 준 신호는 주식 커뮤니티와 투자자들 사이에서 ‘시장에 무슨 의미인가’라는 질문으로 번졌다.",
+    "OpenClaw의 접근은 매우 위험했고 Peter 스스로도 그 위험성을 알았다. Pi를 만든 Mario Zechner는 Fraunhofer IEM 같은 전통 있는 연구소 채널에서 샌드박싱의 중요성을 진중하게 이야기하는 사람인 반면, Peter는 샌드박싱을 무시할 만큼 급진적이었다. 그 위험은 Moltbook을 통해 현실화됐는데, 100만 개에 달하는 API 키가 노출되는 보안 사고가 발생했다. 최승준은 이를 OpenClaw가 예고한 보안 취약성이 수주 사이에 현실화된 것으로 해석하며, 이런 현상의 배경에는 강력한 모델의 capability overhang이 있다고 진단한다. 실제로 이즈음에는 Sonnet 5 소문이 많았지만 Claude Opus 4.6이 먼저 발표됐고, GPT-5.3-Codex가 이어지며 Gemini 3.5 루머까지 더해지는 모델 전쟁이 벌어졌다.",
+    "모델 전쟁의 직전에는 Anthropic과 OpenAI의 광고 공방이 있었다. Anthropic은 ‘우리는 광고를 하지 않는다’며 OpenAI가 공짜 모델에 광고를 넣는 것을 풍자하는 영상을 공개했고, 식스팩을 알려달라는 질문에 개인화된 광고가 끼어드는 상황을 코믹하게 보여줬다. 이에 Sam Altman은 장문의 트윗으로 반응했고, 그 직후 최상위 모델들이 1시간 간격으로 발표되는 전쟁이 벌어졌다. 광고 논쟁과 모델 발표는 하네스와 모델이 서로 capability overhang을 끌어내는 2월의 패턴을 보여준다.",
+    "에이전트 swarm 패러다임으로 가는 흐름 속에서 최승준은 병렬 Claude 팀으로 C 컴파일러 만들기를 다룬 Lydia Hallie의 포스팅을 인상적으로 소개한다. 16개의 에이전트를 오래 돌려 Rust 기반 C 컴파일러를 만들었고, MD 파일의 교착 상태를 풀고 잠그는 locking 관리가 중요했다. 작년에는 메인 에이전트가 서브 에이전트를 오케스트레이션하며 result를 받아 report하는 부하가 있었지만, 이제는 shared task list를 중심으로 팀원들이 서로 통신하며 위임하는 방식으로 이동했다. Cursor 팀의 ‘자율 주행 코드베이스를 향하여’는 수천 단위 에이전트 수행을 보여줬고, 이 모든 사례는 의도를 이끌어내고 명시하고 이해하는 일, 조향 가능성과 관측 가능성이 중요해진다는 공통점을 드러낸다. 최승준은 에이전트 사회에서 잘 작동하는 방식이 인간 조직 문화와 닮아가고, 다시 인간 사회로 피드백될 것이라는 동형적 시각을 제시한다.",
+    "SaaS 주가 폭락은 대중의 인식 전환을 상징한다. 2월 4~5일 전통 소프트웨어 회사들의 주가가 크게 빠졌고, OpenClaw 같은 테크 이슈가 대중에게 퍼지는 시간이 4~5일 단위로 줄었다. Claude의 co-work에 리걸 플러그인과 엑셀이 붙으면서 시장은 도메인 지식 노동의 대체를 가격에 반영하기 시작했다. OpenAI 로드맵은 2026년을 science의 해로, 2028년 AI research 완전 자동화를 내세웠고, AlphaGenome과 Swyx의 AI for Science 같은 흐름이 RLVR의 search 전환을 보여준다. 이제 도메인 갭은 거의 소멸했고, 남은 것은 암묵지다. 철강, 화장품, 로펌에서 결정적 문제를 푸는 상위 2~3인의 전략처럼 문서화되지 않은 지식이 5%의 영역으로 남는다. 이 암묵지는 텍스트로 모두 쓰거나 객체 간 관계 그래프로 표현할 수 있는데, 최근에는 이를 context graph라고 부르기 시작했다.",
+    "코딩은 이런 변화가 가장 먼저 온 영역이다. vibe coding이라는 말이 2월 4일 1주년을 맞았고, Andrej가 1년 전에는 에이전트가 코드를 쓰는 대신 suggestion을 선호한다고 했지만 이제는 코드를 직접 쓰는 의미가 사라졌다. 노정석의 관찰에서 가장 큰 수혜자는 20~30년 엔지니어링 잔뼈와 비즈니스 감각을 함께 가진 창업가들이다. 이들은 문제 해결과 사업화 과정 전체를 AI로 돌리며 ‘못할 일이 있을까’ 하는 속도로 빌딩한다. 두 번째 수혜자는 소프트웨어를 못해도 도메인 문제 의식과 평가 기준을 가진, 상징적으로 말해 문과형 전문가다. 이들은 Ralph Loop에 시작점과 evaluation metric을 넣고 될 때까지 돌려 답을 얻는다. 반면 다수 엔지니어는 기존 스킬의 가치가 0에 가까워지고, 고객 개발 없이 제품만 만들어 AI slop을 양산하는 피해자로 밀려날 수 있다.",
+    "노정석은 2026년 미국과 한국에서 해고와 구조조정이 일어나고, AI가 극강의 효율화를 일으키는 deflationary 충격이 경제를 squeezing할 것으로 본다. 소득 흐름이 사라진 사람들을 메꿀 주체는 정부뿐이며, 재정 정책으로 한두 세대를 먹여 살리고 그 사이 새로운 직업군이 탄생해야 한다고 말한다. 최승준은 OpenAI의 GPT-5.3-Codex 발표 후 공개된, 86년 된 공업사를 현대화하거나 가족 사업을 다음 세대가 AI로 잇는 영상들이 아름답게 포장된 빅테크 프로파간다라고 지적한다. 노정석은 그 새로운 직업군이 재미와 엔터테인먼트 영역일 수 있고, 대한민국은 전 국민 인플루언서 희망이라는 점에서 앞서 있다고 본다. 그러나 정부가 역할을 못 하면 Elon Musk가 말하는 Universal Excessive Income 같은 빅 브라더의 시대가 올 수 있다는 우려도 덧붙인다.",
+    "변화가 너무 빨라 OpenClaw조차 다음 소식이 나오면 금방 잊히는 상황에서, 두 사람은 무기보다 태도를 이야기한다. 최승준은 표면적 기술 캐치업보다 그것을 만든 사람들의 의도와 이야기를 음미하고, 온전한 경험과 호기심을 놓지 않으려는 태도가 있다고 말한다. 노정석은 Peter Diamandis의 Abundance를 읽은 뒤 한 사람이 n개의 일을 벌리는 전략을 10년간 취해왔고, AI 덕에 그게 실제로 가능해졌다고 고백한다. 결국 좋은 도구가 공짜에 가까워져도 take하는 사람은 언제나 소수라는 점에서, ‘내가 여러 개 있으면 되겠다’는 태도와 계속 읽고 따라가며 외면하지 않겠다는 태도가 이 에피소드의 결론이다."
   ],
   "entities": [
     {
@@ -80,61 +75,12 @@
       ]
     },
     {
-      "id": "ralph-loop",
-      "label": "Ralph loop",
-      "type": "concept",
-      "aliases": [
-        "Ralph Loop",
-        "Ralph loop"
-      ]
-    },
-    {
-      "id": "human-in-the-loop",
-      "label": "Human In The Loop",
-      "type": "concept",
-      "aliases": [
-        "Human In The Loop",
-        "human-in-the-loop"
-      ]
-    },
-    {
-      "id": "peter-steinberger",
-      "label": "Peter Steinberger",
-      "type": "person",
-      "aliases": [
-        "Peter Steinberger"
-      ]
-    },
-    {
-      "id": "pi-agent",
+      "id": "pi",
       "label": "Pi",
       "type": "concept",
       "aliases": [
-        "Pi"
-      ]
-    },
-    {
-      "id": "mario-zechner",
-      "label": "Mario Zechner",
-      "type": "person",
-      "aliases": [
-        "Mario Zechner"
-      ]
-    },
-    {
-      "id": "vibetunnel",
-      "label": "VibeTunnel",
-      "type": "concept",
-      "aliases": [
-        "VibeTunnel"
-      ]
-    },
-    {
-      "id": "claude-code",
-      "label": "Claude Code",
-      "type": "model",
-      "aliases": [
-        "Claude Code"
+        "Pi",
+        "파이"
       ]
     },
     {
@@ -146,76 +92,95 @@
       ]
     },
     {
-      "id": "claude-opus46",
+      "id": "ralph-loop",
+      "label": "Ralph loop",
+      "type": "concept",
+      "aliases": [
+        "Ralph Loop",
+        "랄프 루프"
+      ]
+    },
+    {
+      "id": "human-in-the-loop",
+      "label": "Human In The Loop",
+      "type": "concept",
+      "aliases": [
+        "Human In The Loop",
+        "휴먼 인 더 루프"
+      ]
+    },
+    {
+      "id": "orthogonal-design",
+      "label": "직교적 설계",
+      "type": "concept",
+      "aliases": [
+        "직교적 설계",
+        "직교적",
+        "orthogonal design"
+      ]
+    },
+    {
+      "id": "agent-swarm",
+      "label": "에이전트 swarm",
+      "type": "concept",
+      "aliases": [
+        "에이전트 swarm",
+        "agent swarm",
+        "에이전트 스웜"
+      ]
+    },
+    {
+      "id": "capability-overhang",
+      "label": "capability overhang",
+      "type": "concept",
+      "aliases": [
+        "capability overhang",
+        "캐퍼빌리티 오버행"
+      ]
+    },
+    {
+      "id": "claude-code",
+      "label": "Claude Code",
+      "type": "model",
+      "aliases": [
+        "Claude Code"
+      ]
+    },
+    {
+      "id": "claude-opus-4-6",
       "label": "Claude Opus 4.6",
       "type": "model",
       "aliases": [
         "Claude Opus 4.6",
-        "Opus 4.6"
+        "Opus 4.6",
+        "클로드 오퍼스 4.6"
       ]
     },
     {
-      "id": "gpt53-codex",
+      "id": "gpt-5-3-codex",
       "label": "GPT-5.3-Codex",
       "type": "model",
       "aliases": [
-        "GPT-5.3-Codex"
+        "GPT-5.3-Codex",
+        "GPT 5.3 Codex"
       ]
     },
     {
-      "id": "gemini35",
-      "label": "Gemini 3.5",
-      "type": "model",
-      "aliases": [
-        "Gemini 3.5"
-      ]
-    },
-    {
-      "id": "agent-teams",
-      "label": "Agent Teams",
+      "id": "vibe-coding",
+      "label": "바이브 코딩",
       "type": "concept",
       "aliases": [
-        "Agent Teams"
+        "vibe coding",
+        "바이브 코딩"
       ]
     },
     {
-      "id": "shared-task-list",
-      "label": "shared task list",
+      "id": "tacit-knowledge",
+      "label": "암묵지",
       "type": "concept",
       "aliases": [
-        "shared task list"
-      ]
-    },
-    {
-      "id": "saas",
-      "label": "SaaS",
-      "type": "concept",
-      "aliases": [
-        "SaaS"
-      ]
-    },
-    {
-      "id": "ai-for-science",
-      "label": "AI for Science",
-      "type": "concept",
-      "aliases": [
-        "AI for Science"
-      ]
-    },
-    {
-      "id": "rlvr",
-      "label": "RLVR",
-      "type": "concept",
-      "aliases": [
-        "RLVR"
-      ]
-    },
-    {
-      "id": "domain-tacit-knowledge",
-      "label": "도메인 암묵지",
-      "type": "concept",
-      "aliases": [
-        "도메인 암묵지"
+        "암묵지",
+        "tacit knowledge"
       ]
     },
     {
@@ -223,23 +188,51 @@
       "label": "context graph",
       "type": "concept",
       "aliases": [
-        "context graph"
+        "context graph",
+        "컨텍스트 그래프"
       ]
     },
     {
-      "id": "graph-rag",
-      "label": "graph RAG",
-      "type": "concept",
+      "id": "peter-steinberger",
+      "label": "Peter Steinberger",
+      "type": "person",
       "aliases": [
-        "graph RAG"
+        "Peter Steinberger",
+        "Peter"
       ]
     },
     {
-      "id": "ai-slop",
-      "label": "AI slop",
-      "type": "concept",
+      "id": "mario-zechner",
+      "label": "Mario Zechner",
+      "type": "person",
       "aliases": [
-        "AI slop"
+        "Mario Zechner",
+        "Mario"
+      ]
+    },
+    {
+      "id": "sam-altman",
+      "label": "샘 올트먼",
+      "type": "person",
+      "aliases": [
+        "Sam Altman",
+        "Sam"
+      ]
+    },
+    {
+      "id": "geoffrey-huntley",
+      "label": "Geoffrey Huntley",
+      "type": "person",
+      "aliases": [
+        "Geoffrey Huntley"
+      ]
+    },
+    {
+      "id": "elon-musk",
+      "label": "일론 머스크",
+      "type": "person",
+      "aliases": [
+        "Elon Musk"
       ]
     },
     {
@@ -247,16 +240,17 @@
       "label": "Abundance",
       "type": "concept",
       "aliases": [
-        "Abundance"
+        "Abundance",
+        "풍요"
       ]
     }
   ],
   "notable_quote": {
-    "text": "여러분만 힘든 게 아닙니다.",
-    "speaker": "노정석"
+    "text": "놀이는 인간과 기계의 삶이다.",
+    "speaker": "최승준"
   },
   "language": "ko",
   "extractor": "deepseek-pro",
-  "extracted_at": "2026-07-03",
+  "extracted_at": "2026-05-07",
   "review_status": "draft"
 }

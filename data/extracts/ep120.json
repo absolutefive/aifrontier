@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "ep_id": 120,
-  "title": "EP 120: 가치는 어디로 가는가: AI 시장 조정, CoreWeave 위기와 operation loop",
+  "title": "가치는 어디로 가는가: AI 시장 조정, CoreWeave 위기와 operation loop",
   "published_date": "2026-10-26",
   "hosts": [
     "노정석",
@@ -10,59 +10,111 @@
   "category": "AI 사업",
   "source_url": "https://aifrontier.kr/ko/episodes/ep120",
   "raw_path": "06_Artifacts/aifrontier-wiki/raw/ep120/page.html",
-  "one_line": "AI 시장 조정은 거품 붕괴가 아니라 금융 환경이 만든 과도기적 충격이며, 가치는 새지 않는 희소성, 특히 Frontier Lab이 가져가지 못하는 operation loop를 소유한 사업으로 이동한다.",
+  "one_line": "AI 시장 조정은 수요 둔화가 아니라 금리·공매도 등 금융 환경이 흔든 일시적 충격이며, 가치는 새지 않는 희소성에서 Frontier Lab과 그들이 침투하지 못하는 operation loop 소유자로 이동한다.",
   "key_points": [
-    "한국 메모리 반도체 주가가 고점 대비 40% 넘게 빠지고 CoreWeave 채권 금리와 CDS 스프레드가 치솟았지만, 이는 수요 붕괴보다 금리·공매도·계약 만기 불일치 등 금융 요인이 만든 일시적 조정이다.",
-    "가치 사슬에서 가치 포착은 새지 않는 희소성으로 가며, Near Frontier Lab들의 추격으로 모델은 범용재화되고 Frontier Lab이 가격을 올리지 못한다.",
-    "인프라 과투자 이후에는 애플리케이션 시대가 오고, Anthropic은 Claude Code를 앞세워 2026년 1분기에 2025년 전체 매출을 넘겼지만 지식 노동자 유입의 시차로 성장률이 꺾였다.",
-    "CoreWeave는 데이터센터 15년, 고객 계약 3년, 채권 5년의 만기 불일치와 높은 공매도 잔고로 위험에 노출됐지만 실제 GPU 수요는 여전히 견실하다.",
-    "데이터와 인재는 새지만 compute는 희소하며, lab은 buyable data로 '사' 자 직업을 자동화하고 규제·특허·틈새 등 unbuyable data 영역은 피한다.",
-    "모델이 범용화되면서 가치는 operation loop를 소유한 사업으로 이동하며, weight 소유는 감가되고 signal 소유는 복리된다."
+    "한국 메모리 반도체 주가가 고점 대비 40% 이상 빠지고 CoreWeave 채권 금리와 CDS spread가 급등했지만, 이는 수요 둔화보다 금리·공매도 등 금융 환경 충격에 가깝다.",
+    "Frontier Lab과 Near Frontier Lab의 격차가 빠르게 좁아지면서 모델은 범용재가 될 가능성이 높고, token당 가격은 GPU 가격 상승에도 계속 떨어진다.",
+    "가치 사슬에서 margin은 새지 않는 희소성으로 가며, 최종적으로 Frontier Lab이 가져가지 못하는 operation loop를 소유한 사업이 높은 가치를 포착한다.",
+    "CoreWeave는 15년 리스·3년 고객 계약·5년 채권의 만기 불일치 구조로 금리 상승에 취약하며, CDS spread와 공매도가 위험 신호가 되고 있다.",
+    "전 세계 coder 3천만 명은 이미 유입됐지만 15억 명의 지식 노동자는 아직 들어오지 않아 일시적 성장 둔화와 조정 구간이 있을 수 있다.",
+    "AI 시장 타이밍은 spot·contract 스프레드, GPU 회수 기간, 오픈웨이트-프론티어 격차, 비코딩 도메인 등장, value capture 비율, RSI 등 일곱 가지 지표로 가늠한다."
   ],
   "flow": [
     {
-      "stage": "도입: 시장 조정과 비관론",
-      "summary": "한국 메모리 반도체 급락과 CoreWeave 관련 금융 지표 악화로 AI 거품론이 재점화됐지만, 노정석은 build-out이 끝나지 않았으며 공매도가 지배하는 과도한 비관 국면이라고 해석한다."
+      "stage": "시장 조정과 AI 대전환",
+      "summary": "한국 메모리 반도체 급락과 CoreWeave 위기를 금융 환경 충격으로 해석하고, 모든 layer가 동시에 바뀌는 AI 대전환의 성격을 짚는다."
     },
     {
-      "stage": "희소성 렌즈와 모델의 범용화",
-      "summary": "가치 사슬에서 margin은 희소성에 달려 있고, Near Frontier Lab들의 추격으로 모델 가격은 오르지 못하고 있다. Frontier Lab이 못 가져가는 곳으로 operation loop 소유가 부각된다."
+      "stage": "대항해시대와 모델 가격 구조",
+      "summary": "video modality 이후의 수요 폭발 가능성과 value chain·희소성 렌즈로 모델 가격이 오르지 않는 이유를 분석한다."
     },
     {
-      "stage": "인프라 과투자와 애플리케이션 시대",
-      "summary": "철도 붐처럼 인프라 buildout 후 애플리케이션 시대가 온다. Anthropic은 Claude Code로 급성장했지만 지식 노동자 유입 시차로 성장률이 기대에 미치지 못한다."
+      "stage": "인프라 과투자와 Anthropic 성장 둔화",
+      "summary": "인프라 build-out 이후 애플리케이션 시대가 온다는 역사 패턴과 Anthropic 매출 급증 이후 지식 노동자 확산의 시차를 논한다."
     },
     {
-      "stage": "CoreWeave의 금융 구조와 위기",
-      "summary": "데이터센터 15년, 고객 3년, 채권 5년의 만기 mismatch와 SPV 구조, 채권 금리 15.78%, CDS 1,100bp, 공매도 23.7%가 하락을 낳았지만 수요는 견실하다."
+      "stage": "CoreWeave 금융 구조와 위기",
+      "summary": "15년 리스·3년 계약·5년 채권의 만기 불일치와 CDS spread·공매도를 중심으로 CoreWeave 사태를 해부한다."
     },
     {
-      "stage": "compute 희소성과 data·talent의 누수",
-      "summary": "compute는 1GW 단위로 희소하게 거래되지만 data와 talent는 새는 자원이다. scaling law 아래 lab들의 compute 무한 경쟁은 지속된다."
+      "stage": "Operation loop와 가치 이동",
+      "summary": "모델이 commodity가 될 때 가치는 operation loop를 소유한 사업으로 이동하며, time gap과 domain gap의 의미를 설명한다."
     },
     {
-      "stage": "lab의 domain 공격 경로",
-      "summary": "buyable data는 '사' 자 직업을 자동화하고, lab은 데이터 구매·wet lab 설립·vertical 침투로 domain을 정복한다. 규제·틈새·특허가 남은 moat다."
+      "stage": "데이터·인재의 유출과 공격 경로",
+      "summary": "buyable data로 자동화되는 '사' 자 직업과 unbuyable data, Frontier Lab의 세 가지 공격 경로를 정리한다."
     },
     {
-      "stage": "operation loop로의 가치 이동과 시나리오",
-      "summary": "모델이 commodity가 되면 가치는 위의 operation loop 소유자로 이동한다. 2X2 시나리오에서 gap 닫힘과 전환점 이후 S1이 유력하며, 일곱 지표로 타이밍을 추적한다."
+      "stage": "GPU 시장과 네 가지 시나리오",
+      "summary": "spot·contract 가격, 데이터센터 위험 지도, Toyota/Ferrari 비유를 바탕으로 S1~S4 시나리오와 확률을 제시한다."
+    },
+    {
+      "stage": "일곱 가지 지표와 마무리",
+      "summary": "시장 타이밍을 읽는 일곱 가지 지표와 RSI 변수, Frontier Lab 관찰의 중요성을 강조한다."
     }
   ],
   "body_paragraphs": [
-    "2026년 10월 24일 녹화 시점 기준 지난 2주 동안 한국 메모리 반도체 회사들은 고점 대비 40% 넘게 하락했고, AI 인프라 대표주인 CoreWeave와 Nebius의 채권 금리와 CDS spread가 급등하며 'AI 거품론'이 다시 불거졌다. 노정석은 이 장세를 수요 붕괴가 아니라 build-out이 아직 끝나지 않았는데도 수요가 부풀려지고 중복 투자됐다는 불안 심리와, 추가로 들어올 자본이 고갈된 상태에서 공매도가 지배하는 금융 사이클로 해석한다. 그는 \"이건 거품이 터지는 과정이라기보다는 그냥 재채기, hiccup 정도\"라며 비관론이 너무 빨리 왔다고 강조한다.",
-    "가치 사슬 분석에서 핵심 렌즈는 '가치 포착은 새지 않는 희소성으로 간다'는 것이다. 원료에서 소비자까지 이어지는 공급망에서 margin율은 그 value chain에서 얼마나 희소하냐에 달렸고, 희소한 자원이 곧 IP·moat·전략적 우위다. 이 렌즈로 보면 모델 가격이 오르지 않는 이유는 분명하다. Kimi K3.1이 Opus 5.5의 Terminal-Bench 성적에 근접하고 DeepSeek V4.1 Flash가 토큰이 줄지 않을 만큼 효율을 높이면서 Near Frontier Lab과 Frontier Lab의 gap이 급격히 좁아졌기 때문이다. 노정석은 model layer가 commodity가 되어 frontier lab이 가격을 올리지 못하는 구조를 domain gap과 time gap으로 설명한다.",
-    "인프라 과투자와 조정의 역사적 패턴은 철도 붐과 유사하다. a16z가 내놓는 data point처럼 모든 cycle에는 infrastructure buildout period가 있었고, 그 뒤에 애플리케이션 시대가 꽃을 피웠다. 지금 AI는 인프라 buildout 끄트머리에서 과투자와 투자자 손실을 겪는 구간이다. 실제로 Anthropic은 2026년 1분기 매출이 2025년 전체 매출보다 커졌고, 그 중심에 Claude Code가 있었다. 전 세계 coder 약 3천만 명은 거의 다 유입됐지만, a16z가 추산하는 15억 명의 지식 노동자는 아직 관점조차 형성하지 못해 유입 시차가 생겼다. Q2에서 Q3 사이 45% 성장이라는 절대 숫자도 크지만, 기대가 워낙 커서 Anthropic valuation 2T가 정당화되려면 성장률 유지가 필수다.",
-    "CoreWeave의 데이터센터 금융 구조는 한 박스에 15년 데이터센터 계약, GPU 장비, 3년 고객 contract를 담고 5년 만기 채권으로 조달해 SPV별로 분리하는 형태다. hyperscaler 세 곳이 전체 계약량의 약 70%를 차지하며, Anthropic 같은 고객이 일부 채권에 구매 보증을 서 조달 금리를 낮춘다. 그런데 지난주 CoreWeave 채권의 만기 수익률은 15.78%까지 치솟았고 CDS spread는 1,100bp를 넘나들었다. 이는 100원짜리 채권을 약 80원에 살 수 있다는 뜻이며, 보험료가 연 11%라는 의미다. 많은 사람이 국채 10년물이 6%를 넘으면 CoreWeave가 무너질 것이라고 보지만, 노정석은 이 위기가 demand 부족이 아니라 금리 상승과 만기 mismatch에서 온 것이라고 본다.",
-    "공매도가 하락을 증폭시켰다. CoreWeave와 Nebius의 유통 가능 주식 중 약 23.7%가 공매도 포지션이고, 공매도 계좌 평가이익만 약 6B달러에 달한다. fundamentals 악화라기보다 금융 시장 심리가 만든 하락이며, 실제 GPU 수요는 여전히 견실하다. xAI는 3GW 규모 compute를 spot으로 팔고, CoreWeave·Nebius는 3년 계약으로 묶어 낮은 고정가에 파는데, 지금은 spot이 contract보다 훨씬 비싸서 GPU를 빌리기조차 어렵다. 만약 이 spread가 뒤집히면 실제 수요 수축의 신호로 볼 수 있다는 점에서 중요한 분기점으로 꼽힌다.",
-    "compute는 여전히 희소하다. 1GW는 Blackwell GPU 약 40만~50만 개, 금액으로 500억~800억 달러 수준이며, lab들은 데이터센터가 가동될 때마다 가격 불문하고 compute를 사러 온다. 반면 data와 talent는 새는 자원이다. 데이터 판매 업체들은 한 lab에 판 데이터를 Near Frontier Lab에도 팔고, talent는 샌프란시스코에서 맥주 한 잔이면 방향성이 퍼진다. Anthropic과 OpenAI의 경쟁은 이제 연구자 천재성보다 compute 투입으로 옮겨갔고, scaling law가 지배하는 한 compute 무한 경쟁은 멈추지 않는다. 노정석은 Ilya Sutskever조차 잘못 베팅했다고 평가한다.",
-    "lab의 attention은 시장 크기 ÷ 데이터 구매 난이도가 큰 영역부터 향한다. buyable data는 dataset 회사가 전문가를 고용해 문제와 답을 만들면 그 순간 verifiable해지고, 회계사·변호사·의사·보험설계사 같은 '사' 자 직업 영역은 data만 사면 자동화된다. 반대로 unbuyable data, 규제가 있거나 너무 작거나 특허로 보호된 틈새는 lab이 오기 어렵다. lab의 공격 경로는 데이터 구매, biology·제약처럼 wet lab 설립, 그리고 Midjourney 같은 vertical 침투로 나뉘지만, frontier recipe는 더 이상 희소재가 아닐 만큼 퍼졌고 중국의 Kimi와 DeepSeek은 한두 번만 더 앞구르기하면 Frontier Lab과 함께 불러야 할 수준에 가깝다.",
-    "모델이 범용재가 되면 가치 포착의 방향이 달라진다. 아래로는 Nvidia와 전력 등 여전히 희소한 인프라가 margin을 가져가고, 위로는 돈을 내는 고객 가까이에서 operation loop를 소유한 사업자가 더 높은 가치를 capture한다. operation loop는 반드시 자체 모델을 가져야 하는 것은 아니며, near-frontier 오픈웨이트 모델에 compute만 꽂아도 돌아가는 경우가 많다. 여기서 중요한 구분이 'weight의 소유는 감가, signal의 소유는 복리'라는 명제다. operation signal은 사업에서 매일 발생하는 질문-답, 고객 반응, 수정 행동이 쌓여 압축된 규칙, 즉 지혜의 압축체이며, model에 심을 정도의 크기는 아니어도 사업의 moat가 된다.",
-    "2X2 시나리오로 보면 X축은 frontier gap이 닫히는지 열리는지, Y축은 매출이 감가상각비와 이자를 넘어서는 전환점이 언제 오는지다. OpenAI와 Anthropic이 원하는 S3는 gap을 유지한 채 독점적 지능 인프라가 되는 시나리오이지만, 노정석은 gap이 닫히면서 여러 lab이 best practice에 도달하고 marginal builder는 흡수되는 S1이 될 확률이 가장 높다고 본다. 현재처럼 투자만 많고 수익은 없는 S2 국면을 지나 산업이 S1으로 정리되며, S1+S2를 합친 확률은 약 80%로 추정한다. superintelligence가 0원이 되는 시대가 올 수도 있지만, gap이 열린 독점은 일어나기 어렵다.",
-    "투자와 사업 전략은 Frontier Lab 주식을 보험으로 보유하면서, lab이 가지 않는 operation loop를 소유한 회사를 만들거나 그런 회사에 B2B workflow 재설계를 공급하는 것이다. B2B는 enterprise AX 수요가 아직 미성숙해 기존 지식 노동자를 조금 빠르게 하는 수준이며, 이제 workflow 자체를 AI에 맞춰 다시 짜야 하는 시기다. B2C에서는 Muse Spark·Gemini Spark·Grokbot 등이 소비자 눈알을 잡는 경쟁을 벌이고, 승자는 coverage와 comprehensiveness의 곱으로 갈린다. 시장 타이밍을 읽기 위해 노정석은 spot/contract spread, GPU 하드웨어 payback period, open-weight frontier gap, coding 밖 에이전트 도메인 등장, 토큰 비용 대비 FDE consulting margin 비율, 그리고 RSI의 최초 관측을 일곱 가지 지표로 추적한다. RSI가 관측되면 scaling law의 기울기를 모델이 스스로 바꾸는 진짜 변곡점이 될 수 있다.",
-    "결국 핵심은 Frontier Lab의 attention이 닿지 않는 operation loop를 가진 사업으로 가치가 이동한다는 점이다. 이미 transaction이 많은 성숙 산업의 선두 기업은 안에 operation signal이 많아 AI와 결합하면 frontier lab도 못 건드리는 효율 이득을 얻을 수 있고, 그렇지 못하면 밖에서 그 렌즈로 무장한 스타트업이 공격한다. 개인과 기업은 모델을 만드는 일보다 loop를 소유하는 일에 집중해야 하며, AI 시대 교육의 단초로 한미유치원 같은 시도까지 언급하며 에피소드가 마무리된다."
+    "지난 2주 사이 한국 메모리 반도체 주가는 고점 대비 40% 넘게 빠졌고, CoreWeave의 채권 금리와 CDS spread가 급등하면서 AI 거품론이 재점화됐다. 노정석은 이번 하락이 수요가 꺾였다기보다 이미 시장에 들어올 자본이 소진된 상태에서 비관론과 공매도가 겹친 금융 환경 충격이라고 해석한다. 실제로 CoreWeave와 Nebius는 유통 주식의 23.7% 안팎이 공매도 포지션일 만큼 숏 세력의 먹잇감이 됐고, 공매도 평가이익만 약 60억 달러에 달한다는 추정도 나온다. 그럼에도 GPU 회사들은 여전히 수요가 너무 많다는 이야기가 나올 정도로 실물 수요는 견실하다는 점이 대비된다.",
+    "노정석은 이번 변혁이 어느 한 layer만 바뀌는 것이 아니라 어셈블러부터 파이썬 레벨까지 모든 layer가 동시에 바뀌는 대전환이라고 본다. a16z가 쏟아내는 데이터는 인프라 build-out이 끝나고 나면 반드시 그 위에서 애플리케이션과 서비스의 시대가 열렸다는 역사적 패턴을 강조한다. 모바일·클라우드 시기에는 Qualcomm, Arm, 삼성, Apple 같은 인프라·디바이스 사업자 다음에 B2B SaaS와 Airbnb 같은 소프트웨어 승자들이 나타났다. AI도 인프라 과투자 조정 이후 application 시대가 올 것이며, 지금은 그 build-out의 끄트머리라는 해석이 가능하다.",
+    "대항해시대 비유는 수요가 단순히 기존 일을 대체하는 수준에서 그치지 않는다는 점을 설명한다. 현재 text와 image가 주된 입출력이지만 video modality가 들어오면 인터넷 초기 남는 bandwidth가 Netflix와 YouTube를 만들고 전체 트래픽의 90% 이상이 video가 된 것처럼 모델 수요도 폭발할 수 있다. 이미 Kimi K3.1과 DeepSeek V4.1 Flash가 나오면서 써도 써도 token이 줄지 않는다는 말이 돌 만큼 효율이 높아졌다. 그런데도 GPU 가격은 오르고 token당 가격은 계속 떨어지는 역설은 모델 가격 인상이 어렵다는 thesis를 보여준다.",
+    "가치 사슬에서 margin은 희소성에 따라 배분된다. 공급자가 많아 경쟁이 붙으면 commodity가 되어 가격이 떨어지고, 새지 않는 희소성, 즉 moat가 있는 자산이 돈을 번다. 이 렌즈로 보면 Anthropic이나 OpenAI 같은 Frontier Lab이 모델 가격을 올리지 못하는 이유는 중국의 Near Frontier Lab과 미국의 Google, Muse, Grok, Microsoft, Amazon 등 잠재 진입자가 많아 모델이 희소하지 않게 됐기 때문이다. Kimi K3.1 벤치마크가 Opus 5.5의 Terminal-Bench에 근접하고 Canva, HeyGen, 엘로리안 같은 서비스도 자체 모델을 내놓는 흐름은 격차가 빠르게 좁혀지고 있음을 보여준다.",
+    "인프라 과투자와 조정은 수요가 아니라 금융 환경이 흔드는 사례다. Anthropic은 2026년 1분기 매출이 2025년 전체 매출을 넘어설 만큼 성장했지만, 전 세계 coder 약 3천만 명이 모두 들어온 뒤 15억 명의 지식 노동자가 아직 따라오지 않으면서 성장률이 꺾였다. Q2와 Q3 사이 성장률 45%도 절대적으로는 크지만 시장은 2조 달러 valuation에 걸린 기대를 반영하고 있어서 기대가 깨지면 valuation이 흔들린다. 노정석은 지식 노동자 확산에 시차가 있어 한 번은 평지를 지나는 구간이 있을 수 있다고 본다.",
+    "CoreWeave의 위기는 수요 부족보다 데이터센터 금융 구조의 만기 불일치에서 비롯된다. CoreWeave는 15년 데이터센터 리스, 3년 고객 계약, 5년 채권을 SPV 단위로 묶어 조달하는데, 금리가 오르면 이 arbitrage 구조가 흔들린다. 올해 초 9.75%로 발행한 2031년 만기 채권은 수익률이 15.78%까지 치솟았고, CDS spread는 1,100bp를 넘어 1,195bp까지 정점을 찍었다. 이는 채권 100원을 약 80원에 살 수 있는 수준으로, 시장이 CoreWeave를 매우 위험하게 보고 있다는 뜻이다. 그래도 노정석은 거품 붕괴라기보다 hiccup이며, 국채 10년물이 6%를 넘으면 위험해진다는 관측이 있지만 수요 자체는 여전히 견실하다고 본다.",
+    "가치의 최종 목적지는 Frontier Lab이 가져가지 못하는 operation loop를 소유한 사업이다. Frontier Lab과 Near Frontier Lab의 time gap은 계속 줄어들지만, 아직 AI를 쓰지 못하는 일반 기업과의 time gap은 크게 남아 있다. 모델이 commodity가 되면 가치는 아래 인프라 또는 위의 애플리케이션으로 흐르고, 궁극적으로 operation loop를 소유한 사업자가 높은 value capture를 가져간다. 폐쇄형 루프는 고객 사용 데이터와 intent가 다음 세대 학습으로 돌아가지만 오픈웨이트 모델은 그 루프가 끊겨 발전 속도가 늦다는 점도 언급된다.",
+    "Scaling law와 compute 경쟁은 계속된다. 1GW 규모로 한 분기 pre-training을 하면 한 세대 모델이 나오고, compute를 10배 투입해야 성능이 두 배 오르는 수준이기 때문에 경쟁이 지속되는 한 compute는 계속 희소하다. 알고리즘 효율도 중요해서 DeepSeek나 Kimi 같은 lab은 KV 캐시 같은 구성 요소를 바꾸며 효율을 높인다. 노정석은 아직 RSI(recursive self-improvement) 단계는 아니며, 현재 성능 향상은 compute와 알고리즘 효율의 조합이라고 본다. compute는 superintelligence가 인간을 '강아지'로 만들 때까지 계속 희소할 것이라는 전망이다.",
+    "데이터와 인재는 새는 자원이다. 인재는 이직과 식사 자리에서 방향성이 퍼지고, 데이터는 dataset 판매 회사가 여러 lab에 되팔기 때문에 Frontier Lab 안에만 갇히지 않는다. lab의 attention은 시장이 크고 데이터 구매 난이도가 낮은 domain부터 향하며, buyable data로 회계사·변호사·의사 같은 '사' 자 직업을 자동화할 수 있다. 반면 규제가 있거나 시장이 너무 작거나 특허로 보호된 unbuyable data는 lab이 오기 힘들다. lab은 데이터를 사거나, 제약처럼 직접 wet lab을 만들거나, Midjourney 같은 vertical로 공격하는 세 경로를 쓴다.",
+    "GPU 수요의 분기점은 spot·contract 가격의 역전 여부다. xAI는 3GW 규모 compute를 spot으로 파는데 지금은 spot이 contract보다 훨씬 비싸고 GPU를 빌리기 어렵다. CoreWeave와 Nebius는 3년 계약으로 묶어 낮은 가격에 팔기 때문에 금리 상승에 취약하다. 데이터센터 위험 지도는 Google·Amazon·Microsoft 같은 현금흐름 기반 hyperscaler에서 Meta, Oracle, CoreWeave·Nebius로 갈수록 커진다. Meta는 데이터센터 투자의 80%를 Blue Owl 등 사모펀드가 대고 임대 보증을 제공하며, Oracle은 신디케이트론이 인수되지 않아 은행 장부에 잠재 손실로 남고, CoreWeave·Nebius는 10%가 넘는 junk bond 영역이다.",
+    "Toyota 아니면 Ferrari라는 표현처럼 Frontier Lab이 되거나 operation loop 소유자가 되거나 둘 중 하나만 남는다. 네 가지 시나리오 중 gap이 열린 채 독점하는 S3보다 gap이 닫혀 모델이 범용재가 되는 S1 또는 S2로 갈 확률이 합쳐 약 80%로 높다. weight 소유는 감가하고 operation signal 소유는 복리라는 말처럼, 모델 가중치 자체를 소유하는 것보다 사업 안에서 매일 발생하는 signal을 루프로 축적하는 것이 더 오래가는 자산이다. operation signal은 매출 하락 원인 파악과 수정 같은 질문-답의 반복이 압축된 일종의 지혜로, model에 심을 정도의 dataset은 아니지만 그 회사만의 경쟁력이 된다. 이 루프는 B2B workflow를 AI에 맞춰 재설계하거나 B2C agent의 coverage와 comprehensiveness를 높이는 방향으로 구현된다.",
+    "시장 타이밍을 읽는 일곱 가지 지표가 제시된다. 첫째 spot·contract spread가 언제 뒤집히는지, 둘째 GPU 하드웨어 비용을 매출로 회수하는 payback period, 셋째 오픈웨이트와 frontier gap이 4개월에서 2개월 안쪽으로 줄어드는지, 넷째 coding 밖에서 등장하는 domain, 다섯째 법무·재무 등 대형 domain 진입, 여섯째 컨설팅·FDE 프로젝트에서 token 비용 대비 margin 비율, 일곱째 RSI가 처음 관측되는 시점이다. 특히 RSI가 관측되면 scaling law 기울기를 모델 스스로 바꾸는 상황이라 전제 자체가 무너질 수 있기 때문에 Frontier Lab을 계속 살피는 것이 핵심이다. 마무리에서는 최승준의 한미유치원이 AI 시대 자녀 교육의 탐색지로 소개된다."
   ],
   "entities": [
+    {
+      "id": "kv",
+      "label": "KV 캐시",
+      "type": "concept",
+      "aliases": [
+        "KV 캐시",
+        "KV cache"
+      ]
+    },
+    {
+      "id": "scaling-law",
+      "label": "scaling law",
+      "type": "concept",
+      "aliases": [
+        "scaling law",
+        "스케일링 법칙"
+      ]
+    },
+    {
+      "id": "rsi",
+      "label": "RSI",
+      "type": "concept",
+      "aliases": [
+        "RSI",
+        "recursive self-improvement"
+      ]
+    },
+    {
+      "id": "frontier-lab",
+      "label": "프론티어 랩",
+      "type": "concept",
+      "aliases": [
+        "Frontier Lab",
+        "프론티어 랩",
+        "frontier lab"
+      ]
+    },
+    {
+      "id": "near-frontier-lab",
+      "label": "Near Frontier Lab",
+      "type": "concept",
+      "aliases": [
+        "Near Frontier Lab",
+        "준 프론티어 랩",
+        "Quasi Frontier Lab"
+      ]
+    },
     {
       "id": "operation-loop",
       "label": "operation loop",
@@ -73,21 +125,12 @@
       ]
     },
     {
-      "id": "near-frontier-lab",
-      "label": "Near Frontier Lab",
+      "id": "operation-signal",
+      "label": "operation signal",
       "type": "concept",
       "aliases": [
-        "Near Frontier Lab",
-        "near-frontier",
-        "준 프론티어 랩"
-      ]
-    },
-    {
-      "id": "coreweave",
-      "label": "CoreWeave",
-      "type": "concept",
-      "aliases": [
-        "CoreWeave"
+        "operation signal",
+        "운영 신호"
       ]
     },
     {
@@ -96,23 +139,17 @@
       "type": "concept",
       "aliases": [
         "CDS spread",
-        "CDS 스프레드"
+        "credit default swap",
+        "CDS"
       ]
     },
     {
-      "id": "anthropic",
-      "label": "Anthropic",
-      "type": "model",
+      "id": "coreweave",
+      "label": "CoreWeave",
+      "type": "concept",
       "aliases": [
-        "Anthropic"
-      ]
-    },
-    {
-      "id": "claude-code",
-      "label": "Claude Code",
-      "type": "model",
-      "aliases": [
-        "Claude Code"
+        "CoreWeave",
+        "코어위브"
       ]
     },
     {
@@ -130,40 +167,21 @@
       "type": "model",
       "aliases": [
         "DeepSeek V4.1 Flash",
-        "DeepSeek V4.1",
-        "DeepSeek"
+        "DeepSeek V4.1"
       ]
     },
     {
-      "id": "scaling-law",
-      "label": "scaling law",
-      "type": "concept",
+      "id": "opus-55",
+      "label": "Opus 5.5",
+      "type": "model",
       "aliases": [
-        "scaling law",
-        "스케일링 로"
-      ]
-    },
-    {
-      "id": "rsi",
-      "label": "RSI",
-      "type": "concept",
-      "aliases": [
-        "RSI",
-        "recursive self-improvement"
-      ]
-    },
-    {
-      "id": "operation-signal",
-      "label": "operation signal",
-      "type": "concept",
-      "aliases": [
-        "operation signal",
-        "오퍼레이션 시그널"
+        "Opus 5.5",
+        "Claude Opus 5.5"
       ]
     }
   ],
   "notable_quote": {
-    "text": "weight의 소유는 감가, signal의 소유는 복리",
+    "text": "weight의 소유는 감가, signal의 소유는 복리.",
     "speaker": "노정석"
   },
   "language": "ko",

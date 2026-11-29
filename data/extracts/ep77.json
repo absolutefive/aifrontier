@@ -1,82 +1,83 @@
 {
   "schema_version": "1.0",
   "ep_id": 77,
-  "slug": "gemini3-antigravity-steep-curve",
-  "title": "Gemini 3와 Antigravity: 너무도 가파른 변화의 곡선",
+  "title": "EP 77: Gemini 3와 Antigravity: 너무도 가파른 변화의 곡선",
   "published_date": "2026-01-28",
   "hosts": [
     "노정석",
     "최승준"
   ],
-  "category": "에이전트",
+  "category": "모델",
   "source_url": "https://aifrontier.kr/ko/episodes/ep77",
   "raw_path": "06_Artifacts/aifrontier-wiki/raw/ep77/page.html",
-  "one_line": "Gemini 3와 Antigravity는 모델 능력의 도약이 복잡한 harness보다 높은 에너지의 의도, 현장의 문제 정의, 사업가적 실행력을 더 중요하게 만드는 방향 전환을 보여 준다.",
+  "one_line": "Gemini 3가 사전·사후 학습 모두에서 스케일링 법칙의 도약을 보여주고, Antigravity 같은 에이전트 도구가 기존 엔지니어링 장치를 무력화하며 문제 보유자 중심의 AI 전환을 앞당긴다는 논의.",
   "key_points": [
-    "Gemini 3는 pre-training과 post-training 모두에서 큰 도약을 보였고, scaling law가 끝났다는 통념에 다시 의문을 제기했다.",
-    "모델 vintage 관점에서는 같은 knowledge cutoff 안에서도 post-training과 사용자 데이터, AI Studio·Antigravity의 의도 토큰이 다음 pre-training 재료가 된다.",
-    "Gemini 3의 Generative UI, voxel/SVG 생성, Nano Banana Pro는 의도가 곧 인터랙티브 결과물로 바뀌는 감각을 강하게 만들었다.",
-    "속도 초지능 관점에서 현재 수준의 지능이 10배, 100배 빨라지고 싸지기만 해도 소프트웨어와 인지 노동의 가격 구조는 크게 바뀐다.",
-    "현장의 AI 트랜스포메이션은 기술 데모보다 문제 보유자의 맥락에 맞춘 1:1 유즈케이스와 건강한 마찰을 통해 더 잘 전달된다.",
-    "Antigravity는 CLI와 폴더 구조의 장벽을 낮추며, 엔지니어가 harness 자체보다 문제 holder와 business domain gap에 집중해야 한다는 결론으로 이어진다."
+    "Gemini 3는 사전 학습과 사후 학습 모두를 개선해 2.5에서 3.0으로 가는 델타가 가장 컸고, 스케일링 법칙의 한계가 보이지 않는다고 Google DeepMind가 밝혔다.",
+    "모델의 knowledge cutoff를 빈티지로 보면 Gemini 2.5와 3.0은 2025년 1월 데이터의 같은 vintage에서 나온 산출물이다.",
+    "GPU 개수보다 와트가 새로운 컴퓨팅 척도로 떠올랐고, 전력이 병목일 때 와트당 토큰이 의사 결정을 주도할 것이라는 전망이 나왔다.",
+    "Gemini 3는 Generative UI와 SVG·복셀 생성으로 프런트엔드 능력을 보여줬고, Nano Banana Pro가 물리학 시각화까지 상호작용하게 만들었다.",
+    "Antigravity는 CLI 장벽을 낮추고 판단을 모델에 맡기는 에이전틱 도구로 평가되며, Claude Code식 harness 강화 방향의 유턴을 촉발했다.",
+    "문제 보유자와 해결자 사이의 time gap·domain gap, 인간적 구간에 가치가 집중되어 엔지니어의 사업가적 전환이 강조됐다."
   ],
   "flow": [
     {
-      "stage": "출시",
-      "summary": "Gemini 3, Antigravity, Nano Banana Pro, GPT-5.1-Codex-Max가 몰아친 한 주의 타임라인을 정리한다."
+      "stage": "오프닝과 주간 타임라인",
+      "summary": "Gemini 3 출시와 GPT-5.1-Codex-Max·Nano Banana Pro 등 경쟁 모델들의 대응을 정리한다."
     },
     {
-      "stage": "스케일링",
-      "summary": "Oriol Vinyals 발언을 바탕으로 Gemini 3가 pre-training과 post-training의 도약을 보여 줬다고 본다."
+      "stage": "스케일링 법칙과 모델 빈티지",
+      "summary": "Oriol Vinyals의 사전·사후 학습 도약 발언, knowledge cutoff 기반 빈티지 해석, 와트 중심 컴퓨팅 척도를 다룬다."
     },
     {
-      "stage": "빈티지",
-      "summary": "knowledge cutoff와 데이터 수확 비유로 모델 vintage, 사용자 의도 데이터, 다음 학습 재료를 설명한다."
+      "stage": "벤치마크에서 바이브 체크로",
+      "summary": "Andrej Karpathy의 Vibe Check와 Generative UI·SVG·Voxel 생성 능력을 확인한다."
     },
     {
-      "stage": "언런",
-      "summary": "두꺼운 harness를 덜어내고 모델의 capability를 믿어야 하는 unlearn-learn 타이밍을 말한다."
+      "stage": "속도 초지능과 역사적 조망",
+      "summary": "속도·가격 개선의 충격을 농업·산업혁명과 비교하며 비선형적 변화를 논한다."
     },
     {
-      "stage": "바이브",
-      "summary": "Karpathy의 vibe check, Generative UI, voxel/SVG 생성으로 벤치마크 밖의 실제 감각을 살핀다."
+      "stage": "HWP와 의도-현실 붕괴",
+      "summary": "HWP 인식이 시사하는 데이터 이동, AI Studio 라이브 코딩과 Nano Banana Pro 물리학 시각화 사례를 소개한다."
     },
     {
-      "stage": "역사",
-      "summary": "농업·산업혁명과 속도 초지능을 통해 인지 노동 대체의 규모와 속도를 조망한다."
+      "stage": "유치원 AX 사례",
+      "summary": "교사 교육 자료를 인터랙티브 콘텐츠·슬라이드로 바꾼 1:1·전체 공유 접근을 공유한다."
     },
     {
-      "stage": "현장",
-      "summary": "HWP 인식, Strudel형 라이브 코딩, 물리 시각화, 유치원 AX 사례를 통해 의도가 현실이 되는 순간을 본다."
+      "stage": "Antigravity와 엔지니어 제언",
+      "summary": "CLI 장벽을 낮춘 Antigravity 리뷰와 문제 보유자 중심으로의 전환 조언을 제시한다."
     },
     {
-      "stage": "사업",
-      "summary": "Antigravity와 Codex가 도구 장벽을 낮추는 만큼 엔지니어는 문제 해결과 business gap에 집중해야 한다고 정리한다."
+      "stage": "클로징",
+      "summary": "Syncretism과 다양한 관점의 필요성을 강조하며 마무리한다."
     }
   ],
   "body_paragraphs": [
-    "녹화일은 2025년 11월 22일이고, 한 주의 중심은 Gemini 3와 Antigravity다. Nano Banana Pro, GPT-5.1-Codex-Max, Grok 4.1, OpenAI DevDay, ChatGPT group chat까지 여러 소식이 겹쳤지만, 분위기는 Gemini 3 쪽으로 기울었다. 노정석은 며칠 동안 이 두 도구를 가지고 신나게 놀았다고 말하며, 단순 신제품이 아니라 변화 곡선의 기울기를 보여 주는 사건으로 본다.",
-    "첫 의미는 scaling law 논쟁이다. Google DeepMind의 Oriol Vinyals는 Gemini 3가 pre-training과 post-training 모두를 개선했고, 2.5에서 3.0 사이의 델타가 지금까지 본 것 중 가장 크다고 말했다. 최승준과 노정석은 데이터 고갈, 데이터 정제, 네트워크 구조, training 알고리즘, 컴퓨팅 한계 중 무엇이 풀렸는지는 모르지만, 적어도 벽을 만났다는 단정은 틀렸다고 본다.",
-    "노정석은 모델 vintage라는 비유를 쓴다. Gemini 2.5와 Gemini 3.0의 knowledge cutoff가 모두 2025년 1월이라면, 같은 포도 수확물에서 나온 다른 와인처럼 같은 데이터 수확에서 계속 개선된 산출물일 수 있다는 것이다. AI Studio와 Antigravity에 사용자가 쏟아붓는 의도, prompt, 작업 trail은 에너지가 높은 데이터이고, 이것이 다시 다음 pre-training과 post-training의 재료가 된다.",
-    "컴퓨팅 척도도 달라진다. GPU 몇 장보다 전력과 와트당 토큰이 더 중요한 의사결정 단위가 되는 세계다. 토큰은 문자 그대로 수익이 되고, Blackwell이든 TPU든 일관된 FLOP과 전력 인프라가 핵심이 된다. OpenAI 내부 메모와 Shallotpeat 프로젝트 소문은 Gemini 3가 pre-training 진보를 보였고, 이에 대응하는 OpenAI의 파이프라인도 이미 돌고 있을 가능성을 시사한다.",
-    "이 지점에서 unlearn-learn이 등장한다. 몇 달 전만 해도 Claude Code를 오래 일하게 하려면 Skills와 두꺼운 harness, 많은 guardrail이 중요했다. 하지만 Gemini 3와 Antigravity를 보며 노정석은 많은 harness가 capability overhang으로 모델 안에 흡수되고 있다고 느낀다. 이제는 관료적으로 제약하기보다 최소한의 가드레일만 두고 모델에게 더 자유를 주는 쪽이 산출물 품질을 높일 수 있다.",
-    "벤치마크보다 직접 써보는 감각도 중요하다. Andrej Karpathy는 모델의 본질이 준비된 등산로가 아니라 일반화의 정글에서 드러난다고 말했고, Every 팀처럼 새 모델이 나오면 곧장 온보딩해 분위기를 익히는 팀이 있다. 최승준은 Gemini 3 뉴스를 모르는 사람, 뉴스만 보는 사람, 바로 입력해보는 사람, 장단점을 먼저 말하는 사람이 갈린다고 보고, 적어도 예시를 복붙해서라도 써봐야 한다고 강조한다.",
-    "Gemini 3의 Generative UI는 그런 vibe check를 강하게 만든다. AI Studio의 Vibe Check에서 voxel로 달리는 스켈레톤, SVG, Visual Layout Labs 같은 예제가 나오고, 웹사이트·온보딩·랜딩 페이지를 잘 만드는 커리큘럼이 공개됐다. 노정석은 non-verifiable해 보이는 시각·디자인 품질에도 보상 신호를 만들고 컴퓨터를 넣으면 된다는 사실이 증명되고 있다고 읽는다.",
-    "이제 상상해야 할 것은 speed superintelligence다. Nick Bostrom이 말한 속도 초지능처럼, 현재 Gemini 3 수준의 지능이 10배 또는 100배 빨라지고 가격이 100분의 1이 되면 어떻게 되는가가 문제다. 지능이 더 좋아지지 않아도 속도와 가격만 바뀌면 impact는 크다. 노정석은 이 상황을 농업과 산업혁명처럼 보되, 200년의 변화가 2년 안에 압축될 수 있는 비선형 변화로 봐야 한다고 말한다.",
-    "인지 노동이 대체될수록 새 병목도 생긴다. 최승준은 같은 prompt를 여러 세션과 모델에 병렬로 넣다 보면 결과를 관리하고 context switching하는 인간이 먼저 피로해진다고 말한다. 노정석도 어제와 그제의 사건이 기억에서 사라질 정도로 정보량이 폭증했다고 한다. 오늘 만든 harness가 3개월 뒤 모델 기능이 될지 모른다는 예정된 패배감 속에서도, time gap을 앞서가는 데 기회가 있다.",
-    "HWP 파일 인식 사례는 데이터 이동의 의미를 보여 준다. Gemini가 HWP를 읽고 포맷팅하자, 최승준은 한국 정부와 교육 데이터가 AI 플랫폼 안으로 흘러 들어가는 장면을 본다. 노정석은 사용자가 직접 친 한 줄 prompt가 웹 페이지 10페이지보다 더 높은 정보 밀도를 가질 수 있다고 말한다. 사람의 intention이 담긴 토큰은 에너지 준위가 높고, 플랫폼 사업자에게 가장 귀한 데이터다.",
-    "의도가 현실이 되는 사례도 이어진다. 최승준은 Strudel 같은 라이브 코딩 음악 도구를 만들자는 Gemini 첫 prompt로 채팅, 라이브 코딩, 시각화가 결합된 DSL을 몇 번의 시도 만에 얻었다. Yi Tay의 prompt로 Minecraft 같은 공간을 만들고, Nano Banana Pro로 양자 오류 정정 그림을 인터랙티브 시각화로 바꿨다. 생각하는 순간 '되겠다'는 감각이 생기고, 핵심 description 세 줄이 spec sheet와 산출물로 부풀려진다.",
-    "현장의 AI 트랜스포메이션은 더 섬세하다. 최승준은 유치원 교사들이 가정에 보내는 글을 AI Studio에 넣어 소리의 물성 실험을 인터랙티브 콘텐츠로 만들고, Nano Banana Pro로 놀이 기록을 슬라이드 덱과 인포그래픽으로 바꿨다. 하지만 기술적으로 놀라운 데모가 곧장 착 감기지는 않았고, 1 on 1 피드백을 통해 교사의 맥락과 교육적 의미에 맞춘 유즈케이스를 찾아야 했다.",
-    "Antigravity는 agentic 도구의 장벽을 낮춘다. Claude Code는 조종간 많은 우주선 cockpit 같고, Antigravity나 Codex는 Tesla 우주선처럼 더 알아서 움직인다. CLI, Node.js 설치, 폴더 구조, 터미널 편집 같은 장벽이 일반 사용자에게 얼마나 컸는지 드러나고, Chrome DevTools Protocol 기반 테스트와 녹화 artifact처럼 브라우저를 직접 조작하는 루프가 품질을 높인다.",
-    "결론은 엔지니어 역할의 재배치다. harness를 조금 빨리 파서 2~3개월 우위를 얻는 것보다, 현실의 문제를 가진 problem holder와 AI 세상 사이의 time gap과 domain gap을 찾는 능력이 더 중요하다. 노정석은 소프트웨어 엔지니어임을 내려놓고, Antigravity와 Claude Code를 조금 빨리 쓰는 사업가의 관점으로 문제를 해결해야 한다고 말한다. 클로징에서는 Syncretism처럼 서로 다른 관점을 배제하지 않고 함께 보아야 고차원 변화의 그림자를 더 잘 읽을 수 있다고 정리한다."
+    "에피소드가 녹화된 2025년 11월 22일 아침, 진행자들은 전 주에 출시된 Gemini 3와 Antigravity를 신나게 사용했다고 말한다. 타임라인을 보면 9월 말 Claude Sonnet 4.5, 10월 말 OpenAI의 풀스택 선언, 11월 12일 GPT-5.1, 11월 17일 Grok 4.1이 이어졌고, 11월 18일 Gemini 3가 나오자 다음 날 OpenAI가 GPT-5.1-Codex-Max를, 20일에는 Nano Banana Pro를 내놓았다. Nano Banana Pro는 NotebookLM과 Antigravity 등 구글 생태계 곳곳에 붙으며 이미지 생성의 시너지를 냈다는 평가가 나왔다.",
+    "OpenAI와 Google DeepMind는 모두 과학과 AI의 결합을 강조했다. OpenAI는 10월 30일 자율주행 AI 연구자 목표를 공개한 데 이어 GPT-5로 과학을 가속하는 초기 실험 블로그와 논문, 팟캐스트를 발표했다. 진행자들은 2026년에 바이오 쪽에서 모델이 쏟아지듯 진보가 쏟아질 수 있다고 보면서, 바이오·파이낸스처럼 수익 모델이 뚜렷한 영역으로 인센티브가 몰리는 구조를 짚었다. 재료공학·전자공학·에너지 전반에서도 많은 변화가 있을 것이라는 전망이 나왔다.",
+    "Oriol Vinyals는 Gemini 3가 사전 학습(pre-training)과 사후 학습(post-training) 모두를 개선했고, 2.5에서 3.0 사이 델타가 지금까지 본 것 중 가장 크며 한계가 보이지 않는다고 밝혔다. 이는 AI scaling law가 끝났다는 대중적 믿음과 배치되는데, 진행자들은 데이터 고갈론, 데이터 정제, 네트워크 구조·컴퓨팅 한계 등 세 갈래의 회의론을 소개하면서도 구글이 어느 지점에서 진보를 만들었는지는 정확히 공개하지 않았다고 설명한다. 이에 대해 Kimi나 DeepSeek가 페이퍼로 정리해 알려주길 바란다는 농담 섞인 기대도 나왔다.",
+    "노정석은 모델의 knowledge cutoff를 보면 어떤 데이터 빈티지에서 나온 산출물인지 추정할 수 있다고 말한다. Gemini 2.5와 3.0 모두 knowledge cutoff가 2025년 1월로 같다는 점에서, 같은 vintage에서 2.5가 희생되고 3.0이 나왔을 가능성이 있다는 것이다. 그는 이어 AI Studio나 Antigravity에 사용자가 쏟아붓는 고에너지 프롬프트·의도 데이터가 다시 사전 학습 데이터셋을 늘리고, 그렇게 다음 지평으로 나아가는 선순환이 계속되고 있다고 해석했다.",
+    "GPU 개수 대신 와트(Watt)가 새로운 컴퓨팅 척도로 떠올랐다. 사전 학습 스케일링 법칙이 여전히 유효하다는 Gavin Baker의 글은 일관된 FLOP이 중요하고 Blackwell이든 TPU든 상관없으며, 전력이 병목일 때 와트당 토큰이 의사 결정을 주도할 것이라고 지적했다. 진행자들은 투입 총 컴퓨팅의 선행 지표가 전력량이며, 몇 와트가 소모됐는지가 담고 있는 지능의 양을 드러낸다는 해석을 덧붙였다.",
+    "The Information 보도로 소개된 OpenAI 내부 메모에는 Shallotpeat이라는 코드명이 등장했다. 샬럿(shallot)은 양파, 피트(peat)는 척박한 토양에서 잘 자라지 않는 이탄을 뜻해, pre-training의 토양이 좋지 않아도 잘 자라는 새로운 모델을 비유한 것이 아니냐는 추측이 나왔다. 노정석은 아이디어가 곧 산출물이 되는 세상에서 pre-training 직관은 알음알음 빠르게 전파되므로 OpenAI, xAI 모두 시차만 두고 상향 평준화될 것이라고 내다봤다.",
+    "진행자들은 불과 두 달 전까지 Claude Code에 스킬과 프레임워크를 붙여 일하는 시간을 늘리는 harness 확장을 논의했지만, Gemini 3 이후 그 장치들이 capability overhang으로 흡수됐다고 말한다. 최소한의 가드레일만 남기고 모델에 맡기는 쪽이 산출물이 좋아지는 방향이며, 기업 내 두꺼운 harness를 덜어내고 모델에 자유를 줘야 한다는 unlearn-learn 통찰을 다시 꺼냈다. 이는 3~4개월 만에 해 묵은 접근이 되는 속도를 보여준다.",
+    "벤치마크보다 직접 써보는 Vibe Check가 강조됐다. Andrej Karpathy는 웹 서치를 끈 채 대화하다가 켜자 오 마이 갓, 네가 한 말이 모두 맞았다는 반응을 보인 모델의 자기 오류 수정 능력을 예로 들며, 등산로를 벗어난 순간에 모델 본질이 드러난다고 했다. AI Studio에는 코드 수정이 가능한 Vibe Check 번들이 공개됐고, Gemini 3는 SVG와 3D 복셀, 스켈레톤 달리기 장면 같은 Generative UI를 생성해 프런트엔드·인터페이스 능력을 보여줬다.",
+    "생성 속도가 느리지만 한 페이지를 5분이면 만드는 수준에서 Nick Bostrom이 말한 속도 초지능(Speed Superintelligence)의 상상이 나온다. 현재 지능 수준에서 속도만 10배·100배 빨라지고 가격이 100분의 1로 떨어지면 지능이 더 좋아지지 않아도 엄청난 충격을 줄 것이라는 것이다. 노정석은 이를 농업·산업혁명과 비교하며, 200년 걸린 변화가 이제 2년에 일어날 수 있고 200년 전 농민이 상상 못 했던 풍요를 현재의 인지 노동 대체에서도 같은 규모로 봐야 한다고 말했다.",
+    "HWP 파일 인식은 한국의 정부·교육 데이터가 AI로 흘러드는 통로로 해석됐다. Gemini 3가 HWP 바이너리를 읽고 다시 포맷팅하는 것을 확인한 최승준은 HWP 쓰기는 아직 어렵지만 읽기가 가능해졌으며, 이것이 가두리·안전망 역할을 했던 국내 문서 생태계의 정보를 플랫폼 안으로 끌어들인다고 짚었다. 사용자가 채팅창에 쓰는 짧은 프롬프트도 웹 페이지 10장과 맞먹는 고밀도 정보일 수 있어, Google·OpenAI에 에너지 높은 토큰을 몰아주고 있다는 해석이 이어졌다.",
+    "AI Studio에서 라이브 코딩·시각화·음악 생성을 시도한 사례는 의도가 곧 현실로 가는 장벽 붕괴를 보여줬다. 최승준은 Strudel과 유사한 라이브 코딩 라이브러리를 few-shot으로 만들어 lo-fi 힙합을 생성했고, 물리학자 한정훈 교수가 올린 양자역학 노테이션을 Nano Banana Pro에 넣어 상호작용하는 시각화로 바꿨다. 한정훈 박사는 그림이 맞고 예뻐서 책 쓰는 데 도움이 될 것 같다는 피드백을 남겼고, 다른 학자의 지적을 반영해 Nano Banana Pro가 수정본을 그리기도 했다.",
+    "현장의 AI 트랜스포메이션(AX) 사례로 최승준은 자신이 운영하는 유치원에서 Gemini 3 출시 직후 교사들이 가정에 보내는 교육 글을 인터랙티브 콘텐츠로 바꾸는 핸즈온 워크숍을 진행했다. 1:1로 시작해 전체 회의에서 유즈케이스를 공유하고, Nano Banana Pro가 나온 뒤에는 놀이 기록을 슬라이드 덱으로 생성해 교사들로부터 그대로 쓰진 않겠지만 의미를 짚어주는 데 도움이 된다는 피드백을 얻었다. 그는 개발자가 아닌 사람들의 맥락에 맞게 들어가야 임팩트가 있다는 교훈을 강조했다.",
+    "Antigravity는 CLI·터미널 장벽을 낮추는 에이전틱 도구로 평가됐다. 노정석은 Homebrew·npx 설치조차 어려운 비엔지니어에게 다운로드 후 설치·실행만으로 에이전트가 나머지를 처리하는 허들을 낮춘 것만으로 의미가 크다고 말했다. Claude Code는 조종간이 많은 우주선 조종석, Antigravity·Codex는 Tesla 우주선에 비유됐고, CDP를 통한 브라우저 테스트·녹화 등 판단을 모델에 맡기는 방식이 부각됐다. 이에 따라 harness를 계속 강화하는 방향은 빠르게 유턴하는 게 맞다는 결론이 나왔다.",
+    "엔지니어에게는 도구 개발보다 문제 해결과 사업가적 마인드가 중요하다는 제언이 나왔다. 문제를 보유한 사람은 많지만 AI로 쉽게 해결된다는 관점 전환이 아직 일어나지 않았고, 문제 보유자와 해결자 사이의 time gap·domain gap, 인간적인 구간에 대부분의 가치가 모여 있다는 것이다. 마지막으로 급변하는 시기에는 서로 다른 가치관을 배제하지 않는 Syncretism과 뇌 가소성이 필요하다는 말로 마무리됐다."
   ],
   "entities": [
     {
-      "id": "gemini-3",
+      "id": "gemini3",
       "label": "Gemini 3",
       "type": "model",
       "aliases": [
-        "Gemini 3"
+        "Gemini 3",
+        "Gemini 3.0",
+        "제미나이 3"
       ]
     },
     {
@@ -84,32 +85,39 @@
       "label": "Google Antigravity",
       "type": "concept",
       "aliases": [
-        "Google Antigravity",
-        "Antigravity"
+        "Antigravity",
+        "안티그래비티"
       ]
     },
     {
-      "id": "nano-banana-pro",
-      "label": "Nano Banana Pro",
-      "type": "model",
+      "id": "scaling-law",
+      "label": "scaling law",
+      "type": "concept",
       "aliases": [
-        "Nano Banana Pro"
+        "스케일링 법칙",
+        "Scaling Law",
+        "AI scaling law",
+        "사전 학습 스케일링 법칙"
       ]
     },
     {
-      "id": "gpt-51-codex-max",
-      "label": "GPT-5.1-Codex-Max",
-      "type": "model",
+      "id": "pretraining",
+      "label": "프리트레이닝",
+      "type": "concept",
       "aliases": [
-        "GPT-5.1-Codex-Max"
+        "사전 학습",
+        "pre-training",
+        "pre-training 단계"
       ]
     },
     {
-      "id": "google-deepmind",
-      "label": "Google DeepMind",
-      "type": "model",
+      "id": "posttraining",
+      "label": "사후 학습",
+      "type": "concept",
       "aliases": [
-        "Google DeepMind"
+        "사후 학습",
+        "post-training",
+        "post-training 단계"
       ]
     },
     {
@@ -117,72 +125,37 @@
       "label": "Oriol Vinyals",
       "type": "person",
       "aliases": [
-        "Oriol Vinyals"
+        "Oriol Vinyals",
+        "오리올 비냘스"
       ]
     },
     {
-      "id": "pre-training",
-      "label": "pre-training",
+      "id": "andrej-karpathy",
+      "label": "Andrej Karpathy",
+      "type": "person",
+      "aliases": [
+        "Andrej Karpathy",
+        "안드레이 카파시"
+      ]
+    },
+    {
+      "id": "vintage",
+      "label": "모델 빈티지",
       "type": "concept",
       "aliases": [
-        "pre-training"
+        "vintage",
+        "모델 빈티지",
+        "빈티지"
       ]
     },
     {
-      "id": "posttrain",
-      "label": "포스트 트레이닝",
+      "id": "watt",
+      "label": "와트",
       "type": "concept",
       "aliases": [
-        "포스트 트레이닝",
-        "post-training"
-      ]
-    },
-    {
-      "id": "ai-studio",
-      "label": "AI Studio",
-      "type": "concept",
-      "aliases": [
-        "AI Studio"
-      ]
-    },
-    {
-      "id": "tpu",
-      "label": "TPU",
-      "type": "concept",
-      "aliases": [
-        "TPU"
-      ]
-    },
-    {
-      "id": "openai",
-      "label": "OpenAI",
-      "type": "model",
-      "aliases": [
-        "OpenAI"
-      ]
-    },
-    {
-      "id": "shallotpeat",
-      "label": "Shallotpeat",
-      "type": "concept",
-      "aliases": [
-        "Shallotpeat"
-      ]
-    },
-    {
-      "id": "claude-code",
-      "label": "Claude Code",
-      "type": "model",
-      "aliases": [
-        "Claude Code"
-      ]
-    },
-    {
-      "id": "skills",
-      "label": "Skills",
-      "type": "concept",
-      "aliases": [
-        "Skills"
+        "와트",
+        "Watt",
+        "watt"
       ]
     },
     {
@@ -190,82 +163,64 @@
       "label": "harness",
       "type": "concept",
       "aliases": [
-        "harness"
+        "harness",
+        "하네스",
+        "장치"
       ]
     },
     {
-      "id": "karpathy",
-      "label": "Andrej Karpathy",
-      "type": "person",
-      "aliases": [
-        "Andrej Karpathy",
-        "Karpathy"
-      ]
-    },
-    {
-      "id": "vibe-check",
-      "label": "Vibe Check",
+      "id": "ai-studio",
+      "label": "AI Studio",
       "type": "concept",
       "aliases": [
-        "Vibe Check",
-        "vibe check"
+        "AI Studio",
+        "AI 스튜디오"
       ]
     },
     {
-      "id": "generative-ui",
-      "label": "Generative UI",
-      "type": "concept",
+      "id": "claude-code",
+      "label": "Claude Code",
+      "type": "model",
       "aliases": [
-        "Generative UI"
+        "Claude Code",
+        "클로드 코드"
       ]
     },
     {
-      "id": "visual-layout-labs",
-      "label": "Visual Layout Labs",
-      "type": "concept",
+      "id": "nanobananapro",
+      "label": "Nano Banana Pro",
+      "type": "model",
       "aliases": [
-        "Visual Layout Labs"
+        "Nano Banana Pro",
+        "나노 바나나 프로"
+      ]
+    },
+    {
+      "id": "gpt51codexmax",
+      "label": "GPT-5.1-Codex-Max",
+      "type": "model",
+      "aliases": [
+        "GPT-5.1-Codex-Max",
+        "GPT-5.1 Codex Max"
       ]
     },
     {
       "id": "speed-superintelligence",
-      "label": "speed superintelligence",
+      "label": "속도 초지능",
       "type": "concept",
       "aliases": [
-        "speed superintelligence",
-        "속도 초지능"
-      ]
-    },
-    {
-      "id": "nick-bostrom",
-      "label": "Nick Bostrom",
-      "type": "person",
-      "aliases": [
-        "Nick Bostrom"
+        "속도 초지능",
+        "Speed Superintelligence"
       ]
     },
     {
       "id": "hwp",
-      "label": "HWP",
+      "label": "HWP 파일 인식",
       "type": "concept",
       "aliases": [
-        "HWP"
-      ]
-    },
-    {
-      "id": "strudel",
-      "label": "Strudel",
-      "type": "concept",
-      "aliases": [
-        "Strudel"
-      ]
-    },
-    {
-      "id": "yi-tay",
-      "label": "Yi Tay",
-      "type": "person",
-      "aliases": [
-        "Yi Tay"
+        "HWP 파일 인식",
+        "HWP",
+        "HWP 파일"
       ]
     },
     {
@@ -276,46 +231,14 @@
         "AI 트랜스포메이션",
         "AX"
       ]
-    },
-    {
-      "id": "codex",
-      "label": "Codex",
-      "type": "concept",
-      "aliases": [
-        "Codex"
-      ]
-    },
-    {
-      "id": "time-gap",
-      "label": "time gap",
-      "type": "concept",
-      "aliases": [
-        "time gap"
-      ]
-    },
-    {
-      "id": "domain-gap",
-      "label": "domain gap",
-      "type": "concept",
-      "aliases": [
-        "domain gap"
-      ]
-    },
-    {
-      "id": "syncretism",
-      "label": "Syncretism",
-      "type": "concept",
-      "aliases": [
-        "Syncretism"
-      ]
     }
   ],
   "notable_quote": {
-    "text": "소프트웨어 엔지니어임은 빨리 내려놔라 빨리 사업가적 마인드로 전환하는",
+    "text": "소프트웨어 엔지니어임은 빨리 내려놔라",
     "speaker": "노정석"
   },
   "language": "ko",
   "extractor": "deepseek-pro",
-  "extracted_at": "2026-07-03",
+  "extracted_at": "2026-05-09",
   "review_status": "draft"
 }

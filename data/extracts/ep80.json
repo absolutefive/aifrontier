@@ -1,74 +1,63 @@
 {
   "schema_version": "1.0",
   "ep_id": 80,
-  "slug": "ai-science-2026",
-  "title": "2026년은 과학의 해가 될까? AI와 과학",
+  "title": "EP 80: 2026년은 과학의 해가 될까? AI와 과학",
   "published_date": "2026-01-28",
   "hosts": [
     "노정석",
     "최승준"
   ],
-  "category": "AI 과학",
+  "category": "과학",
   "source_url": "https://aifrontier.kr/ko/episodes/ep80",
   "raw_path": "06_Artifacts/aifrontier-wiki/raw/ep80/page.html",
-  "one_line": "2025년이 Claude Code로 촉발된 코딩의 해였다면, 2026년은 검증 가능한 보상, 실험실 자동화, 수학 협업, world model이 결합해 과학의 속도를 바꾸는 해가 될 수 있다.",
+  "one_line": "2025년 코딩의 해를 지나 2026년은 AI가 수학·생물학·에너지 등 과학 연구의 패러다임을 바꾸는 해가 될 것이라는 전망과 그 초기 증거들을 살펴본다.",
   "key_points": [
-    "OpenAI는 GPT-5.2로 수학과 과학 문제 해결 사례를 공개했고, 인간의 역할이 발판 제공보다 검증과 명확한 글쓰기로 이동하는 징후를 보였다.",
-    "생물학 실험에서는 GPT-5가 분자 클로닝 프로토콜 효율을 높이고, 로봇 wet lab과 연결된 피드백 루프가 과학 자동화의 핵심으로 부상했다.",
-    "Terence Tao의 사례는 AlphaEvolve, deep research, Lean 같은 도구와 인간 수학자의 집단 지성이 함께 작동하는 협업 모델을 보여 준다.",
-    "Genesis Mission은 미국 정부, Google DeepMind, Anthropic, OpenAI가 과학 발견 가속을 국가적 과제로 묶는 흐름이며, AI 경쟁이 안보·에너지와 연결됨을 드러낸다.",
-    "Demis Hassabis의 인터뷰는 에너지, continual learning, world model, 시뮬레이션 가능성에 대한 Google DeepMind의 장기 관점을 보여 준다.",
-    "NVIDIA Nemotron은 데이터셋과 training recipe를 공개한 hybrid Mamba-Transformer 모델로, harness뿐 아니라 model work를 내재화해야 한다는 문제의식을 만든다."
+    "OpenAI는 GPT-5.2로 COLT 문제 증명에 기여했고, GPT-5는 분자 클로닝 프로토콜 효율을 79배 높이는 등 과학·수학 영역에서 성과를 냈다.",
+    "Terence Tao 등 수학자들이 AlphaEvolve, Aristotle, deep research 같은 AI 도구와 온라인 협업으로 1975년 Erdős 문제를 해결했다.",
+    "미국 백악관이 Genesis Mission을 발표하고 Google DeepMind, Anthropic, OpenAI가 동참해 국가적 과학 임무로 확장됐다.",
+    "Demis Hassabis는 핵융합·에너지, 데이터 고갈, World Model, AI 버블과 산업혁명 비교, 경제·철학적 함의까지 폭넓게 논의했다.",
+    "Andrej Karpathy의 2025년 결산과 NVIDIA Nemotron의 하이브리드 Mamba-Transformer 구조, 샤오미 등 최신 모델 동향이 다뤄졌다.",
+    "2025년 코딩의 해에서 2026년 과학의 해로 전환되며 verifiable reward가 실험실과 과학 도메인으로 확장될 조짐이 보인다."
   ],
   "flow": [
     {
-      "stage": "전환",
-      "summary": "2025년 코딩의 해를 지나 2026년 과학의 해가 될 수 있다는 전망으로 시작한다."
+      "stage": "도입",
+      "summary": "2025년 코딩의 해를 정리하고 2026년이 AI에 의해 과학이 재편되는 해가 될 것이라는 전망을 소개한다."
     },
     {
-      "stage": "수학",
-      "summary": "GPT-5.2, Frontier Science, COLT 문제, Terence Tao 사례로 AI와 수학 협업의 현재를 본다."
+      "stage": "GPT-5.2의 과학·수학 성과",
+      "summary": "OpenAI의 GPT-5.2가 COLT 문제 증명에 참여하고, GPT-5가 분자 클로닝 효율을 79배 높이며 wet lab 자동화와 verifiable reward의 과학 확장을 보여준다."
     },
     {
-      "stage": "실험실",
-      "summary": "GPT-5와 로봇 wet lab이 생물학 실험 속도를 높이고 reward signal을 현실 실험에서 얻는 흐름을 설명한다."
+      "stage": "수학 난제 해결과 Genesis Mission",
+      "summary": "Terence Tao 사례처럼 인간-AI 협업으로 Erdős 문제가 풀리고, 미국 백악관이 Genesis Mission을 발표해 주요 AI 기업들이 국가 과학 임무에 동참한다."
     },
     {
-      "stage": "국가 미션",
-      "summary": "Genesis Mission과 주요 AI 연구소의 참여를 Manhattan Project나 Apollo Project 같은 국가적 동원으로 읽는다."
+      "stage": "Demis Hassabis 인터뷰",
+      "summary": "에너지·핵융합, 데이터 고갈, World Model, AI 버블과 산업혁명 비교, 경제·철학적 함의까지 Demis Hassabis의 솔직한 발언을 분석한다."
     },
     {
-      "stage": "DeepMind",
-      "summary": "Demis Hassabis 인터뷰를 통해 핵융합, 데이터 고갈, continual learning, 제품화의 장단점을 정리한다."
+      "stage": "AI 한계와 모델 경쟁",
+      "summary": "고전 컴퓨터로 모든 경험을 복제할 수 있다는 Demis의 주장과 Andrej Karpathy의 연말 결산, Gemini 3 Flash 등 연말 모델 경쟁을 다룬다."
     },
     {
-      "stage": "시뮬레이션",
-      "summary": "Genie, SIMA, Veo와 world model이 문제 공간을 생성하고 탐색하는 방식으로 이어질 수 있음을 논의한다."
-    },
-    {
-      "stage": "산업",
-      "summary": "AI 버블, 산업혁명보다 빠른 변화, 에너지와 컴퓨팅 투자, 새로운 AI-native 조직을 다룬다."
-    },
-    {
-      "stage": "아키텍처",
-      "summary": "NVIDIA Nemotron과 hybrid Mamba-Transformer 구조가 다음 세대 모델과 vertical model work의 가능성을 연다."
+      "stage": "NVIDIA Nemotron과 최신 모델",
+      "summary": "오픈소스 Nemotron의 Mamba-Transformer 하이브리드 구조가 주는 함의와 샤오미 등 최신 모델 동향을 훑는다."
     }
   ],
   "body_paragraphs": [
-    "이 회차는 2025년 12월 21일, 한 해가 끝나기 직전에 녹화됐다. 노정석은 2025년을 Claude Code 출시로 시작된 코딩의 해로 정리하고, 2026년은 AI가 과학을 바꾸는 해가 될 수 있다고 던진다. 최승준도 OpenAI의 과학 블로그, Google DeepMind의 다큐멘터리와 팟캐스트, Shane Legg의 발언들이 같은 방향을 가리킨다고 본다.",
-    "첫 신호는 GPT-5.2와 수학이다. OpenAI는 GPT-5.2 Pro가 COLT 쪽 공개 문제를 풀고, 전문가들이 검토와 검증 및 명확한 글쓰기를 맡은 사례를 소개했다. 최승준은 올해 코딩 뉴스는 따라갈 수 있었지만 2026년 과학 뉴스는 읽어도 잘 모르는 느낌이 든다고 말한다. 도메인 지식의 깊이가 달라지면서, AI를 지렛대로 써도 체화에는 더 큰 노력이 필요해진다.",
-    "실험실 쪽에서는 GPT-5가 분자 클로닝 프로토콜 효율을 79배 높였다는 평가가 등장한다. 중요한 점은 단순 시뮬레이션이 아니라 wet lab과 연결된다는 것이다. 로봇이 비커와 재료를 다루고, 인간 수행과 비교 가능한 데이터를 만들며, 실제 실험 결과가 reward signal이 된다. 노정석은 화학과 생물의 각 vertical에서 verifiable reward를 만들 수 있으면 모델이 풀 수 있는 게임이 열린다고 본다.",
-    "이 흐름은 로보틱스와도 이어진다. Google DeepMind가 소개한 실험실용 로봇, Gemini 3가 붙은 팔 로봇, reasoning을 갖춘 로봇은 fancy한 휴머노이드보다 실제 실험 자동화에 더 가까운 장면을 보여 준다. Tesla 자율 주행도 instruct 모델처럼 반응하는 수준을 넘어 reasoning을 도입하려 한다는 이야기가 나오며, 실험실과 도로 모두에서 전략을 짜는 물리적 AI가 중요해진다.",
-    "수학에서는 Terence Tao의 사례가 중심이다. Erdős가 제안한 문제를 온라인 협업으로 다루는 과정에서 Aristotle 같은 자동 정리 증명 도구, AlphaEvolve, deep research, 문헌 검색, 인간 수학자의 아이디어가 중층적으로 결합했다. 최종 해결은 한 모델의 딸깍이 아니라, 집단 지성과 AI 도구들이 서로 힌트를 주고받으며 Lean 같은 증명 보조 도구와 연결되는 방식에 가깝다.",
-    "이 사례가 중요한 이유는 과학자와 수학자들이 '우리 domain에서 작동한다'고 느끼기 시작했기 때문이다. Sébastien Bubeck의 타임라인에도 GPT-5나 GPT-5.2로 좁은 수학 domain의 미해결 문제가 풀렸다는 사례가 이어진다. 다만 좋은 결과는 비싼 flagship 모델, 정교한 prompting, 전문가의 검증과 back and forth가 결합될 때 나온다. 무료 모델에 한 줄 prompt를 던지고 AI는 아직 아니라고 말하기에는 현장의 사용법이 더 복잡해졌다.",
-    "Genesis Mission은 이 분위기를 국가 미션으로 끌어올린다. 백악관이 과학기술 도전 과제를 위해 Google DeepMind, Anthropic, OpenAI와 함께 미국 과학자들에게 AlphaEvolve, AlphaGenome, WeatherNext 같은 첨단 AI 도구 접근을 제공하겠다는 구상이다. 노정석은 이를 Manhattan Project에 비유하고, 초지능 경쟁이 안보와 직결되면서 국가 단위 프로젝트가 구성되는 장면으로 읽는다.",
-    "Demis Hassabis의 Google DeepMind 인터뷰는 더 긴 전망을 제공한다. 그는 핵융합과 Commonwealth Fusion 파트너십을 이야기하며, 에너지와 지능이 치환되는 세계를 상상한다. 저렴하고 깨끗한 24시간 에너지가 가능해지면 AI와 사회의 압력이 달라진다. 동시에 그는 현재 모델이 들쭉날쭉하지만 못 푸는 문제라기보다는 절반 정도 온 문제처럼 보고, 데이터 고갈도 합성 데이터와 bootstrapping으로 넘을 수 있다고 말한다.",
-    "continual learning도 핵심 키워드다. Demis Hassabis는 오늘날 빠져 있는 것이 온라인 학습이며, 인간 의존 데이터에서 벗어나는 체제로 가야 한다고 본다. 노정석은 frontier와 공개 모델 사이의 갭이 생각보다 작아졌다고 말한다. 일반 사용자에게도 최첨단이 몇 달 또는 한 달 차이로 열리면서 문턱은 낮아졌지만, frontier를 따라가는 사람과 그러지 않는 사람의 인식 격차는 오히려 커졌다.",
-    "world model 논의는 Genie, SIMA, Veo로 이어진다. Genie는 환경을 생성하고, SIMA는 그 환경 안에서 움직이는 에이전트이며, Gemini의 reasoning이 붙으면 즉석에서 만들어진 세계 안에서 계속 문제를 풀 수 있다. 노정석은 무한한 computation이 있다면 정의하기 어려운 problem space도 search로 탐색할 수 있다는 관점을 제시한다. Demis Hassabis의 게임과 시뮬레이션 배경이 이 전망과 맞닿는다.",
-    "AI 버블 질문에 대해서는 일부 버블이 있다는 인정과, 그래도 컴퓨팅 수요는 이제 시작이라는 반론이 함께 나온다. 비디오와 이미지 생성은 텍스트보다 훨씬 많은 토큰과 메모리를 쓰고, LPDDR 같은 메모리 공급도 이미 긴장되어 있다. 산업혁명보다 10배 크고 10배 빠른 변화가 온다면, 부모와 자녀 세대가 동시에 충격을 받는 사회적 문제가 생긴다. 그래서 에너지, 정부 시스템, 새로운 경제 제도까지 논의가 번진다.",
-    "한계론에서는 Demis Hassabis의 계산주의가 드러난다. 그는 고전 컴퓨터와 Turing machine의 방식으로 복제 불가능하다는 증거가 아직 없고, 시뮬레이션할 수 있다면 어떤 의미에서는 이해한 것이라고 본다. Kant와 Spinoza, Isomorphic Labs, 관계가 매질보다 중요하다는 동형성의 감각까지 언급되며, AGI를 안전하게 넘기도록 세계를 돕는 것이 자신의 미션이라고 말한다.",
-    "후반부는 연말 모델 소식으로 이어진다. Andrej Karpathy의 2025년 결산은 Cursor, Claude, Codex, vibe coding, 이미지 모델, Generative UI를 훑고 '안전벨트를 매라'는 결론을 냈다. Gemini 3 Flash, Sonnet 4.7 소문, GPT-5.2 early checkpoint 이야기는 OpenAI와 Google이 앞서가고 Anthropic의 코딩 해자가 얇아지는 듯한 압박감을 만든다.",
-    "마지막 큰 소재는 NVIDIA Nemotron이다. 노정석은 데이터셋, training recipe, 코드가 공개된 완전 오픈 소스 모델이라는 점에 주목한다. Nemotron은 Mamba block과 self-attention, FFN, MoE를 섞은 hybrid Mamba-Transformer 구조로, RNN의 inference 효율과 Transformer의 학습 병렬화 장점을 함께 노린다. 이 흐름은 harness를 잘 만드는 것만으로는 부족하고, fine-tuning, RLVR, evaluation까지 묶은 model work를 vertical 안에 내재화해야 한다는 결론으로 이어진다."
+    "녹화일 기준 2025년이 저물어가는 시점, 2025년 가장 큰 사건은 Claude Code 출시로 시작된 코딩의 해였다. 이제 2026년은 코딩이 끝난 일이 되고 과학이 AI에 의해 재편되는 해가 될 것이라는 전망이 곳곳에서 나온다. 이번 에피소드는 그 전망과 최근 10일 사이 나온 증거들을 훑는다.",
+    "12월 11일 OpenAI가 공개한 GPT-5.2 블로그는 과학과 수학 발전을 주제로 한다. Frontier Science 벤치마크가 등장해 벤치마크가 생기면 성능이 올라가는 아이러니가 계속된다. COLT(Conference on Learning Theory) 문제를 GPT-5.2 Pro에게 풀게 하고 전문가들이 검증과 명확한 글쓰기에 집중했다. 전 과정에서 인간의 역할이 수학적 발판 제공이 아니라 검증과 글쓰기로 옮겨갔다. 호스트들은 이제 과학 뉴스는 읽어도 잘 모르겠다고 인정한다.",
+    "12월 16일에는 실험실 환경에서 생물학 연구 속도를 높이는 AI 평가가 나왔다. 분자 클로닝 프로토콜의 효율을 GPT-5가 79배 높였다. 그림에서는 로봇 시스템이 실제 실험을 수행하고 데이터를 얻는 피드백 루프가 보인다. 인간 대비 약 2.5배 빠르면서 성능은 유사했다. wet lab의 병목을 로봇과 reasoning 모델이 풀고, verifiable reward를 화학·생물학 등 각 vertical에서 만들 수 있게 되면 2026년에 그런 랩이 늘어날 것이라는 전망이다. Google DeepMind가 공개한 Gemini 3 로봇 팔, Tesla 자율주행의 reasoning 도입도 같은 흐름이다.",
+    "수학에서는 Terence Tao 블로그 사례가 흥미롭다. 1975년 Erdős 문제를 온라인 협업으로 풀었다. 연구자들이 Erdős problems 포럼에서 아이디어를 교환하고 AI 도구들이 등장했다. 자동 정리 증명 Aristotle, Google DeepMind의 AlphaEvolve, deep research 문헌 검색 등이 함께 쓰였다. Tao가 AlphaEvolve에 접근해 힌트를 얻고 인간과 AI 협업으로 최종 해결했다. Sébastien Bubeck이 리트윗한 사례처럼 GPT-5로 자신의 미해결 문제를 푼 수학자들도 나온다. 수학에는 AI가 풀 수 있는 low-hanging fruit이 많다는 평가다.",
+    "미국 백악관이 Genesis Mission(창세기 미션)을 발표하고 Google DeepMind, Anthropic, OpenAI가 화답했다. 이는 국가 과학기술 도전 과제로 아폴로 프로젝트나 스푸트니크 이후 미국 과학계 총력전을 연상시킨다. Google DeepMind는 AlphaEvolve, AlphaGenome, WeatherNext 같은 도구를 미국 과학자들에게 제공하겠다고 했다. 에너지·질병·안보 과제를 겨냥한 범정부 프로젝트다. 호스트들은 중국과 미국의 초지능 경쟁이 안보에 직결되면서 맨해튼 프로젝트에 비유했다.",
+    "Google DeepMind 팟캐스트 연말 편에서 Demis Hassabis는 에너지 문제부터 이야기했다. 핵융합이 풀리면 풍요의 시대가 온다며 Commonwealth Fusion과의 파트너십을 언급했다. 에너지와 지능이 치환된다는 기존 논의처럼 전력량이 계산량의 새 단위가 되고 있다. AI는 아직 들쭉날쭉하고 50% 정도 왔지만 못 풀 문제는 아니라고 했다. 데이터 고갈에 대해서는 합성 데이터와 온라인 학습(continual learning)으로 인간 의존 데이터에서 벗어날 수 있다고 답했다. Google DeepMind를 제품 회사로 합치면서 실험실에만 뒀다면 암을 해결했을 수도 있지만 제품 출시로 얻은 것도 크다고 했다. 일반 대중은 최첨단과 몇 달 차이로 AI를 체감할 수 있게 됐다.",
+    "World Model 분야에서는 Genie, Veo, SIMA가 소개됐다. Genie는 환경을 실시간 생성하고 SIMA는 환경 안에서 활동하는 에이전트다. Gemini 추론 능력을 가진 SIMA가 Genie 환경에서 끊임없이 문제를 풀면 정의하기 어려운 문제 공간도 search로 풀 수 있다는 구상이다. Demis는 어린 시절 게임 시뮬레이션 경험을 언급하며, 시뮬레이션할 수 있다면 이해한 것이라는 입장을 밝혔다. 단순히 학습된 모델이 정교한 물리 엔진을 갖추는 현상은 Transformer 같은 일반 모델에 computation을 넣으면 풀지 못할 문제가 없다는 시각과 연결된다.",
+    "Hannah Fry가 AI 버블 여부를 묻자 Demis Hassabis는 일부 버블이 끼어 있다고 인정했다. 그래도 Google DeepMind는 TPU와 연구 기반으로 버블이 터져도 안전하다고 했다. 별도로 인터넷 트래픽의 97%가 비디오이고 토큰 생성도 이미지·비디오에서 훨씬 많이 소모된다는 점에서 컴퓨팅 과투자 국면이 아니라 시작이라는 시각도 나온다. 메모리 쪽은 HBM은 물론 LPDDR 납기가 1년 이상 밀리고 가격이 두 배 오르는 메모리 슈퍼 사이클이 시작됐다. Demis는 산업혁명보다 10배 크고 10배 빠르게, 약 10년에 걸쳐 변화가 올 것이라고 했다. 그 과정에서 부의 집중과 보편 소득, 일자리·목적의 철학적 질문이 섞인다.",
+    "AI 한계에 대해 Demis는 von Neumann 체제와 Turing machine 방식으로 추구해서 안 되는 증거가 없다고 말했다. 조명의 따뜻함, 기계 소리, 촉감 같은 주관적 경험도 고전 컴퓨터로 복제 가능하다고 보았다. 철학적으로는 Kant와 Spinoza를 언급하며 시뮬레이션된 세계와 이해를 연결했다. Isomorphic Labs라는 신약 개발 회사와 Isomorphic이라는 형용사가 동형성을 뜻한다는 점도 거론됐다. Demis는 잠을 못 자면서도 과학의 최전선에 서 있는 것을 특권이라 했고, Noam Brown도 비슷한 표현을 쓴 적이 있다. Demis의 미션은 AGI를 안전하게 넘기도록 세계를 돕는 것이며 post-AGI는 다른 사람의 일이라고 못박았다.",
+    "Andrej Karpathy의 2025년 연말 결산은 유령 대 동물, Cursor, Claude Code, Codex, vibe coding, 이미지 모델 혁신, Generative UI를 다뤘고 결론은 “안전벨트를 매세요”였다. 연말에도 Gemini 3 Flash가 나왔고 OpenAI와 Google이 투톱으로 치고 나가는 가운데 Anthropic은 코딩 해자가 조금 얇아지는 느낌이 있다. Sonnet 4.7 소문, Claude 장애, GPT-5.2가 Garlic 코드명의 early checkpoint라는 The Information 보도 등이 이어졌다. 회사 내에서는 UI 레이어를 AI가 다 써주니 프레임워크를 걷어내자는 얘기도 나온다.",
+    "NVIDIA Nemotron은 데이터셋, training recipe, 코드까지 전부 공개한 완전 오픈소스 모델이다. NVIDIA 입장에서는 이런 recipe가 퍼져야 칩 수요가 늘어난다. Nemotron은 완전 Mamba 기반이며, Mamba 블록 여러 개 위에 self-attention과 FFN을 쌓은 하이브리드 구조를 갖는다. RNN은 추론이 효율적이지만 학습 병렬화가 어렵고, Transformer는 병렬화가 되지만 attention 계산이 문맥 길이에 따라 O(n²)으로 증가한다. SSM은 RNN의 추론 효율과 Transformer의 학습 병렬화를 결합하려는 아이디어에서 나왔고, Mamba는 SSM의 문제를 일부 해결했다. Nemotron은 30B 전체 크기 중 약 3B만 활성화되는 구조로 매우 빠르다. 호스트는 다음 세대 프런티어도 이 하이브리드 Mamba-Transformer로 이동할 가능성이 높다고 전망하며 model work를 내재화해야 한다고 말한다.",
+    "샤오미도 다른 모델을 흉내 내지 않고 from scratch로 자체 모델을 만들었다. 중국은 이제 미국 레벨이라는 평가가 나온다. Yao Shunyu 같은 스타 연구자가 텐센트로 이직하는 등 인재 이동도 활발하다. Simon Willison이 JustHTML 사례를 소개하며 작은 단위 테스트와 점진적 진전으로 재미있는 것을 만드는 과정을 보여줬다. 연말인데도 모델 뉴스가 끊이지 않는 이유는 pre-training 코드와 RLHF 코드가 계속 돌고 있기 때문이라는 말로 에피소드를 마무리한다."
   ],
   "entities": [
     {
@@ -76,24 +65,17 @@
       "label": "Claude Code",
       "type": "model",
       "aliases": [
-        "Claude Code"
+        "Claude Code",
+        "클로드 코드"
       ]
     },
     {
-      "id": "gpt-52",
+      "id": "gpt-5-2",
       "label": "GPT-5.2",
       "type": "model",
       "aliases": [
         "GPT-5.2",
         "GPT-5.2 Pro"
-      ]
-    },
-    {
-      "id": "colt",
-      "label": "COLT",
-      "type": "concept",
-      "aliases": [
-        "COLT"
       ]
     },
     {
@@ -105,11 +87,40 @@
       ]
     },
     {
+      "id": "frontier-science",
+      "label": "Frontier Science",
+      "type": "concept",
+      "aliases": [
+        "Frontier Science",
+        "Frontier Science 벤치마크"
+      ]
+    },
+    {
+      "id": "colt",
+      "label": "COLT",
+      "type": "concept",
+      "aliases": [
+        "COLT",
+        "Conference on Learning Theory"
+      ]
+    },
+    {
+      "id": "molecular-cloning",
+      "label": "분자 클로닝",
+      "type": "concept",
+      "aliases": [
+        "분자 클로닝",
+        "분자 클로닝 프로토콜"
+      ]
+    },
+    {
       "id": "wet-lab",
       "label": "wet lab",
       "type": "concept",
       "aliases": [
-        "wet lab"
+        "wet lab",
+        "습식 실험실",
+        "축축한 랩"
       ]
     },
     {
@@ -118,15 +129,7 @@
       "type": "concept",
       "aliases": [
         "verifiable reward",
-        "verifiable reward function"
-      ]
-    },
-    {
-      "id": "gemini-3",
-      "label": "Gemini 3",
-      "type": "model",
-      "aliases": [
-        "Gemini 3"
+        "검증 가능한 보상"
       ]
     },
     {
@@ -134,31 +137,34 @@
       "label": "Terence Tao",
       "type": "person",
       "aliases": [
-        "Terence Tao"
+        "Terence Tao",
+        "테렌스 타오",
+        "Tao"
       ]
     },
     {
-      "id": "alphaevolve",
-      "label": "AlphaEvolve",
+      "id": "erdos-problem",
+      "label": "Erdős 문제",
       "type": "concept",
+      "aliases": [
+        "Erdős 문제",
+        "Erdős problems"
+      ]
+    },
+    {
+      "id": "alpha-evolve",
+      "label": "AlphaEvolve",
+      "type": "model",
       "aliases": [
         "AlphaEvolve"
       ]
     },
     {
-      "id": "lean",
-      "label": "Lean",
-      "type": "concept",
+      "id": "aristotle",
+      "label": "Aristotle",
+      "type": "model",
       "aliases": [
-        "Lean"
-      ]
-    },
-    {
-      "id": "sebastien-bubeck",
-      "label": "Sébastien Bubeck",
-      "type": "person",
-      "aliases": [
-        "Sébastien Bubeck"
+        "Aristotle"
       ]
     },
     {
@@ -166,31 +172,8 @@
       "label": "Genesis Mission",
       "type": "concept",
       "aliases": [
-        "Genesis Mission"
-      ]
-    },
-    {
-      "id": "google-deepmind",
-      "label": "Google DeepMind",
-      "type": "model",
-      "aliases": [
-        "Google DeepMind"
-      ]
-    },
-    {
-      "id": "anthropic",
-      "label": "Anthropic",
-      "type": "model",
-      "aliases": [
-        "Anthropic"
-      ]
-    },
-    {
-      "id": "openai",
-      "label": "OpenAI",
-      "type": "model",
-      "aliases": [
-        "OpenAI"
+        "Genesis Mission",
+        "창세기 미션"
       ]
     },
     {
@@ -198,7 +181,9 @@
       "label": "Demis Hassabis",
       "type": "person",
       "aliases": [
-        "Demis Hassabis"
+        "Demis Hassabis",
+        "Demis",
+        "데미스 허사비스"
       ]
     },
     {
@@ -207,23 +192,6 @@
       "type": "concept",
       "aliases": [
         "Commonwealth Fusion"
-      ]
-    },
-    {
-      "id": "continual-learning",
-      "label": "지속 학습",
-      "type": "concept",
-      "aliases": [
-        "지속 학습",
-        "continual learning"
-      ]
-    },
-    {
-      "id": "world-model",
-      "label": "world model",
-      "type": "concept",
-      "aliases": [
-        "world model"
       ]
     },
     {
@@ -251,20 +219,12 @@
       ]
     },
     {
-      "id": "karpathy",
-      "label": "Andrej Karpathy",
-      "type": "person",
-      "aliases": [
-        "Andrej Karpathy",
-        "Karpathy"
-      ]
-    },
-    {
-      "id": "codex",
-      "label": "Codex",
+      "id": "world-model",
+      "label": "World Model",
       "type": "concept",
       "aliases": [
-        "Codex"
+        "World Model",
+        "월드 모델"
       ]
     },
     {
@@ -273,15 +233,26 @@
       "type": "model",
       "aliases": [
         "NVIDIA Nemotron",
-        "Nemotron"
+        "Nemotron",
+        "네모트론"
       ]
     },
     {
       "id": "mamba",
       "label": "Mamba",
+      "type": "model",
+      "aliases": [
+        "Mamba",
+        "맘바"
+      ]
+    },
+    {
+      "id": "ssm",
+      "label": "SSM",
       "type": "concept",
       "aliases": [
-        "Mamba"
+        "SSM",
+        "State Space Model"
       ]
     },
     {
@@ -289,24 +260,35 @@
       "label": "Transformer",
       "type": "concept",
       "aliases": [
-        "Transformer"
+        "Transformer",
+        "트랜스포머"
       ]
     },
     {
-      "id": "rlvr",
-      "label": "RLVR",
+      "id": "karpathy",
+      "label": "Andrej Karpathy",
+      "type": "person",
+      "aliases": [
+        "Andrej Karpathy",
+        "카파시"
+      ]
+    },
+    {
+      "id": "xiaomi",
+      "label": "샤오미",
       "type": "concept",
       "aliases": [
-        "RLVR"
+        "샤오미",
+        "Xiaomi"
       ]
     }
   ],
   "notable_quote": {
-    "text": "코딩은 이미 끝난 일이고 이제 과학이 또 끝나는 그런 한 해가 될 것이다, AI에 의해서.",
+    "text": "기계는 계속 돌고 있으니까요. pre-training 코드와 RLHF 코드는 이 시간도 힘차게 돌고 있기 때문에 그런 거 아닐까요?",
     "speaker": "노정석"
   },
   "language": "ko",
   "extractor": "deepseek-pro",
-  "extracted_at": "2026-07-03",
+  "extracted_at": "2026-04-26",
   "review_status": "draft"
 }
